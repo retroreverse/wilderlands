@@ -1,0 +1,37 @@
+test_difference_fails_verification (test_humanize.FunctionDiffExitTests.test_difference_fails_verification) ... ok
+test_matching_function_passes (test_humanize.FunctionDiffExitTests.test_matching_function_passes) ... ok
+test_missing_function_fails_verification (test_humanize.FunctionDiffExitTests.test_missing_function_fails_verification) ... ok
+test_all_manifest_names_fit_borland (test_humanize.PresentationTests.test_all_manifest_names_fit_borland) ... ok
+test_comments_cannot_hide_operation_changes (test_humanize.PresentationTests.test_comments_cannot_hide_operation_changes) ... ok
+test_identifiers_are_tokens_not_substrings (test_humanize.PresentationTests.test_identifiers_are_tokens_not_substrings) ... ok
+test_literals_comments_and_preprocessor_literals_survive (test_humanize.PresentationTests.test_literals_comments_and_preprocessor_literals_survive) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.020s
+
+OK
+{'object': 'W02', 'functions': 271, 'shards': ['part01', 'part02a', 'part02b', 'part03', 'part04', 'part05', 'part06', 'part07', 'part08', 'part09', 'part10', 'part11', 'part12']}
+58 notes in GENERATE.LOG
+source audit: zero placeholders; 271 address comments; field offsets and BCC names checked
+alias symbols: 0 data, 6 import; 0 names at odd addresses share the plain symbol
+D04: ok (0 warnings)
+W02: ok (0 warnings)
+dosbox exit 0; TLINK exit 0; linker errors 0; unresolved symbols 0
+    Turbo Link  Version 5.1 Copyright (c) 1992 Borland International
+whole-DLL byte identity: True
+source audit: zero placeholders; 271 address comments; field offsets and BCC names checked
+target     192154 bytes  sha256 08649262144cfc9a5dde555e56cea5e6a04ebfd7eadc73eb9461f4611c56dbbb
+candidate  192154 bytes  sha256 08649262144cfc9a5dde555e56cea5e6a04ebfd7eadc73eb9461f4611c56dbbb
+identical: True
+header and NE tables (first 512 bytes): 0 differing; names equal: True; modules equal: True; entries equal: True
+segments: target 7, candidate 7
+seg kind  target  cand   raw-diff  blanked-diff  relocs(t/c)  reloc-set  file-offset(t/c)
+  1 code    1652   1652         0             0      66/66     equal      0x200/0x200  flags 0xd00/0xd00
+  2 code   60193  60193         0             0    4073/4073   equal      0xc00/0xc00  flags 0xd00/0xd00
+  3 data   11416  11416         0             0     976/976    equal      0x18c00/0x18c00  flags 0xd21/0xd21
+  4 data   57561  57561         0             0    1602/1602   equal      0x1d800/0x1d800  flags 0xd21/0xd21
+  5 data     128    128         0             0       0/0      equal      0x2ec00/0x2ec00  flags 0xc21/0xc21
+  6 data     154    154         0             0       0/0      equal      0x2ee00/0x2ee00  flags 0xc21/0xc21
+  7 data       0      0         0             0       0/0      equal      0x0/0x0  flags 0xc21/0xc21
+0 of 271 functions differ in size or bytes
+full clean verification: cmp -s exit 0

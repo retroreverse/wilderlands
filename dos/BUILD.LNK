@@ -1,0 +1,7 @@
+p:\c0phdll p:\fpdmy +
+W02 +
+D04
+WLD.DLL
+WLD.MAP /m
+p:\phapi b:\lib\mathh GALIMP GSBLIMP /Twd /s /n
+WLD.DEF

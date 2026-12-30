@@ -1,0 +1,1086 @@
+{
+ "initialize_wilderlands": [
+  2,
+  0
+ ],
+ "process_player_input": [
+  2,
+  191
+ ],
+ "create_player_record": [
+  2,
+  5251
+ ],
+ "load_player_record": [
+  2,
+  5704
+ ],
+ "save_departing_player": [
+  2,
+  6064
+ ],
+ "count_player_item_weight": [
+  2,
+  6262
+ ],
+ "count_location_items": [
+  2,
+  6386
+ ],
+ "delete_player_record": [
+  2,
+  6484
+ ],
+ "close_wilderlands": [
+  2,
+  6543
+ ],
+ "announce_wld_login": [
+  2,
+  6583
+ ],
+ "command_attack": [
+  2,
+  6634
+ ],
+ "command_follow": [
+  2,
+  8119
+ ],
+ "resolve_weapon_attack": [
+  2,
+  8381
+ ],
+ "damage_target_player": [
+  2,
+  9713
+ ],
+ "damage_current_player": [
+  2,
+  10000
+ ],
+ "visit_in_the_library": [
+  2,
+  10183
+ ],
+ "visit_inside_the_boars_02_28d9": [
+  2,
+  10457
+ ],
+ "visit_in_the_pub": [
+  2,
+  11216
+ ],
+ "visit_in_the_bank_of_alcabeth": [
+  2,
+  11827
+ ],
+ "visit_in_the_spell_shoppe": [
+  2,
+  12900
+ ],
+ "visit_in_the_general_store": [
+  2,
+  12927
+ ],
+ "visit_in_the_armory": [
+  2,
+  12954
+ ],
+ "visit_in_the_weaponry": [
+  2,
+  12981
+ ],
+ "handle_shop_transaction": [
+  2,
+  13008
+ ],
+ "visit_in_the_city_tele_02_3709": [
+  2,
+  14089
+ ],
+ "visit_at_some_old_ruins": [
+  2,
+  14875
+ ],
+ "visit_in_the_northern_02_3a85": [
+  2,
+  14981
+ ],
+ "visit_in_the_northern_02_3aa0": [
+  2,
+  15008
+ ],
+ "visit_in_the_eastern_m_02_3abb": [
+  2,
+  15035
+ ],
+ "visit_in_the_western_w_02_3ad6": [
+  2,
+  15062
+ ],
+ "visit_in_the_southern_02_3af1": [
+  2,
+  15089
+ ],
+ "visit_in_the_eastern_d_02_3b0c": [
+  2,
+  15116
+ ],
+ "handle_character_creation": [
+  2,
+  15143
+ ],
+ "roll_dice": [
+  2,
+  17425
+ ],
+ "can_afford_price": [
+  2,
+  17502
+ ],
+ "spend_player_money": [
+  2,
+  17628
+ ],
+ "award_player_money": [
+  2,
+  17793
+ ],
+ "restore_player_health": [
+  2,
+  17905
+ ],
+ "check_purchase_level": [
+  2,
+  17968
+ ],
+ "visit_on_an_island": [
+  2,
+  18159
+ ],
+ "visit_by_cliff": [
+  2,
+  18249
+ ],
+ "visit_at_the_bottom_of_cliff": [
+  2,
+  18285
+ ],
+ "match_shop_request": [
+  2,
+  18321
+ ],
+ "visit_by_an_altar_489f": [
+  2,
+  18591
+ ],
+ "visit_by_an_altar_49ba": [
+  2,
+  18874
+ ],
+ "visit_by_an_altar_4ad2": [
+  2,
+  19154
+ ],
+ "visit_by_an_altar": [
+  2,
+  19434
+ ],
+ "visit_by_an_altar_4d02": [
+  2,
+  19714
+ ],
+ "visit_by_an_altar_4e1a": [
+  2,
+  19994
+ ],
+ "visit_in_park": [
+  2,
+  20274
+ ],
+ "visit_in_the_casino": [
+  2,
+  20434
+ ],
+ "visit_in_corridor": [
+  2,
+  20760
+ ],
+ "visit_at_dead_end": [
+  2,
+  21017
+ ],
+ "visit_on_ship": [
+  2,
+  21171
+ ],
+ "visit_by_small_altar": [
+  2,
+  21412
+ ],
+ "visit_by_portcullis": [
+  2,
+  21718
+ ],
+ "visit_in_courtyard": [
+  2,
+  21896
+ ],
+ "visit_in_octagonal_room": [
+  2,
+  22074
+ ],
+ "visit_on_rock_outcropping": [
+  2,
+  22385
+ ],
+ "visit_in_strange_room": [
+  2,
+  22838
+ ],
+ "visit_by_fountain": [
+  2,
+  23211
+ ],
+ "visit_in_misty_forest": [
+  2,
+  23482
+ ],
+ "visit_in_tunnel": [
+  2,
+  23712
+ ],
+ "visit_near_large_tree": [
+  2,
+  23890
+ ],
+ "visit_in_passageway": [
+  2,
+  24040
+ ],
+ "visit_in_mansion": [
+  2,
+  24190
+ ],
+ "visit_in_mansion_5f5c": [
+  2,
+  24412
+ ],
+ "visit_in_dark_room": [
+  2,
+  24590
+ ],
+ "visit_on_porch": [
+  2,
+  24693
+ ],
+ "visit_in_small_library": [
+  2,
+  24871
+ ],
+ "command_save": [
+  2,
+  25049
+ ],
+ "command_forage": [
+  2,
+  25084
+ ],
+ "command_halastrom": [
+  2,
+  25231
+ ],
+ "command_raetem": [
+  2,
+  25336
+ ],
+ "command_kadasim": [
+  2,
+  25441
+ ],
+ "command_taverse": [
+  2,
+  25546
+ ],
+ "command_dienve": [
+  2,
+  25651
+ ],
+ "command_dothyel": [
+  2,
+  25770
+ ],
+ "cast_healing_spell": [
+  2,
+  25889
+ ],
+ "command_besod": [
+  2,
+  26211
+ ],
+ "command_uthvas": [
+  2,
+  26436
+ ],
+ "command_nathrak": [
+  2,
+  26558
+ ],
+ "command_wubwah": [
+  2,
+  26776
+ ],
+ "command_septu": [
+  2,
+  26897
+ ],
+ "command_thoram": [
+  2,
+  27018
+ ],
+ "command_kasha": [
+  2,
+  27139
+ ],
+ "command_panosal": [
+  2,
+  27303
+ ],
+ "command_eat": [
+  2,
+  27409
+ ],
+ "command_drink": [
+  2,
+  27681
+ ],
+ "command_sotol": [
+  2,
+  27892
+ ],
+ "command_rest": [
+  2,
+  28024
+ ],
+ "command_commit": [
+  2,
+  28138
+ ],
+ "command_applaud": [
+  2,
+  28335
+ ],
+ "command_giggle": [
+  2,
+  28408
+ ],
+ "command_jump": [
+  2,
+  28470
+ ],
+ "command_laugh": [
+  2,
+  28532
+ ],
+ "command_shrug": [
+  2,
+  28594
+ ],
+ "command_lie": [
+  2,
+  28667
+ ],
+ "command_choke": [
+  2,
+  28729
+ ],
+ "command_sit": [
+  2,
+  28791
+ ],
+ "command_grovel": [
+  2,
+  28853
+ ],
+ "command_sneer": [
+  2,
+  28926
+ ],
+ "command_cackle": [
+  2,
+  28988
+ ],
+ "command_curse": [
+  2,
+  29050
+ ],
+ "command_chortle": [
+  2,
+  29143
+ ],
+ "command_beg": [
+  2,
+  29225
+ ],
+ "command_cheer": [
+  2,
+  29307
+ ],
+ "command_blush": [
+  2,
+  29389
+ ],
+ "command_gasp": [
+  2,
+  29451
+ ],
+ "command_cower": [
+  2,
+  29513
+ ],
+ "command_bow": [
+  2,
+  29575
+ ],
+ "command_smirk": [
+  2,
+  29637
+ ],
+ "command_chivalry": [
+  2,
+  29710
+ ],
+ "command_boo": [
+  2,
+  29772
+ ],
+ "command_hiss": [
+  2,
+  29834
+ ],
+ "command_frown": [
+  2,
+  29896
+ ],
+ "command_snarl": [
+  2,
+  29958
+ ],
+ "command_pout": [
+  2,
+  30040
+ ],
+ "command_growl": [
+  2,
+  30122
+ ],
+ "command_grunt": [
+  2,
+  30184
+ ],
+ "command_smile": [
+  2,
+  30246
+ ],
+ "command_grin": [
+  2,
+  30308
+ ],
+ "command_dance": [
+  2,
+  30381
+ ],
+ "command_sigh": [
+  2,
+  30443
+ ],
+ "command_sing": [
+  2,
+  30505
+ ],
+ "command_sneeze": [
+  2,
+  30567
+ ],
+ "command_fuss": [
+  2,
+  30629
+ ],
+ "command_smoke": [
+  2,
+  30691
+ ],
+ "command_spit": [
+  2,
+  30764
+ ],
+ "command_snicker": [
+  2,
+  30826
+ ],
+ "command_groan": [
+  2,
+  30899
+ ],
+ "command_moan": [
+  2,
+  30961
+ ],
+ "command_belch": [
+  2,
+  31043
+ ],
+ "command_fart": [
+  2,
+  31105
+ ],
+ "command_yawn": [
+  2,
+  31167
+ ],
+ "command_redeyes": [
+  2,
+  31229
+ ],
+ "command_nod": [
+  2,
+  31291
+ ],
+ "command_bet": [
+  2,
+  31353
+ ],
+ "command_buy": [
+  2,
+  31415
+ ],
+ "command_commune": [
+  2,
+  31477
+ ],
+ "command_act": [
+  2,
+  31539
+ ],
+ "command_barf": [
+  2,
+  31601
+ ],
+ "command_stomp": [
+  2,
+  31663
+ ],
+ "command_bawl": [
+  2,
+  31725
+ ],
+ "command_cough": [
+  2,
+  31807
+ ],
+ "command_chuckle": [
+  2,
+  31869
+ ],
+ "command_whistle": [
+  2,
+  31942
+ ],
+ "command_hum": [
+  2,
+  32004
+ ],
+ "command_blink": [
+  2,
+  32066
+ ],
+ "command_sniff": [
+  2,
+  32139
+ ],
+ "command_snore": [
+  2,
+  32221
+ ],
+ "command_list": [
+  2,
+  32283
+ ],
+ "command_help": [
+  2,
+  32386
+ ],
+ "command_brief": [
+  2,
+  33334
+ ],
+ "command_full": [
+  2,
+  33378
+ ],
+ "command_exp": [
+  2,
+  33422
+ ],
+ "command_gold": [
+  2,
+  33487
+ ],
+ "command_hits": [
+  2,
+  33579
+ ],
+ "command_statistics": [
+  2,
+  33670
+ ],
+ "command_heavens": [
+  2,
+  34152
+ ],
+ "command_ready": [
+  2,
+  34404
+ ],
+ "command_disarm": [
+  2,
+  34856
+ ],
+ "command_wear": [
+  2,
+  35028
+ ],
+ "command_remove": [
+  2,
+  35563
+ ],
+ "command_conjure": [
+  2,
+  35724
+ ],
+ "command_destroy": [
+  2,
+  35883
+ ],
+ "command_make": [
+  2,
+  36044
+ ],
+ "command_god": [
+  2,
+  36269
+ ],
+ "command_quake": [
+  2,
+  36349
+ ],
+ "command_broadcast": [
+  2,
+  36398
+ ],
+ "command_fairy": [
+  2,
+  36469
+ ],
+ "command_bless": [
+  2,
+  36621
+ ],
+ "command_vision": [
+  2,
+  36776
+ ],
+ "allow_default_action": [
+  2,
+  36928
+ ],
+ "is_interaction_verb": [
+  2,
+  36939
+ ],
+ "handle_player_interaction": [
+  2,
+  37078
+ ],
+ "command_rub": [
+  2,
+  37799
+ ],
+ "command_concentrate": [
+  2,
+  38043
+ ],
+ "command_aim": [
+  2,
+  38332
+ ],
+ "visit_ruby_ring": [
+  2,
+  38642
+ ],
+ "command_hide": [
+  2,
+  38841
+ ],
+ "command_unhide": [
+  2,
+  39046
+ ],
+ "activate_amulet_first_effect": [
+  2,
+  39107
+ ],
+ "command_uneektu": [
+  2,
+  39261
+ ],
+ "visit_golden_ring": [
+  2,
+  39362
+ ],
+ "visit_orb": [
+  2,
+  39424
+ ],
+ "activate_amulet_second_effect": [
+  2,
+  39519
+ ],
+ "visit_necklace": [
+  2,
+  39672
+ ],
+ "activate_wand_effect": [
+  2,
+  39767
+ ],
+ "activate_locket_effect": [
+  2,
+  40279
+ ],
+ "visit_darken": [
+  2,
+  40374
+ ],
+ "activate_medallion_effect": [
+  2,
+  40469
+ ],
+ "activate_darken_effect": [
+  2,
+  40639
+ ],
+ "activate_pendant_effect": [
+  2,
+  40892
+ ],
+ "visit_charm": [
+  2,
+  41045
+ ],
+ "visit_darkenrod": [
+  2,
+  41214
+ ],
+ "activate_darkenrod_effect": [
+  2,
+  41309
+ ],
+ "advance_world_tick": [
+  2,
+  41479
+ ],
+ "adjust_player_tick_health": [
+  2,
+  43446
+ ],
+ "announce_player_tick_event": [
+  2,
+  43469
+ ],
+ "command_direction": [
+  2,
+  43529
+ ],
+ "command_whisper": [
+  2,
+  43714
+ ],
+ "command_bellow": [
+  2,
+  44088
+ ],
+ "command_amble": [
+  2,
+  44413
+ ],
+ "command_ass": [
+  2,
+  44916
+ ],
+ "command_charm": [
+  2,
+  44962
+ ],
+ "command_abuse": [
+  2,
+  45000
+ ],
+ "perform_social_action": [
+  2,
+  45038
+ ],
+ "command_give": [
+  2,
+  46154
+ ],
+ "give_inventory_item": [
+  2,
+  46334
+ ],
+ "command_get": [
+  2,
+  47440
+ ],
+ "take_player_item": [
+  2,
+  47750
+ ],
+ "take_location_item": [
+  2,
+  48583
+ ],
+ "command_empty_bea9": [
+  2,
+  48809
+ ],
+ "command_empty_bf89": [
+  2,
+  49033
+ ],
+ "command_empty_c069": [
+  2,
+  49257
+ ],
+ "command_empty_c149": [
+  2,
+  49481
+ ],
+ "command_empty_c229": [
+  2,
+  49705
+ ],
+ "command_empty": [
+  2,
+  49929
+ ],
+ "command_examine": [
+  2,
+  50153
+ ],
+ "command_push": [
+  2,
+  51600
+ ],
+ "transport_target_player": [
+  2,
+  52178
+ ],
+ "command_drop": [
+  2,
+  52377
+ ],
+ "command_wink": [
+  2,
+  52940
+ ],
+ "command_glare": [
+  2,
+  53181
+ ],
+ "broadcast_current_location": [
+  2,
+  53406
+ ],
+ "broadcast_location_mask": [
+  2,
+  53498
+ ],
+ "broadcast_except_player": [
+  2,
+  53610
+ ],
+ "broadcast_location": [
+  2,
+  53718
+ ],
+ "broadcast_online_players": [
+  2,
+  53787
+ ],
+ "reset_location_visit_search": [
+  2,
+  53866
+ ],
+ "open_current_location_exits": [
+  2,
+  53919
+ ],
+ "close_location_exits": [
+  2,
+  54047
+ ],
+ "find_visited_location": [
+  2,
+  54204
+ ],
+ "player_visibility_mask": [
+  2,
+  54320
+ ],
+ "remove_player_from_location": [
+  2,
+  54418
+ ],
+ "move_player_to_location": [
+  2,
+  54570
+ ],
+ "display_location_exits": [
+  2,
+  55324
+ ],
+ "display_location_players": [
+  2,
+  55521
+ ],
+ "get_item_name": [
+  2,
+  55879
+ ],
+ "command_empty_da68": [
+  2,
+  55912
+ ],
+ "display_inventory": [
+  2,
+  56027
+ ],
+ "format_indefinite_item_name": [
+  2,
+  56272
+ ],
+ "format_indefinite_text": [
+  2,
+  56344
+ ],
+ "display_location_items": [
+  2,
+  56465
+ ],
+ "display_location_monsters": [
+  2,
+  56706
+ ],
+ "get_monster_name": [
+  2,
+  56867
+ ],
+ "format_possessive_item_name": [
+  2,
+  56900
+ ],
+ "count_visible_players": [
+  2,
+  56955
+ ],
+ "reset_player_iteration": [
+  2,
+  57069
+ ],
+ "next_visible_player": [
+  2,
+  57103
+ ],
+ "count_location_players": [
+  2,
+  57219
+ ],
+ "shift_command_left": [
+  2,
+  57281
+ ],
+ "shift_command_right": [
+  2,
+  57328
+ ],
+ "find_inventory_item": [
+  2,
+  57375
+ ],
+ "find_location_item": [
+  2,
+  57537
+ ],
+ "find_and_remove_locati_02_e167": [
+  2,
+  57703
+ ],
+ "remove_inventory_item": [
+  2,
+  57905
+ ],
+ "remove_location_item": [
+  2,
+  57969
+ ],
+ "remove_location_monster": [
+  2,
+  58040
+ ],
+ "select_target_player": [
+  2,
+  58128
+ ],
+ "find_visible_player": [
+  2,
+  58264
+ ],
+ "find_location_monster": [
+  2,
+  58398
+ ],
+ "find_online_player": [
+  2,
+  58532
+ ],
+ "strip_command_articles": [
+  2,
+  58629
+ ],
+ "strip_command_prepositions": [
+  2,
+  58893
+ ],
+ "capitalize_command_text": [
+  2,
+  59310
+ ],
+ "send_catalog_message": [
+  2,
+  59399
+ ],
+ "lookup_command": [
+  2,
+  59440
+ ],
+ "dispatch_player_command": [
+  2,
+  59665
+ ],
+ "advance_command_random_state": [
+  2,
+  60163
+ ]
+}

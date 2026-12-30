@@ -1,0 +1,282 @@
+{
+ "symbols": {
+  "_wld_02_74c8": {
+   "segment": 2,
+   "offset": 29896
+  },
+  "_wld_02_7506": {
+   "segment": 2,
+   "offset": 29958
+  },
+  "_wld_02_7558": {
+   "segment": 2,
+   "offset": 30040
+  },
+  "_wld_02_75aa": {
+   "segment": 2,
+   "offset": 30122
+  },
+  "_wld_02_75e8": {
+   "segment": 2,
+   "offset": 30184
+  },
+  "_wld_02_7626": {
+   "segment": 2,
+   "offset": 30246
+  },
+  "_wld_02_7664": {
+   "segment": 2,
+   "offset": 30308
+  },
+  "_wld_02_76ad": {
+   "segment": 2,
+   "offset": 30381
+  },
+  "_wld_02_76eb": {
+   "segment": 2,
+   "offset": 30443
+  },
+  "_wld_02_7729": {
+   "segment": 2,
+   "offset": 30505
+  },
+  "_wld_02_7767": {
+   "segment": 2,
+   "offset": 30567
+  },
+  "_wld_02_77a5": {
+   "segment": 2,
+   "offset": 30629
+  },
+  "_wld_02_77e3": {
+   "segment": 2,
+   "offset": 30691
+  },
+  "_wld_02_782c": {
+   "segment": 2,
+   "offset": 30764
+  },
+  "_wld_02_786a": {
+   "segment": 2,
+   "offset": 30826
+  },
+  "_wld_02_78b3": {
+   "segment": 2,
+   "offset": 30899
+  },
+  "_wld_02_78f1": {
+   "segment": 2,
+   "offset": 30961
+  },
+  "_wld_02_7943": {
+   "segment": 2,
+   "offset": 31043
+  },
+  "_wld_02_7981": {
+   "segment": 2,
+   "offset": 31105
+  },
+  "_wld_02_79bf": {
+   "segment": 2,
+   "offset": 31167
+  },
+  "_wld_02_79fd": {
+   "segment": 2,
+   "offset": 31229
+  },
+  "_wld_02_7a3b": {
+   "segment": 2,
+   "offset": 31291
+  },
+  "_wld_02_d09e": {
+   "segment": 2,
+   "offset": 53406
+  },
+  "_wld_02_aa09": {
+   "segment": 2,
+   "offset": 43529
+  },
+  "_prfmsg": {
+   "module": "MAJORBBS",
+   "ordinal": 476
+  },
+  "_outprf": {
+   "module": "MAJORBBS",
+   "ordinal": 463
+  },
+  "_imp_usrnum": {
+   "module": "MAJORBBS",
+   "ordinal": 628
+  },
+  "_imp_margc": {
+   "module": "MAJORBBS",
+   "ordinal": 401
+  },
+  "_wld_03_1ad7": {
+   "segment": 3,
+   "offset": 6871
+  },
+  "_wld_03_1ac7": {
+   "segment": 3,
+   "offset": 6855
+  },
+  "_wld_03_1acb": {
+   "segment": 3,
+   "offset": 6859
+  },
+  "_wld_03_1ae1": {
+   "segment": 3,
+   "offset": 6881
+  },
+  "_wld_02_32d0": {
+   "segment": 2,
+   "offset": 13008
+  },
+  "_wld_02_3b27": {
+   "segment": 2,
+   "offset": 15143
+  },
+  "_wld_02_4791": {
+   "segment": 2,
+   "offset": 18321
+  },
+  "_abs_03_1add": {
+   "segment": 3,
+   "offset": 6877
+  }
+ },
+ "functions": [
+  {
+   "symbol": "_wld_02_74c8",
+   "segment": 2,
+   "offset": 29896,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_7506",
+   "segment": 2,
+   "offset": 29958,
+   "size": 82
+  },
+  {
+   "symbol": "_wld_02_7558",
+   "segment": 2,
+   "offset": 30040,
+   "size": 82
+  },
+  {
+   "symbol": "_wld_02_75aa",
+   "segment": 2,
+   "offset": 30122,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_75e8",
+   "segment": 2,
+   "offset": 30184,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_7626",
+   "segment": 2,
+   "offset": 30246,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_7664",
+   "segment": 2,
+   "offset": 30308,
+   "size": 73
+  },
+  {
+   "symbol": "_wld_02_76ad",
+   "segment": 2,
+   "offset": 30381,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_76eb",
+   "segment": 2,
+   "offset": 30443,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_7729",
+   "segment": 2,
+   "offset": 30505,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_7767",
+   "segment": 2,
+   "offset": 30567,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_77a5",
+   "segment": 2,
+   "offset": 30629,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_77e3",
+   "segment": 2,
+   "offset": 30691,
+   "size": 73
+  },
+  {
+   "symbol": "_wld_02_782c",
+   "segment": 2,
+   "offset": 30764,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_786a",
+   "segment": 2,
+   "offset": 30826,
+   "size": 73
+  },
+  {
+   "symbol": "_wld_02_78b3",
+   "segment": 2,
+   "offset": 30899,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_78f1",
+   "segment": 2,
+   "offset": 30961,
+   "size": 82
+  },
+  {
+   "symbol": "_wld_02_7943",
+   "segment": 2,
+   "offset": 31043,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_7981",
+   "segment": 2,
+   "offset": 31105,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_79bf",
+   "segment": 2,
+   "offset": 31167,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_79fd",
+   "segment": 2,
+   "offset": 31229,
+   "size": 62
+  },
+  {
+   "symbol": "_wld_02_7a3b",
+   "segment": 2,
+   "offset": 31291,
+   "size": 62
+  }
+ ]
+}
