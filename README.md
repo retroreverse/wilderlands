@@ -27,10 +27,3 @@ python3 build.py --target utils  # support utilities only
 ```
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
-
-## Known Original Bugs & DOS/NT Divergences (For Future Light-Patch Pass)
-
-> Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
-
-- **DOS→NT uppercase type macros / search-and-replace artifacts:** Uses `LONG` (often from lazy DOS 16-bit `int`/`long` → NT Win32 search-and-replace porting).
-
