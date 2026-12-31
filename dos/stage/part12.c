@@ -8,7 +8,7 @@ typedef char wld_int_must_be_16[(sizeof(int)==2)?1:-1];
 typedef char wld_long_must_be_32[(sizeof(long)==4)?1:-1];
 typedef char wld_far_pointer_must_be_32[(sizeof(void far *)==4)?1:-1];
 /* 2:0044 and 2:0063 use record stride 013Bh; field layout unestablished. */
-typedef struct wld_record_opaque { unsigned char bytes[0x13b]; } WLD_RECORD_OPAQUE;
+typedef struct wld_record_opaque { unsigned char bytes[315]; } WLD_RECORD_OPAQUE;
 typedef char wld_record_size_check[(sizeof(WLD_RECORD_OPAQUE)==0x13b)?1:-1];
 /* DS=NE segment 3. These declarations do not establish linker placement. */
 extern int wld_03_1ad7; /* REGISTER_MODULE return, 2:002e */
@@ -52,7 +52,7 @@ long far _loadds wld_02_d430(long flags) {
  if(flags&0x800L) mask=0L;
  else if(flags&0x400L) mask=0x1000L;
  else if(flags&4L) mask=0x1002L;
- else mask=0x10L;
+ else mask=16L;
  return mask;
 }
 extern R far * near current_record;
@@ -190,28 +190,28 @@ extern Command near command_table[];
 void far _loadds wld_02_e911(void) {
  Command far *cmd; char far *p;
  if(margc==0) {
-  if(usrptr->flags&0x8000L) prf(str_0x2022); else prfmsg(0x447);
+  if(usrptr->flags&0x8000L) prf(str_0x2022); else prfmsg(1095);
   outprf(usrnum); return;
  }
  for(p=margv[0];*p;p++) *p=tolower((unsigned char)*p);
  if(!(*(R far * near *)&abs_03_1add)->location->check()) return;
  do {
- if((cmd=wld_02_e830(margv[0],command_table,0x151))!=0) {
-  if(cmd->permission && !hasmkey(5)) { prfmsg(0x446); howbuy(); outprf(usrnum); return; }
+ if((cmd=wld_02_e830(margv[0],command_table,337))!=0) {
+  if(cmd->permission && !hasmkey(5)) { prfmsg(1094); howbuy(); outprf(usrnum); return; }
   if(cmd->permission==3 && !(usrptr->flags&0x40L)) {
-   prfmsg(0x443); break;
+   prfmsg(1091); break;
   }
   cmd->run(); return;
  }
  switch(margc) {
-  case 1: prfmsg(0x443); break;
-  case 2: prfmsg(0x442,margv[0],margv[1]); break;
-  case 3: prfmsg(0x441); break;
-  case 4: prfmsg(0x440,margv[0],margv[1],margv[2],margv[3]); break;
-  default: prfmsg(0x43f); break;
+  case 1: prfmsg(1091); break;
+  case 2: prfmsg(1090,margv[0],margv[1]); break;
+  case 3: prfmsg(1089); break;
+  case 4: prfmsg(1088,margv[0],margv[1],margv[2],margv[3]); break;
+  default: prfmsg(1087); break;
  }
  } while(0);
- outprf(usrnum); prfmsg(0x43e,(*(R far * near *)&abs_03_1add)->name+0x14); wld_02_d09e();
+ outprf(usrnum); prfmsg(1086,(*(R far * near *)&abs_03_1add)->name+0x14); wld_02_d09e();
 }
 #pragma option -k-
 extern unsigned near abs_03_0df3;

@@ -10,10 +10,10 @@ int far wld_02_3b27(int choice);
 int far wld_02_4791(int first, int second, int third);
 typedef struct class02 {char pad[16];int level;} CLASS02;
 typedef struct record02 {
- char pad0[0x58]; int avatar; char pad58[4]; CLASS02 far *classptr;
+ char pad0[88]; int avatar; char pad58[4]; CLASS02 far *classptr;
  int hp,maxhp; char pad66[10]; int capacity; char pad72[12]; int gold,silver;
- char pad82[6]; int state; char pad8a[0x34]; unsigned long xp;
- char padc2[9]; char title[0x36]; int kind; char pad103[16]; char weapon[20], armor[20];
+ char pad82[6]; int state; char pad8a[52]; unsigned long xp;
+ char padc2[9]; char title[54]; int kind; char pad103[16]; char weapon[20], armor[20];
 } RECORD02;
 extern int far wld_02_eb03(void);
 extern void far srand(unsigned seed);
@@ -43,7 +43,7 @@ extern ITEM02 far wld_04_0000[];
 extern void far wld_02_d492(void far *,char far *);
 extern void far wld_02_d52a(void far *,ITEM02 far *,char far *);
 extern void far wld_02_e231(void far *,void far *);
-typedef struct user02 {char pad[0xd5];char sex;} USER02;
+typedef struct user02 {char pad[213];char sex;} USER02;
 extern USER02 far * far usaptr;
 extern char far * far strcpy(char far *,char far *);
 extern void far wld_02_e271(void far *,void far *);
@@ -92,23 +92,23 @@ int far _loadds wld_02_32d0(int choice)
     if(sameas(margv[1],wld_03_14dd[i].name)) {
      int result;
      result=wld_02_445e(wld_03_14dd[i].gold,wld_03_14dd[i].silver);
-     if(result==0) {prfmsg(0x5c1);outprf(usrnum);return 0;}
+     if(result==0) {prfmsg(1473);outprf(usrnum);return 0;}
      if(result==1) {
       if(wld_03_14dd[i].quantity>0) {
-       prfmsg(0x5c3);outprf(usrnum);
+       prfmsg(1475);outprf(usrnum);
        wld_02_44dc(wld_03_14dd[i].gold,wld_03_14dd[i].silver);
        wld_03_14dd[i].quantity=wld_03_14dd[i].quantity-1;
        wld_02_e231((*(RECORD02 far * near *)&abs_03_1add),&wld_03_14dd[i]);
        return 0;
       }
-      prfmsg(0x5c2);outprf(usrnum);return 0;
+      prfmsg(1474);outprf(usrnum);return 0;
      }
     }
     i++;
    } while(i<48);
-   prfmsg(0x61e);outprf(usrnum);return 0;
+   prfmsg(1566);outprf(usrnum);return 0;
   }
-  prfmsg(0x61f);outprf(usrnum);return 0;
+  prfmsg(1567);outprf(usrnum);return 0;
  }
  if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1c8f)))) {
   if((object=wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1]))!=0) {
@@ -117,11 +117,11 @@ int far _loadds wld_02_32d0(int choice)
     if(sameas(*(char far * far *)object,wld_03_14dd[i].name) && wld_03_14dd[i].type==choice) {
      if(wld_03_14dd[i].type==1) {
       if(sameas(*(char far * far *)object,(*(RECORD02 far * near *)&abs_03_1add)->weapon)) {
-       prfmsg(0x5d6);outprf(usrnum);return 0;
+       prfmsg(1494);outprf(usrnum);return 0;
       }
      } else if(wld_03_14dd[i].type==2) {
       if(sameas(*(char far * far *)object,(*(RECORD02 far * near *)&abs_03_1add)->armor)) {
-       prfmsg(0x5d7);outprf(usrnum);return 0;
+       prfmsg(1495);outprf(usrnum);return 0;
       }
      }
     }
@@ -131,22 +131,22 @@ int far _loadds wld_02_32d0(int choice)
   do {
    if(sameas(margv[1],wld_03_14dd[i].name) && wld_03_14dd[i].type==choice) {
     wld_02_e505();wld_02_e60d();
-    if(!wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1])) {prfmsg(0x5c6);outprf(usrnum);return 0;}
+    if(!wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1])) {prfmsg(1478);outprf(usrnum);return 0;}
     wld_03_14dd[i].quantity=wld_03_14dd[i].quantity+1;
     wld_02_4581(wld_03_14dd[i].gold/2,wld_03_14dd[i].silver/2);
-    prfmsg(0x5c5);outprf(usrnum);return 0;
+    prfmsg(1477);outprf(usrnum);return 0;
    }
    i++;
   }while(i<48);
-  prfmsg(0x5c4);outprf(usrnum);return 0;
+  prfmsg(1476);outprf(usrnum);return 0;
  }
  if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1c94)))) {
   btupmt(usrnum,0);
-  prfmsg(0x5bf);outprf(usrnum);
+  prfmsg(1471);outprf(usrnum);
   i=0;
   do {
    if(wld_03_14dd[i].type==choice && wld_03_14dd[i].quantity>0) {
-    prfmsg(0x5c0,wld_02_e7ae(wld_03_14dd[i].name),wld_03_14dd[i].quantity,wld_03_14dd[i].gold,wld_03_14dd[i].silver);
+    prfmsg(1472,wld_02_e7ae(wld_03_14dd[i].name),wld_03_14dd[i].quantity,wld_03_14dd[i].gold,wld_03_14dd[i].silver);
     outprf(usrnum);
    }
    i++;

@@ -15,7 +15,7 @@ typedef char wld_int_must_be_16[(sizeof(int)==2)?1:-1];
 typedef char wld_long_must_be_32[(sizeof(long)==4)?1:-1];
 typedef char wld_far_pointer_must_be_32[(sizeof(void far *)==4)?1:-1];
 /* 2:0044 and 2:0063 use record stride 013Bh; field layout unestablished. */
-typedef struct wld_record_opaque { unsigned char bytes[0x13b]; } WLD_RECORD_OPAQUE;
+typedef struct wld_record_opaque { unsigned char bytes[315]; } WLD_RECORD_OPAQUE;
 typedef char wld_record_size_check[(sizeof(WLD_RECORD_OPAQUE)==0x13b)?1:-1];
 /* DS=NE segment 3. These declarations do not establish linker placement. */
 extern int wld_03_1ad7; /* REGISTER_MODULE return, 2:002e */
@@ -41,7 +41,7 @@ int far _loadds wld_02_600e(void)
         wld_02_e505();
         wld_02_e60d();
         if (wld_02_904b() && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e36))))) {
-            prfmsg(0x345);
+            prfmsg(837);
             outprf(imp_usrnum);
             return 0;
         }
@@ -57,8 +57,8 @@ int far _loadds wld_02_4f32(void)
     wld_02_e505();
     wld_02_e60d();
     if (imp_margc == 2 && sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d6d)))) && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d73))))) {
-        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x554));
-        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_6e70), getmsg(0x55c));
+        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1364));
+        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_6e70), getmsg(1372));
         return 0;
     }
     return 1;
@@ -69,10 +69,10 @@ extern char near abs_03_1dbd[];
 int far _loadds wld_02_54d6(void)
 {
     if (imp_margc == 2 && sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1db8)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1dbd))))) {
-        prfmsg(0x568);
+        prfmsg(1384);
         outprf(imp_usrnum);
-        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x561));
-        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_ad2a), getmsg(0x562));
+        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1377));
+        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_ad2a), getmsg(1378));
         return 0;
     }
     return 1;
@@ -81,10 +81,10 @@ extern char far cb_04_acec[];
 int far _loadds wld_02_5588(void)
 {
     if (imp_margc == 2 && sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1db8)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1dbd))))) {
-        prfmsg(0x568);
+        prfmsg(1384);
         outprf(imp_usrnum);
-        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x563));
-        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_acec), getmsg(0x564));
+        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1379));
+        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_acec), getmsg(1380));
         return 0;
     }
     return 1;
@@ -94,10 +94,10 @@ extern char near abs_03_1e16[];
 int far _loadds wld_02_5ca0(void)
 {
     if (imp_margc == 2 && sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1db8)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e16))))) {
-        prfmsg(0x569);
+        prfmsg(1385);
         outprf(imp_usrnum);
-        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x556));
-        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_b46e), getmsg(0x54e));
+        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1366));
+        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_b46e), getmsg(1358));
         return 0;
     }
     return 1;
@@ -108,8 +108,8 @@ extern char near abs_03_1d8e[];
 int far _loadds wld_02_5d52(void)
 {
     if (imp_margc == 2 && sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e1d)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d8e))))) {
-        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x552));
-        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_c106), getmsg(0x55b));
+        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1362));
+        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_c106), getmsg(1371));
         return 0;
     }
     return 1;
@@ -119,8 +119,8 @@ extern char near abs_03_1e23[];
 int far _loadds wld_02_5de8(void)
 {
     if (imp_margc == 2 && sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e1d)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e23))))) {
-        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x552));
-        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_c144), getmsg(0x55b));
+        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1362));
+        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_c144), getmsg(1371));
         return 0;
     }
     return 1;
@@ -130,10 +130,10 @@ extern char near abs_03_1e30[];
 int far _loadds wld_02_5f5c(void)
 {
     if (imp_margc == 2 && sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1db8)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e30))))) {
-        prfmsg(0x333);
+        prfmsg(819);
         outprf(imp_usrnum);
-        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x557));
-        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_b810), getmsg(0x54f));
+        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1367));
+        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_b810), getmsg(1359));
         return 0;
     }
     return 1;
@@ -144,10 +144,10 @@ extern char near abs_03_1d67[];
 int far _loadds wld_02_6075(void)
 {
     if (imp_margc == 2 && sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e3c)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d67))))) {
-        prfmsg(0x34b);
+        prfmsg(843);
         outprf(imp_usrnum);
-        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x556));
-        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_c182), getmsg(0x54e));
+        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1366));
+        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_c182), getmsg(1358));
         return 0;
     }
     return 1;
@@ -160,23 +160,23 @@ int far _loadds wld_02_4bea(void)
         wld_02_e505();
         wld_02_e60d();
         if (wld_02_904b() && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d5b))))) {
-            prfmsg(0x438);
+            prfmsg(1080);
             outprf(imp_usrnum);
             return 0;
         }
         if (sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d61)))) && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d67)))) && (*(int far *)((*(char far * near *)&abs_03_1add) + (0x88))) == 1) {
             if (wld_02_e01f((*(char far * near *)&abs_03_1add), imp_margv[1])) {
                 if ((*(int far *)((*(char far * near *)&abs_03_1add) + (0x101))) == 4) {
-                    prfmsg(0x43d);
+                    prfmsg(1085);
                     outprf(imp_usrnum);
                     (*(int far *)((*(char far * near *)&abs_03_1add) + (0x88)))++;
                     return 0;
                 }
-                prfmsg(0x43c);
+                prfmsg(1084);
                 outprf(imp_usrnum);
                 return 0;
             }
-            prfmsg(0x43b);
+            prfmsg(1083);
             outprf(imp_usrnum);
             return 0;
         }
@@ -189,23 +189,23 @@ int far _loadds wld_02_4d02(void)
         wld_02_e505();
         wld_02_e60d();
         if (wld_02_904b() && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d5b))))) {
-            prfmsg(0x439);
+            prfmsg(1081);
             outprf(imp_usrnum);
             return 0;
         }
         if (sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d61)))) && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d67)))) && (*(int far *)((*(char far * near *)&abs_03_1add) + (0x88))) == 1) {
             if (wld_02_e01f((*(char far * near *)&abs_03_1add), imp_margv[1])) {
                 if ((*(int far *)((*(char far * near *)&abs_03_1add) + (0x101))) == 1) {
-                    prfmsg(0x43d);
+                    prfmsg(1085);
                     outprf(imp_usrnum);
                     (*(int far *)((*(char far * near *)&abs_03_1add) + (0x88)))++;
                     return 0;
                 }
-                prfmsg(0x43c);
+                prfmsg(1084);
                 outprf(imp_usrnum);
                 return 0;
             }
-            prfmsg(0x43b);
+            prfmsg(1083);
             outprf(imp_usrnum);
             return 0;
         }
@@ -218,23 +218,23 @@ int far _loadds wld_02_4e1a(void)
         wld_02_e505();
         wld_02_e60d();
         if (wld_02_904b() && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d5b))))) {
-            prfmsg(0x43a);
+            prfmsg(1082);
             outprf(imp_usrnum);
             return 0;
         }
         if (sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d61)))) && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d67)))) && (*(int far *)((*(char far * near *)&abs_03_1add) + (0x88))) == 1) {
             if (wld_02_e01f((*(char far * near *)&abs_03_1add), imp_margv[1])) {
                 if ((*(int far *)((*(char far * near *)&abs_03_1add) + (0x101))) == 6) {
-                    prfmsg(0x43d);
+                    prfmsg(1085);
                     outprf(imp_usrnum);
                     (*(int far *)((*(char far * near *)&abs_03_1add) + (0x88)))++;
                     return 0;
                 }
-                prfmsg(0x43c);
+                prfmsg(1084);
                 outprf(imp_usrnum);
                 return 0;
             }
-            prfmsg(0x43b);
+            prfmsg(1083);
             outprf(imp_usrnum);
             return 0;
         }
@@ -261,12 +261,12 @@ int far _loadds wld_02_5118(void)
     wld_02_e60d();
     if (imp_margc == 2) {
         if (wld_02_904b() && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d83))))) {
-            prfmsg(0x42c); outprf(imp_usrnum); return 0;
+            prfmsg(1068); outprf(imp_usrnum); return 0;
         }
         if (sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d88)))) || sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d8e))))) {
-            prfmsg(0x42d); outprf(imp_usrnum);
-            wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x55e));
-            wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_8898), getmsg(0x55d));
+            prfmsg(1069); outprf(imp_usrnum);
+            wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1374));
+            wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_8898), getmsg(1373));
             return 0;
         }
     }
@@ -283,7 +283,7 @@ int far _loadds wld_02_5219(void)
         if (sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d93)))) ||
             (sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d97)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d9c)))))) {
         }
-        prfmsg(0x662); outprf(imp_usrnum); return 0;
+        prfmsg(1634); outprf(imp_usrnum); return 0;
     }
     return 1;
 }
@@ -296,13 +296,13 @@ int far _loadds wld_02_52b3(void)
     if (imp_margc == 2 && sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1c33)))) && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1da7))))) {
         if (wld_02_445e(20L)) {
             (*(int far *)((*(char far * near *)&abs_03_1add) + (0x7e))) = (*(int far *)((*(char far * near *)&abs_03_1add) + (0x7e))) - 20;
-            if (wld_02_4411(2,1) == 1) prfmsg(0x663);
-            else prfmsg(0x664);
-            prfmsg(0x666); outprf(imp_usrnum);
+            if (wld_02_4411(2,1) == 1) prfmsg(1635);
+            else prfmsg(1636);
+            prfmsg(1638); outprf(imp_usrnum);
             imp_usrptr->state = 14;
             return 0;
         }
-        prfmsg(0x665); outprf(imp_usrnum); return 0;
+        prfmsg(1637); outprf(imp_usrnum); return 0;
     }
     return 1;
 }
@@ -312,15 +312,15 @@ extern char near abs_03_1db3[];
 int far _loadds wld_02_53a4(void)
 {
     if (sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1dae))))) {
-        prfmsg(0x668, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e();
+        prfmsg(1640, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e();
         if (sameto((*(char far * near *)&abs_03_1add)+0xda, ((char far *)((void _seg *)_DS + (void near *)(abs_03_1bb4))))) return 1;
-        prfmsg(0x667, (*(char far * near *)&abs_03_1add)+0xda); outprf(imp_usrnum);
-        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x55e));
-        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_8192), getmsg(0x4c4));
+        prfmsg(1639, (*(char far * near *)&abs_03_1add)+0xda); outprf(imp_usrnum);
+        wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1374));
+        wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_8192), getmsg(1220));
         return 0;
     }
     if (imp_margc == 2 && sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1db3)))) && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d5b))))) {
-        prfmsg(0x669); outprf(imp_usrnum); return 0;
+        prfmsg(1641); outprf(imp_usrnum); return 0;
     }
     return 1;
 }
@@ -333,14 +333,14 @@ int far _loadds wld_02_563a(void)
     if (imp_margc == 2) {
         if (sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1dc3)))) ||
             (sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d6d)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1dc6)))))) {
-            prfmsg(0x567); outprf(imp_usrnum);
-            wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x565));
-            wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_b186), getmsg(0x566));
+            prfmsg(1383); outprf(imp_usrnum);
+            wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1381));
+            wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_b186), getmsg(1382));
             return 0;
         }
         if (wld_02_904b() && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1dce))))) {
-            prfmsg(0x66a); outprf(imp_usrnum);
-            prfmsg(0x66b, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e();
+            prfmsg(1642); outprf(imp_usrnum);
+            prfmsg(1643, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e();
         }
     }
     return 1;
@@ -355,16 +355,16 @@ int far _loadds wld_02_5aab(void)
         if (sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1dfc)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e02))))) {
             if (wld_02_4411(10,1) < 7) {
                 wld_02_45f1(35);
-                prfmsg(0x673); outprf(imp_usrnum);
-                prfmsg(0x675, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e(); return 0;
+                prfmsg(1651); outprf(imp_usrnum);
+                prfmsg(1653, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e(); return 0;
             }
             wld_02_2710(30);
-            prfmsg(0x674); outprf(imp_usrnum);
-            prfmsg(0x675, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e(); return 0;
+            prfmsg(1652); outprf(imp_usrnum);
+            prfmsg(1653, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e(); return 0;
         }
         if (wld_02_904b() && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e08))))) {
-            prfmsg(0x676); outprf(imp_usrnum);
-            prfmsg(0x677, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e(); return 0;
+            prfmsg(1654); outprf(imp_usrnum);
+            prfmsg(1655, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e(); return 0;
         }
     }
     return 1;
@@ -376,12 +376,12 @@ int far _loadds wld_02_5bba(void)
         wld_02_e505(); wld_02_e60d();
         if (sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d67)))) || sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e11))))) {
             if ((*(int far *)((*(char far * near *)&abs_03_1add) + (0x88))) > 12) {
-                prfmsg(0x67a); outprf(imp_usrnum);
-                wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(0x55e));
-                wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_b2fa), getmsg(0x55d));
+                prfmsg(1658); outprf(imp_usrnum);
+                wld_02_d492((*(char far * near *)&abs_03_1add), getmsg(1374));
+                wld_02_d52a((*(char far * near *)&abs_03_1add), ((void (far *)(void))cb_04_b2fa), getmsg(1373));
                 return 0;
             }
-            prfmsg(0x679); outprf(imp_usrnum); return 0;
+            prfmsg(1657); outprf(imp_usrnum); return 0;
         }
     }
     return 1;
@@ -392,11 +392,11 @@ int far _loadds wld_02_5e7e(void)
     if (imp_margc > 1) {
         wld_02_e505(); wld_02_e60d();
         if (wld_02_904b() && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e2a))))) {
-            prfmsg(0x32f); outprf(imp_usrnum); return 0;
+            prfmsg(815); outprf(imp_usrnum); return 0;
         }
         if (sameto(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d93)))) && sameto(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1e2a))))) {
-            prfmsg(0x331); outprf(imp_usrnum);
-            prfmsg(0x330, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e(); return 0;
+            prfmsg(817); outprf(imp_usrnum);
+            prfmsg(816, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e(); return 0;
         }
     }
     return 1;
@@ -415,24 +415,24 @@ int far _loadds wld_02_4fd2(void)
             first = wld_02_4411(9,1);
             second = wld_02_4411(9,1);
             third = wld_02_4411(9,1);
-            prfmsg(0x39f, first, second, third); outprf(imp_usrnum);
+            prfmsg(927, first, second, third); outprf(imp_usrnum);
             if (first == second && second == third) prize = 40;
             else if (second == third || first == second) prize = 10;
             else {
-                won = 0; wld_02_44dc(5L); prfmsg(0x3a0);
+                won = 0; wld_02_44dc(5L); prfmsg(928);
             }
             if (won == 1) {
-                prfmsg(0x3a1, prize); wld_02_4581((long)prize);
+                prfmsg(929, prize); wld_02_4581((long)prize);
             }
             outprf(imp_usrnum); return 0;
         }
-        prfmsg(0x5c1); outprf(imp_usrnum); return 0;
+        prfmsg(1473); outprf(imp_usrnum); return 0;
     }
     return 1;
 }
 extern struct {
     char prefix[0xb27e];
-    char text[0x26];
+    char text[38];
     char chars[6];
     int words[6];
     int count;
@@ -454,19 +454,19 @@ int far _loadds wld_02_5771(void)
         if (sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1de0))))) {
             if (!(sameto(imp_margv[2], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1de5)))) || sameto(imp_margv[2], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d5b)))) || sameto(imp_margv[2], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1dee)))))) return 1;
                 if (wld_02_e01f((*(char far * near *)&abs_03_1add), imp_margv[1])) {
-                    prfmsg(0x66c); outprf(imp_usrnum);
-                    prfmsg(0x66d, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e();
+                    prfmsg(1644); outprf(imp_usrnum);
+                    prfmsg(1645, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e();
                     if (data04.count < 1) {
-                        prfmsg(0x66e);
+                        prfmsg(1646);
                         wld_02_d1d6(data_04_b27e);
                         data04.chars[data04.count++] = '/';
                         data04.words[data04.count-1] = data_03_1451;
                     }
                     return 0;
                 }
-                prfmsg(0x66f); outprf(imp_usrnum); return 0;
+                prfmsg(1647); outprf(imp_usrnum); return 0;
         }
-        prfmsg(0x670); outprf(imp_usrnum); return 0;
+        prfmsg(1648); outprf(imp_usrnum); return 0;
     }
     return 1;
 }
@@ -478,17 +478,17 @@ int far _loadds wld_02_5936(void)
         if (sameas(imp_margv[0], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1d61)))) && sameas(imp_margv[1], ((char far *)((void _seg *)_DS + (void near *)(abs_03_1df5))))) {
             if (wld_02_e01f((*(char far * near *)&abs_03_1add), imp_margv[1])) {
                 if ((*(long far *)((*(char far * near *)&abs_03_1add) + (0xba))) & 0x8000L) {
-                    prfmsg(0x671); outprf(imp_usrnum);
-                    prfmsg(0x672, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e();
+                    prfmsg(1649); outprf(imp_usrnum);
+                    prfmsg(1650, (*(char far * near *)&abs_03_1add)+0x1e); wld_02_d09e();
                     return 1;
                 }
                 wld_02_e271((*(long far *)((*(char far * near *)&abs_03_1add) + (0x5e))), &data_03_1a5f);
-                prfmsg(0x423, data_03_1a5f); outprf(imp_usrnum);
-                prfmsg(0x425, (*(char far * near *)&abs_03_1add)+0x1e, imp_margv[1]); wld_02_d09e();
+                prfmsg(1059, data_03_1a5f); outprf(imp_usrnum);
+                prfmsg(1061, (*(char far * near *)&abs_03_1add)+0x1e, imp_margv[1]); wld_02_d09e();
                 (*(long far *)((*(char far * near *)&abs_03_1add) + (0xba))) |= 0x8000L;
                 return 0;
             }
-            prfmsg(0x424); outprf(imp_usrnum); return 0;
+            prfmsg(1060); outprf(imp_usrnum); return 0;
         }
     }
     return 1;

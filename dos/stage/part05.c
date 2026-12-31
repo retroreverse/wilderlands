@@ -12,99 +12,99 @@ void far wld_02_aa09(void);
 extern char far * near abs_03_1add;
 int far _loadds wld_02_6eaf(void)
 {
-    prfmsg(0x4cb, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
+    prfmsg(1227, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
     wld_02_d09e();
-    prfmsg(0x4cc);
+    prfmsg(1228);
     outprf(usrnum);
     return 0;
 }
 /* 2:6ef8..6f35; complete return-terminated function. */
 int far _loadds wld_02_6ef8(void)
 {
-    prfmsg(0x4cd, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1229, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4ce);
+    prfmsg(1230);
     outprf(usrnum);
     return 0;
 }
 /* 2:6f36..6f73; complete return-terminated function. */
 int far _loadds wld_02_6f36(void)
 {
-    prfmsg(0x4cf, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1231, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4d0);
+    prfmsg(1232);
     outprf(usrnum);
     return 0;
 }
 /* 2:6f74..6fb1; complete return-terminated function. */
 int far _loadds wld_02_6f74(void)
 {
-    prfmsg(0x4d1, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1233, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4d2);
+    prfmsg(1234);
     outprf(usrnum);
     return 0;
 }
 /* 2:6fb2..6ffa; complete return-terminated function. */
 int far _loadds wld_02_6fb2(void)
 {
-    prfmsg(0x4d3, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
+    prfmsg(1235, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
     wld_02_d09e();
-    prfmsg(0x4d4);
+    prfmsg(1236);
     outprf(usrnum);
     return 0;
 }
 /* 2:6ffb..7038; complete return-terminated function. */
 int far _loadds wld_02_6ffb(void)
 {
-    prfmsg(0x4d5, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1237, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4d6);
+    prfmsg(1238);
     outprf(usrnum);
     return 0;
 }
 /* 2:7039..7076; complete return-terminated function. */
 int far _loadds wld_02_7039(void)
 {
-    prfmsg(0x4d7, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1239, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4d8);
+    prfmsg(1240);
     outprf(usrnum);
     return 0;
 }
 /* 2:7077..70b4; complete return-terminated function. */
 int far _loadds wld_02_7077(void)
 {
-    prfmsg(0x4d9, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1241, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4da);
+    prfmsg(1242);
     outprf(usrnum);
     return 0;
 }
 /* 2:70b5..70fd; complete return-terminated function. */
 int far _loadds wld_02_70b5(void)
 {
-    prfmsg(0x4db, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
+    prfmsg(1243, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
     wld_02_d09e();
-    prfmsg(0x4dc);
+    prfmsg(1244);
     outprf(usrnum);
     return 0;
 }
 /* 2:70fe..713b; complete return-terminated function. */
 int far _loadds wld_02_70fe(void)
 {
-    prfmsg(0x4dd, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1245, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4de);
+    prfmsg(1246);
     outprf(usrnum);
     return 0;
 }
 /* 2:713c..7179; complete return-terminated function. */
 int far _loadds wld_02_713c(void)
 {
-    prfmsg(0x4df, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1247, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4e0);
+    prfmsg(1248);
     outprf(usrnum);
     return 0;
 }
@@ -112,9 +112,9 @@ int far _loadds wld_02_713c(void)
 int far _loadds wld_02_717a(void)
 {
     if (margc == 1) {
-        prfmsg(0x4e1, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
+        prfmsg(1249, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
         wld_02_d09e();
-        prfmsg(0x4e2);
+        prfmsg(1250);
         outprf(usrnum);
     } else {
         wld_02_aa09();
@@ -125,9 +125,9 @@ int far _loadds wld_02_717a(void)
 int far _loadds wld_02_71d7(void)
 {
     if (margc == 1) {
-        prfmsg(0x4e3, (*(char far * near *)&abs_03_1add) + 0x32);
+        prfmsg(1251, (*(char far * near *)&abs_03_1add) + 0x32);
         wld_02_d09e();
-        prfmsg(0x4e4);
+        prfmsg(1252);
         outprf(usrnum);
     } else {
         wld_02_aa09();
@@ -138,9 +138,9 @@ int far _loadds wld_02_71d7(void)
 int far _loadds wld_02_7229(void)
 {
     if (margc == 1) {
-        prfmsg(0x4e5, (*(char far * near *)&abs_03_1add) + 0x32);
+        prfmsg(1253, (*(char far * near *)&abs_03_1add) + 0x32);
         wld_02_d09e();
-        prfmsg(0x4e6);
+        prfmsg(1254);
         outprf(usrnum);
     } else {
         wld_02_aa09();
@@ -151,9 +151,9 @@ int far _loadds wld_02_7229(void)
 int far _loadds wld_02_727b(void)
 {
     if (margc == 1) {
-        prfmsg(0x4e7, (*(char far * near *)&abs_03_1add) + 0x32);
+        prfmsg(1255, (*(char far * near *)&abs_03_1add) + 0x32);
         wld_02_d09e();
-        prfmsg(0x4e8);
+        prfmsg(1256);
         outprf(usrnum);
     } else {
         wld_02_aa09();
@@ -163,72 +163,72 @@ int far _loadds wld_02_727b(void)
 /* 2:72cd..730a; complete return-terminated function. */
 int far _loadds wld_02_72cd(void)
 {
-    prfmsg(0x4e9, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1257, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4ea);
+    prfmsg(1258);
     outprf(usrnum);
     return 0;
 }
 /* 2:730b..7348; complete return-terminated function. */
 int far _loadds wld_02_730b(void)
 {
-    prfmsg(0x4eb, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1259, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4ec);
+    prfmsg(1260);
     outprf(usrnum);
     return 0;
 }
 /* 2:7349..7386; complete return-terminated function. */
 int far _loadds wld_02_7349(void)
 {
-    prfmsg(0x4ed, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1261, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4ee);
+    prfmsg(1262);
     outprf(usrnum);
     return 0;
 }
 /* 2:7387..73c4; complete return-terminated function. */
 int far _loadds wld_02_7387(void)
 {
-    prfmsg(0x4ef, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1263, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4f0);
+    prfmsg(1264);
     outprf(usrnum);
     return 0;
 }
 /* 2:73c5..740d; complete return-terminated function. */
 int far _loadds wld_02_73c5(void)
 {
-    prfmsg(0x4f1, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
+    prfmsg(1265, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
     wld_02_d09e();
-    prfmsg(0x4f2);
+    prfmsg(1266);
     outprf(usrnum);
     return 0;
 }
 /* 2:740e..744b; complete return-terminated function. */
 int far _loadds wld_02_740e(void)
 {
-    prfmsg(0x4f3, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1267, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4f4);
+    prfmsg(1268);
     outprf(usrnum);
     return 0;
 }
 /* 2:744c..7489; complete return-terminated function. */
 int far _loadds wld_02_744c(void)
 {
-    prfmsg(0x4f5, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1269, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4f6);
+    prfmsg(1270);
     outprf(usrnum);
     return 0;
 }
 /* 2:748a..74c7; complete return-terminated function. */
 int far _loadds wld_02_748a(void)
 {
-    prfmsg(0x4f7, (*(char far * near *)&abs_03_1add) + 0x32);
+    prfmsg(1271, (*(char far * near *)&abs_03_1add) + 0x32);
     wld_02_d09e();
-    prfmsg(0x4f8);
+    prfmsg(1272);
     outprf(usrnum);
     return 0;
 }

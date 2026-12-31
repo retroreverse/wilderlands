@@ -6,7 +6,7 @@ typedef char wld_int_must_be_16[(sizeof(int)==2)?1:-1];
 typedef char wld_long_must_be_32[(sizeof(long)==4)?1:-1];
 typedef char wld_far_pointer_must_be_32[(sizeof(void far *)==4)?1:-1];
 /* 2:0044 and 2:0063 use record stride 013Bh; field layout unestablished. */
-typedef struct wld_record_opaque { unsigned char bytes[0x13b]; } WLD_RECORD_OPAQUE;
+typedef struct wld_record_opaque { unsigned char bytes[315]; } WLD_RECORD_OPAQUE;
 typedef char wld_record_size_check[(sizeof(WLD_RECORD_OPAQUE)==0x13b)?1:-1];
 /* DS=NE segment 3. These declarations do not establish linker placement. */
 extern int wld_03_1ad7; /* REGISTER_MODULE return, 2:002e */
@@ -84,13 +84,13 @@ int far _loadds wld_02_4411(int sides,int count) {
  return total;
 }
 void far _loadds wld_02_2710(int damage) {
- if(((*(int far *)((char far *)(current_record)+(0x62)))-=damage)<=0) {
-  prfmsg(0x59b);outprf(shard_usrnum);
-  (*(int far *)((char far *)(current_record)+(0x7e)))=(*(int far *)((char far *)(current_record)+(0x80)))=0;
-  (*(int far *)((char far *)(current_record)+(0x64)))=(*(int far *)((char far *)(current_record)+(0x64)))-wld_02_4411(5,1);
-  (*(int far *)((char far *)(current_record)+(0x62)))=(*(int far *)((char far *)(current_record)+(0x64)))/2;
-  wld_02_d492(current_record,getmsg(0x648));
-  wld_02_d52a(current_record,&locations[23],getmsg(0x647));
+ if(((*(int far *)((char far *)(current_record)+(98)))-=damage)<=0) {
+  prfmsg(1435);outprf(shard_usrnum);
+  (*(int far *)((char far *)(current_record)+(126)))=(*(int far *)((char far *)(current_record)+(128)))=0;
+  (*(int far *)((char far *)(current_record)+(100)))=(*(int far *)((char far *)(current_record)+(100)))-wld_02_4411(5,1);
+  (*(int far *)((char far *)(current_record)+(98)))=(*(int far *)((char far *)(current_record)+(100)))/2;
+  wld_02_d492(current_record,getmsg(1608));
+  wld_02_d52a(current_record,&locations[23],getmsg(1607));
  }
 }
 void far _loadds wld_02_d0fa(R far *r, long mask) {
@@ -149,7 +149,7 @@ long far _loadds wld_02_d430(long flags) {
  if(flags&0x800L) mask=0L;
  else if(flags&0x400L) mask=0x1000L;
  else if(flags&4L) mask=0x1002L;
- else mask=0x10L;
+ else mask=16L;
  return mask;
 }
 void far _loadds wld_02_d492(R far *r, char far *s) {
@@ -163,7 +163,7 @@ void far _loadds wld_02_d52a(R far *r,L far *l,char far *s) {
  int i,j;
  r->next=l->head;l->head=r;r->location=l;
  prf(str_0x220c,r->name,s);wld_02_d0fa(r,wld_02_d430(r->mask));
- if(r->flags&1) { prfmsg(50); prfmsg(0x632,r->location->name); }
+ if(r->flags&1) { prfmsg(50); prfmsg(1586,r->location->name); }
  else { prfmsg(50);prfmsg(*(int far *)((char far *)r->location+4)); }
  prfmsg(52);wld_02_d81c();wld_02_d8e1(r);wld_02_dd82(r);wld_02_dc91(r);
  if((current_record->location->kind!=1 || current_record->location->kind!=2 || current_record->location->kind!=21)
@@ -171,8 +171,8 @@ void far _loadds wld_02_d52a(R far *r,L far *l,char far *s) {
   i=wld_02_4411(current_record->location->skill_count,1)-1;
   if(skills[current_record->location->skills[i]].strength>2) {
    j=wld_02_4411(5,1)+skills[current_record->location->skills[i]].bonus+skills[current_record->location->skills[i]].half/2-current_record->defense;
-   if(j>0) {prfmsg(0x5e2,skills[current_record->location->skills[i]].name,skills[current_record->location->skills[i]].desc,j);wld_02_2710(j);}
-   else prfmsg(0x594,skills[current_record->location->skills[i]].name);
+   if(j>0) {prfmsg(1506,skills[current_record->location->skills[i]].name,skills[current_record->location->skills[i]].desc,j);wld_02_2710(j);}
+   else prfmsg(1428,skills[current_record->location->skills[i]].name);
   }
  }
  if(current_record->location->skill_count>0 && skills[current_record->location->skills[0]].special==1 && wld_02_4411(3,1)==1)
@@ -180,7 +180,7 @@ void far _loadds wld_02_d52a(R far *r,L far *l,char far *s) {
  outprf(r->terminal);
 }
 void far _loadds wld_02_d81c(void) {
- prfmsg(0x432);
+ prfmsg(1074);
  if(current_record->location->exits[0]!=255) prf(str_0x2221);
  if(current_record->location->exits[1]!=255) prf(str_0x2224);
  if(current_record->location->exits[2]!=255) prf(str_0x2227);
@@ -198,11 +198,11 @@ void far _loadds wld_02_d8e1(R far *r) {
   p=r->location->items;
   n=r->location->count;
   switch(n) {
-  case 0: prfmsg(0x633,text);break;
-  case 1: prfmsg(0x634,wld_02_da47(p[0]),text);break;
-  case 2: prfmsg(0x635,wld_02_da47(p[0]));prfmsg(0x636,wld_02_da47(p[1]),text);break;
-  default: prfmsg(0x637);for(i=0;i<n-1;i++) prfmsg(0x638,wld_02_da47(p[i]));
-   prfmsg(0x639,wld_02_da47(p[n-1]),text);break;
+  case 0: prfmsg(1587,text);break;
+  case 1: prfmsg(1588,wld_02_da47(p[0]),text);break;
+  case 2: prfmsg(1589,wld_02_da47(p[0]));prfmsg(1590,wld_02_da47(p[1]),text);break;
+  default: prfmsg(1591);for(i=0;i<n-1;i++) prfmsg(1592,wld_02_da47(p[i]));
+   prfmsg(1593,wld_02_da47(p[n-1]),text);break;
   }
  }
 }
@@ -210,19 +210,19 @@ char far * far _loadds wld_02_da47(int n) {
  return wld_02_dbd0(&item_names[n]);
 }
 int far _loadds wld_02_da68(void) {
- prfmsg(0x63a);wld_02_dadb(current_record);outprf(shard_usrnum);
- if(current_record->flags&2) { prfmsg(0x63b,(char far *)current_record+0x32,(char far *)current_record+0x5a);wld_02_d0fa(current_record,16L); }
+ prfmsg(1594);wld_02_dadb(current_record);outprf(shard_usrnum);
+ if(current_record->flags&2) { prfmsg(1595,(char far *)current_record+0x32,(char far *)current_record+0x5a);wld_02_d0fa(current_record,16L); }
  return 0;
 }
 void far _loadds wld_02_dadb(R far *r) {
  L far * far *p; int n,last; int i;
  p=r->inventory;
  switch(n=r->count) {
- case 0:prfmsg(0x63c);break;
- case 1:prfmsg(0x63d,wld_02_dbd0(p[0]));break;
- case 2:prfmsg(0x63e,wld_02_dbd0(p[0]));prfmsg(0x63f,wld_02_dbd0(p[1]));break;
- default:for(i=0;i<(last=n-1);i++) prfmsg(0x640,wld_02_dbd0(p[i]));
-  prfmsg(0x641,wld_02_dbd0(p[last]));break;
+ case 0:prfmsg(1596);break;
+ case 1:prfmsg(1597,wld_02_dbd0(p[0]));break;
+ case 2:prfmsg(1598,wld_02_dbd0(p[0]));prfmsg(1599,wld_02_dbd0(p[1]));break;
+ default:for(i=0;i<(last=n-1);i++) prfmsg(1600,wld_02_dbd0(p[i]));
+  prfmsg(1601,wld_02_dbd0(p[last]));break;
  }
 }
 char far * far _loadds wld_02_dbd0(void far *v) {
@@ -241,10 +241,10 @@ void far _loadds wld_02_dc91(R far *r) {
  if(r->mask&16L) {
   wld_02_deed(r);
   switch(n=wld_02_de7b(r)) {
-  case 1:prfmsg(0x642,wld_02_df0f(r)+30);break;
-  case 2:prfmsg(0x643,wld_02_df0f(r)+30,wld_02_df0f(r)+30);break;
-  default:prfmsg(0x644);for(i=0;i<n-1;i++) prfmsg(0x645,wld_02_df0f(r)+30);
-   prfmsg(0x646,wld_02_df0f(r)+50);break;
+  case 1:prfmsg(1602,wld_02_df0f(r)+30);break;
+  case 2:prfmsg(1603,wld_02_df0f(r)+30,wld_02_df0f(r)+30);break;
+  default:prfmsg(1604);for(i=0;i<n-1;i++) prfmsg(1605,wld_02_df0f(r)+30);
+   prfmsg(1606,wld_02_df0f(r)+50);break;
   case 0:;
   }
  }
@@ -255,9 +255,9 @@ void far _loadds wld_02_dd82(R far *r) {
  unsigned char far *p; int i,n;
  p=r->location->skills;n=r->location->skill_count;
  switch(n) {
- case 1:prfmsg(0x5d8,wld_02_de23(p[0]));break;
- default:prfmsg(0x637);for(i=0;i<n-1;i++) prfmsg(0x5da,wld_02_de23(p[i]));
-  prfmsg(0x5db,wld_02_de23(p[n-1]));break;
+ case 1:prfmsg(1496,wld_02_de23(p[0]));break;
+ default:prfmsg(1591);for(i=0;i<n-1;i++) prfmsg(1498,wld_02_de23(p[i]));
+  prfmsg(1499,wld_02_de23(p[n-1]));break;
  case 0:;
  }
 }

@@ -33,7 +33,7 @@ typedef struct {
 } WLD_LOCATION;
 typedef struct { char bytes[30]; } WLD_ITEM;
 typedef struct {
-    char s0000[0x1e];
+    char s0000[30];
     char s001e[20];
     char s0032[34];
     int channel, flags, sex;
@@ -226,14 +226,14 @@ int far _loadds wld_02_00bf()
     wld_03_1add = wld_03_1ae1 + usrnum;
     if (sameas(margv[0],wld_03_1b04) || sameas(margv[0],wld_03_1b09)) {
         if (usrptr->state == 6 || usrptr->state == 7 || usrptr->state == 7 || usrptr->state == 8) {
-            prfmsg(0x5be);
+            prfmsg(1470);
             outprf(usrnum);
         } else if ((*(int far *)((char far *)(wld_03_1add)+(0x56)))&2) {
-            wld_02_d492(wld_03_1add,getmsg(0x4c8));
-            prfmsg(0x4c0);
-            prfmsg(0x33);
-            prfmsg(0x36);
-            prfmsg(0x34);
+            wld_02_d492(wld_03_1add,getmsg(1224));
+            prfmsg(1216);
+            prfmsg(51);
+            prfmsg(54);
+            prfmsg(52);
             (*(int far *)((char far *)(wld_03_1add)+(0x56))) &= ~2;
             btupmt(usrnum,0);
             return 0;
@@ -242,52 +242,52 @@ int far _loadds wld_02_00bf()
     switch (usrptr->state) {
     case 0:
         if ((*(int far *)((char far *)(wld_03_1add)+(0x56)))&4) {
-            prfmsg(0x35);
-            prfmsg(0x33);
-            prfmsg(0x36);
-            prfmsg(0x34);
-            prfmsg(0x4bf,wld_03_1add->s001e);
+            prfmsg(53);
+            prfmsg(51);
+            prfmsg(54);
+            prfmsg(52);
+            prfmsg(1215,wld_03_1add->s001e);
             outprf(usrnum);
             strcpy(wld_03_1add->s0113,wld_03_1b0b);
-            (*(int far *)((char far *)(wld_03_1add)+(0xf9))) = 0;
-            (*(int far *)((char far *)(wld_03_1add)+(0xf7))) = 0;
+            (*(int far *)((char far *)(wld_03_1add)+(249))) = 0;
+            (*(int far *)((char far *)(wld_03_1add)+(247))) = 0;
             strcpy(wld_03_1add->s0127,wld_03_1b11);
             if (sameas(wld_03_1add->s00cb,wld_03_1b19))
-                (*(int far *)((char far *)(wld_03_1add)+(0x88))) = 0;
+                (*(int far *)((char far *)(wld_03_1add)+(136))) = 0;
             wld_02_da68();
             (*(int far *)((char far *)(wld_03_1add)+(0x56))) |= 2;
-            (*(int far *)((char far *)(wld_03_1add)+(0x54))) = usrnum;
+            (*(int far *)((char far *)(wld_03_1add)+(84))) = usrnum;
             if ((*(int far *)((char far *)(wld_03_1add)+(0x56)))&8)
-                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(0x4c3));
+                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(1219));
             else
-                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(0x4c4));
+                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(1220));
             usrptr->state = 5;
         } else if (obtbtv(wld_03_1add,usaptr,0,5)) {
             wld_02_18f2();
             (*(int far *)((char far *)(wld_03_1add)+(0x56))) &= ~2;
-            prfmsg(0x4c1);
+            prfmsg(1217);
             wld_02_d21b();
-            prfmsg(0x35);
-            prfmsg(0x33);
-            prfmsg(0x36);
-            prfmsg(0x34);
-            prfmsg(0x4bf,wld_03_1add->s001e);
-            (*(int far *)((char far *)(wld_03_1add)+(0xf7))) = 0;
+            prfmsg(53);
+            prfmsg(51);
+            prfmsg(54);
+            prfmsg(52);
+            prfmsg(1215,wld_03_1add->s001e);
+            (*(int far *)((char far *)(wld_03_1add)+(247))) = 0;
             strcpy(wld_03_1add->s0113,wld_03_1b0b);
-            (*(int far *)((char far *)(wld_03_1add)+(0xf9))) = 0;
+            (*(int far *)((char far *)(wld_03_1add)+(249))) = 0;
             strcpy(wld_03_1add->s0127,wld_03_1b11);
             if (sameas(wld_03_1add->s00cb,wld_03_1b19))
-                (*(int far *)((char far *)(wld_03_1add)+(0x88))) = 0;
+                (*(int far *)((char far *)(wld_03_1add)+(136))) = 0;
             wld_02_da68();
-            (*(int far *)((char far *)(wld_03_1add)+(0x54))) = usrnum;
+            (*(int far *)((char far *)(wld_03_1add)+(84))) = usrnum;
             (*(int far *)((char far *)(wld_03_1add)+(0x56))) |= 2;
             if ((*(int far *)((char far *)(wld_03_1add)+(0x56)))&8)
-                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(0x4c5));
+                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(1221));
             else
-                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(0x4c6));
+                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(1222));
             usrptr->state = 5;
         } else {
-            prfmsg(0x15);
+            prfmsg(21);
             outprf(usrnum);
             wld_03_1add->location = wld_04_0000;
             wld_02_1483(usrnum);
@@ -296,60 +296,60 @@ int far _loadds wld_02_00bf()
             wld_02_18f2();
             usrptr->state = 1;
         }
-        btupmt(usrnum,0x3e);
+        btupmt(usrnum,62);
         break;
     case 1:
-        prfmsg(0x16);
+        prfmsg(22);
         outprf(usrnum);
         usrptr->state = 2;
         break;
     case 2:
-        prfmsg(0x17);
+        prfmsg(23);
         outprf(usrnum);
         usrptr->state = 6;
         break;
     case 3:
-        prfmsg(0x4c2);
+        prfmsg(1218);
         wld_02_d21b();
         (*(int far *)((char far *)(wld_03_1add)+(0x56))) |= 2;
-        wld_02_d52a(wld_03_1add,wld_04_0592,getmsg(0x4c7));
+        wld_02_d52a(wld_03_1add,wld_04_0592,getmsg(1223));
         usrptr->state = 5;
         break;
     case 4:
-        prfmsg(0x17);
+        prfmsg(23);
         outprf(usrnum);
         usrptr->state = 5;
         break;
     case 5:
         if (wld_02_4411(100,1) == 40) {
-            (*(long far *)((char far *)(wld_03_1add)+(0xbe))) = (*(long far *)((char far *)(wld_03_1add)+(0xbe))) + 20;
+            (*(long far *)((char far *)(wld_03_1add)+(190))) = (*(long far *)((char far *)(wld_03_1add)+(190))) + 20;
             if (wld_03_1add->location->type == 3) {
                 roll = wld_02_4411(5,1);
                 switch (roll) {
                 case 1:
-                    prfmsg(0x649);
+                    prfmsg(1609);
                     outprf(usrnum);
                     usrptr->state = 12;
                     break;
                 case 2:
-                    prfmsg(0x64a);
+                    prfmsg(1610);
                     outprf(usrnum);
                     usrptr->state = 11;
                     break;
                 case 3:
-                    prfmsg(0x64c);
+                    prfmsg(1612);
                     outprf(usrnum);
-                    (*(int far *)((char far *)(wld_03_1add)+(0x7e))) = 0;
-                    (*(int far *)((char far *)(wld_03_1add)+(0x80))) = 0;
+                    (*(int far *)((char far *)(wld_03_1add)+(126))) = 0;
+                    (*(int far *)((char far *)(wld_03_1add)+(128))) = 0;
                     usrptr->state = 11;
                     break;
                 case 4:
-                    prfmsg(0x64e);
+                    prfmsg(1614);
                     outprf(usrnum);
                     usrptr->state = 11;
                     break;
                 case 5:
-                    prfmsg(0x64f);
+                    prfmsg(1615);
                     outprf(usrnum);
                     usrptr->state = 11;
                     break;
@@ -358,18 +358,18 @@ int far _loadds wld_02_00bf()
                 roll = wld_02_4411(2,1);
                 switch (roll) {
                 case 1:
-                    prfmsg(0x64b);
+                    prfmsg(1611);
                     usrptr->state = 11;
                     break;
                 case 2:
-                    prfmsg(0x650);
-                    prfmsg(0x651);
+                    prfmsg(1616);
+                    prfmsg(1617);
                     usrptr->state = 13;
                     break;
                 }
                 outprf(usrnum);
             } else {
-                prfmsg(0x64d);
+                prfmsg(1613);
                 usrptr->state = 11;
                 outprf(usrnum);
             }
@@ -387,21 +387,21 @@ int far _loadds wld_02_00bf()
         break;
     case 6:
         wld_02_1648(usrnum);
-        prfmsg(0x56b);
+        prfmsg(1387);
         outprf(usrnum);
         usrptr->state = 7;
         break;
     case 7:
         if (strlen(margv[0]) < 3 || strlen(margv[0]) > 19 || margc > 1) {
             usrptr->state = 7;
-            prfmsg(0x431);
-            prfmsg(0x56b);
+            prfmsg(1073);
+            prfmsg(1387);
             outprf(usrnum);
         } else {
             zonkhl(margv[0]);
             strcpy(wld_03_1add->s001e,margv[0]);
             strcpy(wld_03_1add->s0032,wld_03_1add->s001e);
-            prfmsg(0x56d);
+            prfmsg(1389);
             outprf(usrnum);
             usrptr->state = 8;
         }
@@ -409,52 +409,52 @@ int far _loadds wld_02_00bf()
     case 8:
         state = 8;
         if (sameas(margv[0],wld_03_1b49)) {
-            strcpy((char far *)wld_03_1add+0xc2,wld_03_1b4b);
-            (*(int far *)((char far *)(wld_03_1add)+(0x72))) = 9;
-            (*(int far *)((char far *)(wld_03_1add)+(0x78))) = 9;
-            (*(int far *)((char far *)(wld_03_1add)+(0x74))) = 10;
-            (*(int far *)((char far *)(wld_03_1add)+(0x76))) = 9;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7a))) = 7;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7c))) = 7;
+            strcpy((char far *)wld_03_1add+194,wld_03_1b4b);
+            (*(int far *)((char far *)(wld_03_1add)+(114))) = 9;
+            (*(int far *)((char far *)(wld_03_1add)+(120))) = 9;
+            (*(int far *)((char far *)(wld_03_1add)+(116))) = 10;
+            (*(int far *)((char far *)(wld_03_1add)+(118))) = 9;
+            (*(int far *)((char far *)(wld_03_1add)+(122))) = 7;
+            (*(int far *)((char far *)(wld_03_1add)+(124))) = 7;
             state = 9;
         }
         if (sameas(margv[0],wld_03_1b4f)) {
-            strcpy((char far *)wld_03_1add+0xc2,wld_03_1b51);
-            (*(int far *)((char far *)(wld_03_1add)+(0x72))) = 11;
-            (*(int far *)((char far *)(wld_03_1add)+(0x78))) = 8;
-            (*(int far *)((char far *)(wld_03_1add)+(0x74))) = 7;
-            (*(int far *)((char far *)(wld_03_1add)+(0x76))) = 8;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7a))) = 7;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7c))) = 10;
+            strcpy((char far *)wld_03_1add+194,wld_03_1b51);
+            (*(int far *)((char far *)(wld_03_1add)+(114))) = 11;
+            (*(int far *)((char far *)(wld_03_1add)+(120))) = 8;
+            (*(int far *)((char far *)(wld_03_1add)+(116))) = 7;
+            (*(int far *)((char far *)(wld_03_1add)+(118))) = 8;
+            (*(int far *)((char far *)(wld_03_1add)+(122))) = 7;
+            (*(int far *)((char far *)(wld_03_1add)+(124))) = 10;
             state = 9;
         }
         if (sameas(margv[0],wld_03_1b57)) {
-            strcpy((char far *)wld_03_1add+0xc2,wld_03_1b59);
-            (*(int far *)((char far *)(wld_03_1add)+(0x72))) = 9;
-            (*(int far *)((char far *)(wld_03_1add)+(0x78))) = 8;
-            (*(int far *)((char far *)(wld_03_1add)+(0x74))) = 10;
-            (*(int far *)((char far *)(wld_03_1add)+(0x76))) = 10;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7a))) = 7;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7c))) = 7;
+            strcpy((char far *)wld_03_1add+194,wld_03_1b59);
+            (*(int far *)((char far *)(wld_03_1add)+(114))) = 9;
+            (*(int far *)((char far *)(wld_03_1add)+(120))) = 8;
+            (*(int far *)((char far *)(wld_03_1add)+(116))) = 10;
+            (*(int far *)((char far *)(wld_03_1add)+(118))) = 10;
+            (*(int far *)((char far *)(wld_03_1add)+(122))) = 7;
+            (*(int far *)((char far *)(wld_03_1add)+(124))) = 7;
             state = 9;
         }
         if (sameas(margv[0],wld_03_1b5f)) {
-            strcpy((char far *)wld_03_1add+0xc2,wld_03_1b61);
-            (*(int far *)((char far *)(wld_03_1add)+(0x72))) = 10;
-            (*(int far *)((char far *)(wld_03_1add)+(0x78))) = 11;
-            (*(int far *)((char far *)(wld_03_1add)+(0x74))) = 8;
-            (*(int far *)((char far *)(wld_03_1add)+(0x76))) = 8;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7a))) = 7;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7c))) = 7;
+            strcpy((char far *)wld_03_1add+194,wld_03_1b61);
+            (*(int far *)((char far *)(wld_03_1add)+(114))) = 10;
+            (*(int far *)((char far *)(wld_03_1add)+(120))) = 11;
+            (*(int far *)((char far *)(wld_03_1add)+(116))) = 8;
+            (*(int far *)((char far *)(wld_03_1add)+(118))) = 8;
+            (*(int far *)((char far *)(wld_03_1add)+(122))) = 7;
+            (*(int far *)((char far *)(wld_03_1add)+(124))) = 7;
             state = 9;
         }
         if (state == 8) {
-            prfmsg(0x56e);
-            prfmsg(0x56d);
+            prfmsg(1390);
+            prfmsg(1389);
             outprf(usrnum);
         }
         if (state != 8) {
-            prfmsg(0x56c);
+            prfmsg(1388);
             outprf(usrnum);
         }
         usrptr->state = state;
@@ -462,32 +462,32 @@ int far _loadds wld_02_00bf()
     case 9:
         state = 9;
         if (sameas(margv[0],wld_03_1b49)) {
-            strcpy((char far *)wld_03_1add+0xe8,wld_03_1b6a);
+            strcpy((char far *)wld_03_1add+232,wld_03_1b6a);
             state = 3;
         }
         if (sameas(margv[0],wld_03_1b4f)) {
-            strcpy((char far *)wld_03_1add+0xe8,wld_03_1b73);
+            strcpy((char far *)wld_03_1add+232,wld_03_1b73);
             state = 3;
         }
         if (sameas(margv[0],wld_03_1b57)) {
-            strcpy((char far *)wld_03_1add+0xe8,wld_03_1b82);
+            strcpy((char far *)wld_03_1add+232,wld_03_1b82);
             state = 3;
         }
         if (sameas(margv[0],wld_03_1b5f)) {
-            strcpy((char far *)wld_03_1add+0xe8,wld_03_1b8c);
+            strcpy((char far *)wld_03_1add+232,wld_03_1b8c);
             state = 3;
         }
         if (sameas(margv[0],wld_03_1b96)) {
-            strcpy((char far *)wld_03_1add+0xe8,wld_03_1b98);
+            strcpy((char far *)wld_03_1add+232,wld_03_1b98);
             state = 3;
         }
         if (state == 9) {
-            prfmsg(0x56e);
-            prfmsg(0x56c);
+            prfmsg(1390);
+            prfmsg(1388);
             outprf(usrnum);
         }
         if (state == 3) {
-            prfmsg(0x56f);
+            prfmsg(1391);
             outprf(usrnum);
         }
         usrptr->state = state;
@@ -495,24 +495,24 @@ int far _loadds wld_02_00bf()
     case 10:
         if (sameto(margv[0],wld_03_1add->location->password) && strlen(margv[0]) == 4 &&
             !sameto(wld_03_1ba1,wld_03_1add->location->password)) {
-            prfmsg(0x56a);
+            prfmsg(1386);
             outprf(usrnum);
-            wld_02_d492(wld_03_1add,getmsg(0x54b));
-            wld_02_d52a(wld_03_1add,wld_04_0000+(*(int far *)((char far *)(wld_03_1add)+(0x10f))),getmsg(0x54c));
+            wld_02_d492(wld_03_1add,getmsg(1355));
+            wld_02_d52a(wld_03_1add,wld_04_0000+(*(int far *)((char far *)(wld_03_1add)+(271))),getmsg(1356));
             usrptr->state = 5;
         } else {
-            prfmsg(0x445);
+            prfmsg(1093);
             outprf(usrnum);
             usrptr->state = 5;
         }
         break;
     case 11:
-        prfmsg(0x32);
+        prfmsg(50);
         if ((*(int far *)((char far *)(wld_03_1add)+(0x56)))&1)
-            prfmsg(0x549,wld_03_1add->location->name);
+            prfmsg(1353,wld_03_1add->location->name);
         else
             prfmsg(wld_03_1add->location->message);
-        prfmsg(0x34);
+        prfmsg(52);
         wld_02_d81c();
         wld_02_d8e1(wld_03_1add);
         wld_02_dd82(wld_03_1add);
@@ -522,65 +522,65 @@ int far _loadds wld_02_00bf()
         break;
     case 12:
         usrptr->state = 5;
-        wld_02_d492(wld_03_1add,getmsg(0x559));
+        wld_02_d492(wld_03_1add,getmsg(1369));
         roll = wld_02_4411(2,1);
         if (roll == 1)
-            wld_02_d52a(wld_03_1add,wld_04_5866,getmsg(0x55a));
+            wld_02_d52a(wld_03_1add,wld_04_5866,getmsg(1370));
         else
-            wld_02_d52a(wld_03_1add,wld_04_3776,getmsg(0x55a));
+            wld_02_d52a(wld_03_1add,wld_04_3776,getmsg(1370));
         break;
     case 13:
         state = 13;
         if (sameas(margv[0],wld_03_1b2b) && wld_02_445e(1,0)) {
-            prfmsg(0x654);
+            prfmsg(1620);
             outprf(usrnum);
-            (*(int far *)((char far *)(wld_03_1add)+(0x7e)))--;
-            if ((*(int far *)((char far *)(wld_03_1add)+(0x86)))<0)
-                (*(int far *)((char far *)(wld_03_1add)+(0x86)))--;
+            (*(int far *)((char far *)(wld_03_1add)+(126)))--;
+            if ((*(int far *)((char far *)(wld_03_1add)+(134)))<0)
+                (*(int far *)((char far *)(wld_03_1add)+(134)))--;
             state = 11;
         } else if (sameas(margv[0],wld_03_1b2b) && !wld_02_445e(1,0)) {
-            prfmsg(0x655);
-            prfmsg(0x652);
+            prfmsg(1621);
+            prfmsg(1618);
             outprf(usrnum);
-            (*(int far *)((char far *)(wld_03_1add)+(0x7e)))++;
+            (*(int far *)((char far *)(wld_03_1add)+(126)))++;
             state = 11;
         } else if (sameas(margv[0],wld_03_1b5d) && (*(int far *)((char far *)(wld_03_1add)+(0x7e)))>20) {
-            prfmsg(0x653);
+            prfmsg(1619);
             outprf(usrnum);
             state = 11;
         } else if (sameas(margv[0],wld_03_1b5d) && (*(int far *)((char far *)(wld_03_1add)+(0x7e)))<20) {
-            prfmsg(0x652);
+            prfmsg(1618);
             outprf(usrnum);
-            (*(int far *)((char far *)(wld_03_1add)+(0x7e)))++;
+            (*(int far *)((char far *)(wld_03_1add)+(126)))++;
             state = 11;
         } else {
-            prfmsg(0x651);
+            prfmsg(1617);
             outprf(usrnum);
         }
         usrptr->state = state;
         break;
     case 14:
-        wld_02_d492(wld_03_1add,getmsg(0x55f));
-        wld_02_d52a(wld_03_1add,wld_04_aa04,getmsg(0x560));
+        wld_02_d492(wld_03_1add,getmsg(1375));
+        wld_02_d52a(wld_03_1add,wld_04_aa04,getmsg(1376));
         usrptr->state = 5;
         break;
     case 15:
         wld_02_1648(usrnum);
-        prfmsg(0x56b);
+        prfmsg(1387);
         outprf(usrnum);
         usrptr->state = 16;
         break;
     case 16:
         if (strlen(margv[0]) < 3 || strlen(margv[0]) > 19 || margc > 1) {
             usrptr->state = 16;
-            prfmsg(0x431);
-            prfmsg(0x56b);
+            prfmsg(1073);
+            prfmsg(1387);
             outprf(usrnum);
         } else {
             zonkhl(margv[0]);
             strcpy(wld_03_1add->s001e,margv[0]);
             strcpy(wld_03_1add->s0032,wld_03_1add->s001e);
-            prfmsg(0x56d);
+            prfmsg(1389);
             outprf(usrnum);
             usrptr->state = 17;
         }
@@ -588,52 +588,52 @@ int far _loadds wld_02_00bf()
     case 17:
         state = 17;
         if (sameas(margv[0],wld_03_1b49)) {
-            strcpy((char far *)wld_03_1add+0xc2,wld_03_1b4b);
-            (*(int far *)((char far *)(wld_03_1add)+(0x72))) = 9;
-            (*(int far *)((char far *)(wld_03_1add)+(0x78))) = 9;
-            (*(int far *)((char far *)(wld_03_1add)+(0x74))) = 10;
-            (*(int far *)((char far *)(wld_03_1add)+(0x76))) = 9;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7a))) = 7;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7c))) = 7;
+            strcpy((char far *)wld_03_1add+194,wld_03_1b4b);
+            (*(int far *)((char far *)(wld_03_1add)+(114))) = 9;
+            (*(int far *)((char far *)(wld_03_1add)+(120))) = 9;
+            (*(int far *)((char far *)(wld_03_1add)+(116))) = 10;
+            (*(int far *)((char far *)(wld_03_1add)+(118))) = 9;
+            (*(int far *)((char far *)(wld_03_1add)+(122))) = 7;
+            (*(int far *)((char far *)(wld_03_1add)+(124))) = 7;
             state = 18;
         }
         if (sameas(margv[0],wld_03_1b4f)) {
-            strcpy((char far *)wld_03_1add+0xc2,wld_03_1b51);
-            (*(int far *)((char far *)(wld_03_1add)+(0x72))) = 11;
-            (*(int far *)((char far *)(wld_03_1add)+(0x78))) = 8;
-            (*(int far *)((char far *)(wld_03_1add)+(0x74))) = 7;
-            (*(int far *)((char far *)(wld_03_1add)+(0x76))) = 8;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7a))) = 7;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7c))) = 10;
+            strcpy((char far *)wld_03_1add+194,wld_03_1b51);
+            (*(int far *)((char far *)(wld_03_1add)+(114))) = 11;
+            (*(int far *)((char far *)(wld_03_1add)+(120))) = 8;
+            (*(int far *)((char far *)(wld_03_1add)+(116))) = 7;
+            (*(int far *)((char far *)(wld_03_1add)+(118))) = 8;
+            (*(int far *)((char far *)(wld_03_1add)+(122))) = 7;
+            (*(int far *)((char far *)(wld_03_1add)+(124))) = 10;
             state = 18;
         }
         if (sameas(margv[0],wld_03_1b57)) {
-            strcpy((char far *)wld_03_1add+0xc2,wld_03_1b59);
-            (*(int far *)((char far *)(wld_03_1add)+(0x72))) = 9;
-            (*(int far *)((char far *)(wld_03_1add)+(0x78))) = 8;
-            (*(int far *)((char far *)(wld_03_1add)+(0x74))) = 10;
-            (*(int far *)((char far *)(wld_03_1add)+(0x76))) = 10;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7a))) = 7;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7c))) = 7;
+            strcpy((char far *)wld_03_1add+194,wld_03_1b59);
+            (*(int far *)((char far *)(wld_03_1add)+(114))) = 9;
+            (*(int far *)((char far *)(wld_03_1add)+(120))) = 8;
+            (*(int far *)((char far *)(wld_03_1add)+(116))) = 10;
+            (*(int far *)((char far *)(wld_03_1add)+(118))) = 10;
+            (*(int far *)((char far *)(wld_03_1add)+(122))) = 7;
+            (*(int far *)((char far *)(wld_03_1add)+(124))) = 7;
             state = 18;
         }
         if (sameas(margv[0],wld_03_1b5f)) {
-            strcpy((char far *)wld_03_1add+0xc2,wld_03_1b61);
-            (*(int far *)((char far *)(wld_03_1add)+(0x72))) = 10;
-            (*(int far *)((char far *)(wld_03_1add)+(0x78))) = 11;
-            (*(int far *)((char far *)(wld_03_1add)+(0x74))) = 8;
-            (*(int far *)((char far *)(wld_03_1add)+(0x76))) = 8;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7a))) = 7;
-            (*(int far *)((char far *)(wld_03_1add)+(0x7c))) = 7;
+            strcpy((char far *)wld_03_1add+194,wld_03_1b61);
+            (*(int far *)((char far *)(wld_03_1add)+(114))) = 10;
+            (*(int far *)((char far *)(wld_03_1add)+(120))) = 11;
+            (*(int far *)((char far *)(wld_03_1add)+(116))) = 8;
+            (*(int far *)((char far *)(wld_03_1add)+(118))) = 8;
+            (*(int far *)((char far *)(wld_03_1add)+(122))) = 7;
+            (*(int far *)((char far *)(wld_03_1add)+(124))) = 7;
             state = 18;
         }
         if (state == 17) {
-            prfmsg(0x56e);
-            prfmsg(0x56d);
+            prfmsg(1390);
+            prfmsg(1389);
             outprf(usrnum);
         }
         if (state != 17) {
-            prfmsg(0x56c);
+            prfmsg(1388);
             outprf(usrnum);
         }
         usrptr->state = state;
@@ -641,34 +641,34 @@ int far _loadds wld_02_00bf()
     case 18:
         state = 18;
         if (sameas(margv[0],wld_03_1b49)) {
-            strcpy((char far *)wld_03_1add+0xe8,wld_03_1b6a);
+            strcpy((char far *)wld_03_1add+232,wld_03_1b6a);
             state = 3;
         }
         if (sameas(margv[0],wld_03_1b4f)) {
-            strcpy((char far *)wld_03_1add+0xe8,wld_03_1b73);
+            strcpy((char far *)wld_03_1add+232,wld_03_1b73);
             state = 3;
         }
         if (sameas(margv[0],wld_03_1b57)) {
-            strcpy((char far *)wld_03_1add+0xe8,wld_03_1b82);
+            strcpy((char far *)wld_03_1add+232,wld_03_1b82);
             state = 3;
         }
         if (sameas(margv[0],wld_03_1b5f)) {
-            strcpy((char far *)wld_03_1add+0xe8,wld_03_1b8c);
+            strcpy((char far *)wld_03_1add+232,wld_03_1b8c);
             state = 3;
         }
         if (sameas(margv[0],wld_03_1b96)) {
-            strcpy((char far *)wld_03_1add+0xe8,wld_03_1b98);
+            strcpy((char far *)wld_03_1add+232,wld_03_1b98);
             state = 3;
         }
         if (state == 18) {
-            prfmsg(0x56e);
-            prfmsg(0x56c);
+            prfmsg(1390);
+            prfmsg(1388);
             outprf(usrnum);
         }
         if (state == 3) {
-            prfmsg(0x56f);
+            prfmsg(1391);
             outprf(usrnum);
-            wld_02_d492(wld_03_1add,getmsg(0x559));
+            wld_02_d492(wld_03_1add,getmsg(1369));
         }
         usrptr->state = state;
         break;
@@ -685,28 +685,28 @@ int far _loadds wld_02_1483(int user)
     account = uacoff(number);
     setmem(record, sizeof(WLD_RECORD), 0);
     strcpy((char far *)record, account);
-    (*(int far *)((char far *)(record)+(0x58))) = account[0xd5] == 'M' ? 7 : 8;
-    strcpy((char far *)record+0x5a, account[0xd5] == 'M' ? wld_03_1ba6 : wld_03_1baa);
-    (*(int far *)((char far *)(record)+(0x62))) = (*(int far *)((char far *)(record)+(0x64))) = 125;
-    (*(long far *)((char far *)(record)+(0xba))) = 0x2018L;
-    (*(int far *)((char far *)(record)+(0x56))) = 4 + (sameas(account,wld_03_1bae) ? 8 : 0);
-    (*(int far *)((char far *)(record)+(0x54))) = number;
-    strcpy((char far *)record+0xcb, wld_03_1b19);
-    (*(long far *)((char far *)(record)+(0xbe))) = 0L;
-    (*(int far *)((char far *)(record)+(0x7e))) = 25;
-    (*(int far *)((char far *)(record)+(0x80))) = 15;
-    (*(int far *)((char far *)(record)+(0x82))) = 0;
-    (*(int far *)((char far *)(record)+(0x84))) = 0;
-    (*(int far *)((char far *)(record)+(0x88))) = 0;
-    strcpy((char far *)record+0xda, wld_03_1bb4);
-    (*(int far *)((char far *)(record)+(0x86))) = 50;
-    (*(int far *)((char far *)(record)+(0xf7))) = 0;
-    (*(int far *)((char far *)(record)+(0xf9))) = 0;
-    (*(int far *)((char far *)(record)+(0xfb))) = 20;
-    (*(int far *)((char far *)(record)+(0xfd))) = 0;
+    (*(int far *)((char far *)(record)+(88))) = account[213] == 'M' ? 7 : 8;
+    strcpy((char far *)record+90, account[213] == 'M' ? wld_03_1ba6 : wld_03_1baa);
+    (*(int far *)((char far *)(record)+(98))) = (*(int far *)((char far *)(record)+(100))) = 125;
+    (*(long far *)((char far *)(record)+(186))) = 8216L;
+    (*(int far *)((char far *)(record)+(86))) = 4 + (sameas(account,wld_03_1bae) ? 8 : 0);
+    (*(int far *)((char far *)(record)+(84))) = number;
+    strcpy((char far *)record+203, wld_03_1b19);
+    (*(long far *)((char far *)(record)+(190))) = 0L;
+    (*(int far *)((char far *)(record)+(126))) = 25;
+    (*(int far *)((char far *)(record)+(128))) = 15;
+    (*(int far *)((char far *)(record)+(130))) = 0;
+    (*(int far *)((char far *)(record)+(132))) = 0;
+    (*(int far *)((char far *)(record)+(136))) = 0;
+    strcpy((char far *)record+218, wld_03_1bb4);
+    (*(int far *)((char far *)(record)+(134))) = 50;
+    (*(int far *)((char far *)(record)+(247))) = 0;
+    (*(int far *)((char far *)(record)+(249))) = 0;
+    (*(int far *)((char far *)(record)+(251))) = 20;
+    (*(int far *)((char far *)(record)+(253))) = 0;
     (*(int far *)((char far *)(record)+(0xff))) = 0;
-    strcpy((char far *)record+0x113,wld_03_1b0b);
-    strcpy((char far *)record+0x127,wld_03_1b11);
+    strcpy((char far *)record+275,wld_03_1b0b);
+    strcpy((char far *)record+295,wld_03_1b11);
     return 0;
 }
 #pragma option -Oe
@@ -717,25 +717,25 @@ int far _loadds wld_02_1648(register int user)
     record = wld_03_1ae1 + user;
     account = uacoff(user);
     strcpy((char far *)record, account);
-    (*(int far *)((char far *)(record)+(0x62))) = (*(int far *)((char far *)(record)+(0x64))) = 125;
-    (*(long far *)((char far *)(record)+(0xba))) = 0x2018L;
-    (*(int far *)((char far *)(record)+(0x56))) = 4 + (sameas(account,wld_03_1bae) ? 8 : 0);
-    strcpy((char far *)record+0xcb, wld_03_1b19);
-    (*(long far *)((char far *)(record)+(0xbe))) = 0L;
-    (*(int far *)((char far *)(record)+(0x7e))) = 25;
-    (*(int far *)((char far *)(record)+(0x80))) = 15;
-    (*(int far *)((char far *)(record)+(0x82))) = 0;
-    (*(int far *)((char far *)(record)+(0x84))) = 0;
-    (*(int far *)((char far *)(record)+(0x88))) = 0;
-    strcpy((char far *)record+0xda, wld_03_1bb4);
-    (*(int far *)((char far *)(record)+(0x86))) = 50;
-    (*(int far *)((char far *)(record)+(0xf7))) = 0;
-    (*(int far *)((char far *)(record)+(0xf9))) = 0;
-    (*(int far *)((char far *)(record)+(0xfb))) = 20;
-    (*(int far *)((char far *)(record)+(0xfd))) = 0;
+    (*(int far *)((char far *)(record)+(98))) = (*(int far *)((char far *)(record)+(100))) = 125;
+    (*(long far *)((char far *)(record)+(186))) = 8216L;
+    (*(int far *)((char far *)(record)+(86))) = 4 + (sameas(account,wld_03_1bae) ? 8 : 0);
+    strcpy((char far *)record+203, wld_03_1b19);
+    (*(long far *)((char far *)(record)+(190))) = 0L;
+    (*(int far *)((char far *)(record)+(126))) = 25;
+    (*(int far *)((char far *)(record)+(128))) = 15;
+    (*(int far *)((char far *)(record)+(130))) = 0;
+    (*(int far *)((char far *)(record)+(132))) = 0;
+    (*(int far *)((char far *)(record)+(136))) = 0;
+    strcpy((char far *)record+218, wld_03_1bb4);
+    (*(int far *)((char far *)(record)+(134))) = 50;
+    (*(int far *)((char far *)(record)+(247))) = 0;
+    (*(int far *)((char far *)(record)+(249))) = 0;
+    (*(int far *)((char far *)(record)+(251))) = 20;
+    (*(int far *)((char far *)(record)+(253))) = 0;
     (*(int far *)((char far *)(record)+(0xff))) = 0;
-    strcpy((char far *)record+0x113,wld_03_1b0b);
-    strcpy((char far *)record+0x127,wld_03_1b11);
+    strcpy((char far *)record+275,wld_03_1b0b);
+    strcpy((char far *)record+295,wld_03_1b11);
     return 0;
 }
 #pragma option -O
@@ -746,7 +746,7 @@ void far _loadds wld_02_17b0()
         setmbk(wld_03_1ac7);
         setbtv(wld_03_1acb);
         if ((*(int far *)((char far *)(wld_03_1add)+(0x56))) & 2)
-            wld_02_d492(wld_03_1add,getmsg(0x4c9));
+            wld_02_d492(wld_03_1add,getmsg(1225));
         wld_02_1876();
         getbtv((void far *)0,usaptr,0,5);
         updbtv(wld_03_1add);
@@ -758,7 +758,7 @@ int far _loadds wld_02_1876()
 {
     int i;
     ((wld_03_1add)->location) = (WLD_LOCATION far *)(((long)(unsigned)((wld_03_1add)->location) - (unsigned)wld_04_0000) / 62);
-    for (i=0; i<(*(int far *)((char far *)(wld_03_1add)+(0x70))); i++)
+    for (i=0; i<(*(int far *)((char far *)(wld_03_1add)+(112))); i++)
         ((wld_03_1add)->items[i]) = (WLD_ITEM far *)(((long)(unsigned)((wld_03_1add)->items[i]) - (unsigned)wld_03_14dd) / 30);
     return 0;
 }
@@ -767,7 +767,7 @@ int far _loadds wld_02_18f2()
 {
     int i;
     ((wld_03_1add)->location) = wld_04_0000 + (int)((wld_03_1add)->location);
-    for (i=0; i<(*(int far *)((char far *)(wld_03_1add)+(0x70))); i++)
+    for (i=0; i<(*(int far *)((char far *)(wld_03_1add)+(112))); i++)
         ((wld_03_1add)->items[i]) = wld_03_14dd + (int)((wld_03_1add)->items[i]);
     return 0;
 }
@@ -788,7 +788,7 @@ void far _loadds wld_02_198f()
 int far _loadds wld_02_19b7()
 {
     setmbk(wld_03_1ac7);
-    prfmsg(0x661);
+    prfmsg(1633);
     outprf(usrnum);
     return 0;
 }
@@ -802,18 +802,18 @@ int far _loadds wld_02_19ea()
     register int enabled;
     register int damage;
     enabled = 1;
-    if ((*(int far *)((char far *)(wld_03_1add)+(0x68)))>0) {
+    if ((*(int far *)((char far *)(wld_03_1add)+(104)))>0) {
         if ((item = wld_02_e01f(wld_03_1add,wld_03_1bbb)) != (void far *)0)
             wld_02_e231(wld_03_1add,item);
         else {
-            prfmsg(0x3d2);
+            prfmsg(978);
             outprf(usrnum);
             enabled = 0;
         }
     } else if (wld_03_1add->location->type == 1 ||
                wld_03_1add->location->type == 2 ||
                wld_03_1add->location->type == 21) {
-        prfmsg(0x59d);
+        prfmsg(1437);
         outprf(usrnum);
         enabled = 0;
     }
@@ -827,63 +827,63 @@ int far _loadds wld_02_19ea()
                 }
                 i++;
             } while (i<6);
-            damage = wld_02_4411(5,1) + (*(int far *)((char far *)(wld_03_1add)+(0xf7))) + (*(int far *)((char far *)(wld_03_1add)+(0x72)))/2 - monster->armor + wld_02_4411((*(int far *)((char far *)(wld_03_1add)+(0x88))),1);
+            damage = wld_02_4411(5,1) + (*(int far *)((char far *)(wld_03_1add)+(247))) + (*(int far *)((char far *)(wld_03_1add)+(114)))/2 - monster->armor + wld_02_4411((*(int far *)((char far *)(wld_03_1add)+(136))),1);
             if (damage > 0) {
-                (*(long far *)((char far *)(wld_03_1add)+(0xbe))) = (*(long far *)((char far *)(wld_03_1add)+(0xbe))) + damage/2;
-                prfmsg(0x5df,monster->name,damage);
+                (*(long far *)((char far *)(wld_03_1add)+(190))) = (*(long far *)((char far *)(wld_03_1add)+(190))) + damage/2;
+                prfmsg(1503,monster->name,damage);
             } else
-                prfmsg(0x592,monster->name);
+                prfmsg(1426,monster->name);
             outprf(usrnum);
-            prfmsg(0x5e3,wld_03_1add->s0032,monster->name);
+            prfmsg(1507,wld_03_1add->s0032,monster->name);
             wld_02_d09e();
             if (wld_03_1add->location->hp[slot] - damage <= 0) {
-                prfmsg(0x5e0,monster->name);
+                prfmsg(1504,monster->name);
                 wld_02_4630(monster->gold,monster->silver);
-                prfmsg(0x5e1,wld_03_1add->s001e,monster->name);
+                prfmsg(1505,wld_03_1add->s001e,monster->name);
                 wld_02_d09e();
                 wld_02_e167(wld_03_1add->location,monster->name);
             } else {
                 wld_03_1add->location->hp[slot] = wld_03_1add->location->hp[slot] - damage;
-                damage = wld_02_4411(5,1) + monster->attack + monster->level/2 - (*(int far *)((char far *)(wld_03_1add)+(0xf9)));
+                damage = wld_02_4411(5,1) + monster->attack + monster->level/2 - (*(int far *)((char far *)(wld_03_1add)+(249)));
                 if (damage > 0) {
-                    prfmsg(0x5e2,monster->name,monster->weapon,damage);
+                    prfmsg(1506,monster->name,monster->weapon,damage);
                     outprf(usrnum);
                     do { wld_02_2710(damage); } while (0);
                     return 0;
                 }
-                prfmsg(0x594,monster->name);
+                prfmsg(1428,monster->name);
                 outprf(usrnum);
                 return 0;
             }
         } else {
             if ((wld_03_1ad9 = wld_02_e398(margv[1])) != (void far *)0) {
                 if (!((*(long far *)((char far *)(wld_03_1ad9)+(0xba))) & 0x80L)) {
-                    damage = wld_02_4411(5,2) + (*(int far *)((char far *)(wld_03_1add)+(0xf7))) + (*(int far *)((char far *)(wld_03_1add)+(0x72)))/2 - (*(int far *)((char far *)(wld_03_1add)+(0xf9)));
+                    damage = wld_02_4411(5,2) + (*(int far *)((char far *)(wld_03_1add)+(247))) + (*(int far *)((char far *)(wld_03_1add)+(114)))/2 - (*(int far *)((char far *)(wld_03_1add)+(249)));
                     if (damage > 0) {
-                        (*(long far *)((char far *)(wld_03_1add)+(0xbe))) = (*(long far *)((char far *)(wld_03_1add)+(0xbe))) + damage/2;
+                        (*(long far *)((char far *)(wld_03_1add)+(190))) = (*(long far *)((char far *)(wld_03_1add)+(190))) + damage/2;
                         wld_02_25f1(damage);
-                        prfmsg(0x58f,wld_03_1ad9->s0032,wld_03_1add->s0113,damage);
+                        prfmsg(1423,wld_03_1ad9->s0032,wld_03_1add->s0113,damage);
                         outprf(usrnum);
-                        prfmsg(0x590,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113,damage);
+                        prfmsg(1424,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113,damage);
                     } else {
-                        prfmsg(0x593,wld_03_1ad9->s0032);
+                        prfmsg(1427,wld_03_1ad9->s0032);
                         outprf(usrnum);
-                        prfmsg(0x595,wld_03_1add->s0032);
+                        prfmsg(1429,wld_03_1add->s0032);
                     }
-                    outprf((*(int far *)((char far *)(wld_03_1ad9)+(0x54))));
-                    prfmsg(0x591,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
+                    outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
+                    prfmsg(1425,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
                 } else {
-                    prfmsg(0x596,wld_03_1ad9->s001e,wld_03_1add->s0113,wld_03_1ad9->s001e);
+                    prfmsg(1430,wld_03_1ad9->s001e,wld_03_1add->s0113,wld_03_1ad9->s001e);
                     outprf(usrnum);
-                    prfmsg(0x597,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
-                    outprf((*(int far *)((char far *)(wld_03_1ad9)+(0x54))));
-                    prfmsg(0x598,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,wld_03_1add->s0113,wld_03_1ad9->s0032);
+                    prfmsg(1431,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
+                    outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
+                    prfmsg(1432,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,wld_03_1add->s0113,wld_03_1ad9->s0032);
                 }
                 wld_02_d16a(wld_03_1ad9);
             } else {
-                prfmsg(0x599,wld_02_e7ae(margv[1]));
+                prfmsg(1433,wld_02_e7ae(margv[1]));
                 outprf(usrnum);
-                prfmsg(0x59a,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
+                prfmsg(1434,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
                 wld_02_d09e();
             }
         }
@@ -893,24 +893,24 @@ int far _loadds wld_02_19ea()
 #pragma option -O
 int far _loadds wld_02_1fb7()
 {
-    if (sameas((char far *)wld_03_1add+0xda,wld_03_1bb4)) {
+    if (sameas((char far *)wld_03_1add+218,wld_03_1bb4)) {
         if (sameas(margv[1],wld_03_1bc5))
-            strcpy((char far *)wld_03_1add+0xda,wld_03_1bce);
+            strcpy((char far *)wld_03_1add+218,wld_03_1bce);
         else if (sameas(margv[1],wld_03_1bd7))
-            strcpy((char far *)wld_03_1add+0xda,wld_03_1bde);
+            strcpy((char far *)wld_03_1add+218,wld_03_1bde);
         else if (sameas(margv[1],wld_03_1be5))
-            strcpy((char far *)wld_03_1add+0xda,wld_03_1bed);
+            strcpy((char far *)wld_03_1add+218,wld_03_1bed);
         else if (sameas(margv[1],wld_03_1bf5))
-            strcpy((char far *)wld_03_1add+0xda,wld_03_1c01);
+            strcpy((char far *)wld_03_1add+218,wld_03_1c01);
         else {
-            prfmsg(0x570);
+            prfmsg(1392);
             outprf(usrnum);
             return 0;
         }
-        prfmsg(0x571,(char far *)wld_03_1add+0xda);
+        prfmsg(1393,(char far *)wld_03_1add+218);
     }
     else
-        prfmsg(0x572);
+        prfmsg(1394);
     outprf(usrnum);
     return 0;
 }
@@ -925,18 +925,18 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
     register int damage;
     damage = input;
     enabled = 1;
-    if ((*(int far *)((char far *)(wld_03_1add)+(0x68)))>0) {
+    if ((*(int far *)((char far *)(wld_03_1add)+(104)))>0) {
         if ((item = wld_02_e01f(wld_03_1add,wld_03_1bbb)) != (void far *)0)
             wld_02_e231(wld_03_1add,item);
         else {
-            prfmsg(0x3d2);
+            prfmsg(978);
             outprf(usrnum);
             enabled = 0;
         }
     } else if (wld_03_1add->location->type == 1 ||
                wld_03_1add->location->type == 2 ||
                wld_03_1add->location->type == 21) {
-        prfmsg(0x59d);
+        prfmsg(1437);
         outprf(usrnum);
         enabled = 0;
     }
@@ -950,63 +950,63 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
                 }
                 i++;
             } while (i<6);
-            damage = damage + wld_02_4411((*(int far *)((char far *)(wld_03_1add)+(0x88))),1) - monster->armor;
+            damage = damage + wld_02_4411((*(int far *)((char far *)(wld_03_1add)+(136))),1) - monster->armor;
             if (damage > 0) {
-                (*(long far *)((char far *)(wld_03_1add)+(0xbe))) = (*(long far *)((char far *)(wld_03_1add)+(0xbe))) + damage/2;
-                prfmsg(0x5df,monster->name,damage);
+                (*(long far *)((char far *)(wld_03_1add)+(190))) = (*(long far *)((char far *)(wld_03_1add)+(190))) + damage/2;
+                prfmsg(1503,monster->name,damage);
             } else
-                prfmsg(0x592,monster->name);
+                prfmsg(1426,monster->name);
             outprf(usrnum);
-            prfmsg(0x5e3,wld_03_1add->s0032,monster->name);
+            prfmsg(1507,wld_03_1add->s0032,monster->name);
             wld_02_d09e();
             if (wld_03_1add->location->hp[slot] - damage <= 0) {
-                prfmsg(0x5e0,monster->name);
+                prfmsg(1504,monster->name);
                 wld_02_4630(monster->gold,monster->silver);
-                prfmsg(0x5e1,wld_03_1add->s001e,monster->name);
+                prfmsg(1505,wld_03_1add->s001e,monster->name);
                 wld_02_d09e();
                 wld_02_e167(wld_03_1add->location,monster->name);
             } else {
                 wld_03_1add->location->hp[slot] = wld_03_1add->location->hp[slot] - damage;
-                damage = wld_02_4411(5,1) + monster->attack + monster->level/2 - (*(int far *)((char far *)(wld_03_1add)+(0xf9)));
+                damage = wld_02_4411(5,1) + monster->attack + monster->level/2 - (*(int far *)((char far *)(wld_03_1add)+(249)));
                 if (damage > 0) {
-                    prfmsg(0x5e2,monster->name,monster->weapon,damage);
+                    prfmsg(1506,monster->name,monster->weapon,damage);
                     outprf(usrnum);
                     wld_02_2710(damage);
                 } else {
-                    prfmsg(0x594,monster->name);
+                    prfmsg(1428,monster->name);
                     outprf(usrnum);
                 }
             }
         } else {
             if ((wld_03_1ad9 = wld_02_e398(margv[1])) != (void far *)0) {
                 if (!((*(long far *)((char far *)(wld_03_1ad9)+(0xba))) & 0x80L)) {
-                    damage = damage - (*(int far *)((char far *)(wld_03_1add)+(0xf9)));
+                    damage = damage - (*(int far *)((char far *)(wld_03_1add)+(249)));
                     if (damage > 0) {
-                        (*(long far *)((char far *)(wld_03_1add)+(0xbe))) = (*(long far *)((char far *)(wld_03_1add)+(0xbe))) + damage/2;
+                        (*(long far *)((char far *)(wld_03_1add)+(190))) = (*(long far *)((char far *)(wld_03_1add)+(190))) + damage/2;
                         wld_02_25f1(damage);
-                        prfmsg(0x58f,wld_03_1ad9->s0032,weapon,damage);
+                        prfmsg(1423,wld_03_1ad9->s0032,weapon,damage);
                         outprf(usrnum);
-                        prfmsg(0x590,wld_03_1add->s0032,wld_03_1add->s005a,weapon,damage);
-                        outprf((*(int far *)((char far *)(wld_03_1ad9)+(0x54))));
+                        prfmsg(1424,wld_03_1add->s0032,wld_03_1add->s005a,weapon,damage);
+                        outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
                     } else {
-                        prfmsg(0x593,wld_03_1ad9->s0032);
+                        prfmsg(1427,wld_03_1ad9->s0032);
                         outprf(usrnum);
-                        prfmsg(0x595,wld_03_1add->s0032);
-                        outprf((*(int far *)((char far *)(wld_03_1ad9)+(0x54))));
+                        prfmsg(1429,wld_03_1add->s0032);
+                        outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
                         clrprf();
                     }
-                    prfmsg(0x591,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,weapon);
+                    prfmsg(1425,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,weapon);
                 } else {
-                    prfmsg(0x596,wld_03_1ad9->s001e,weapon,wld_03_1ad9->s001e);
+                    prfmsg(1430,wld_03_1ad9->s001e,weapon,wld_03_1ad9->s001e);
                     outprf(usrnum);
-                    prfmsg(0x597,wld_03_1add->s0032,wld_03_1add->s005a,weapon);
-                    outprf((*(int far *)((char far *)(wld_03_1ad9)+(0x54))));
+                    prfmsg(1431,wld_03_1add->s0032,wld_03_1add->s005a,weapon);
+                    outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
                     clrprf();
-                    prfmsg(0x598,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,weapon,wld_03_1ad9->s0032);
+                    prfmsg(1432,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,weapon,wld_03_1ad9->s0032);
                 }
                 wld_02_d16a(wld_03_1ad9);
             } else {
-                prfmsg(0x599,wld_02_e7ae(margv[1]));
+                prfmsg(1433,wld_02_e7ae(margv[1]));
                 outprf(usrnum);
             }
         }
@@ -1015,63 +1015,63 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
 #pragma option -O
 void far _loadds wld_02_25f1(int damage)
 {
-    if (((*(int far *)((char far *)(wld_03_1ad9)+(0x62))) -= damage) <= 0) {
-        prfmsg(0x59b);
-        outprf((*(int far *)((char far *)(wld_03_1ad9)+(0x54))));
+    if (((*(int far *)((char far *)(wld_03_1ad9)+(98))) -= damage) <= 0) {
+        prfmsg(1435);
+        outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
         clrprf();
-        prfmsg(0x59f,(*(int far *)((char far *)(wld_03_1ad9)+(0x7e))),(*(int far *)((char far *)(wld_03_1ad9)+(0x80))),(char far *)wld_03_1ad9+0x1e);
+        prfmsg(1439,(*(int far *)((char far *)(wld_03_1ad9)+(0x7e))),(*(int far *)((char far *)(wld_03_1ad9)+(0x80))),(char far *)wld_03_1ad9+0x1e);
         outprf(usrnum);
-        if ((*(int far *)((char far *)(wld_03_1add)+(0x86))) < 80)
-            (*(int far *)((char far *)(wld_03_1add)+(0x86)))++;
-        wld_02_4581((*(int far *)((char far *)(wld_03_1ad9)+(0x7e))),(*(int far *)((char far *)(wld_03_1ad9)+(0x80))));
-        (*(int far *)((char far *)(wld_03_1ad9)+(0x64))) = (*(int far *)((char far *)(wld_03_1ad9)+(0x64))) - wld_02_4411(5,1);
-        (*(int far *)((char far *)(wld_03_1ad9)+(0x62))) = (*(int far *)((char far *)(wld_03_1ad9)+(0x64)))/2;
-        (*(int far *)((char far *)(wld_03_1ad9)+(0x7e))) = (*(int far *)((char far *)(wld_03_1ad9)+(0x80))) = 0;
-        wld_02_d492(wld_03_1ad9,getmsg(0x648));
-        wld_02_d52a(wld_03_1ad9,wld_04_0592,getmsg(0x647));
+        if ((*(int far *)((char far *)(wld_03_1add)+(134))) < 80)
+            (*(int far *)((char far *)(wld_03_1add)+(134)))++;
+        wld_02_4581((*(int far *)((char far *)(wld_03_1ad9)+(126))),(*(int far *)((char far *)(wld_03_1ad9)+(128))));
+        (*(int far *)((char far *)(wld_03_1ad9)+(100))) = (*(int far *)((char far *)(wld_03_1ad9)+(100))) - wld_02_4411(5,1);
+        (*(int far *)((char far *)(wld_03_1ad9)+(98))) = (*(int far *)((char far *)(wld_03_1ad9)+(100)))/2;
+        (*(int far *)((char far *)(wld_03_1ad9)+(126))) = (*(int far *)((char far *)(wld_03_1ad9)+(128))) = 0;
+        wld_02_d492(wld_03_1ad9,getmsg(1608));
+        wld_02_d52a(wld_03_1ad9,wld_04_0592,getmsg(1607));
     }
 }
 #pragma option -O
 void far _loadds wld_02_2710(int damage)
 {
-    if (((*(int far *)((char far *)(wld_03_1add)+(0x62))) -= damage) <= 0) {
-        prfmsg(0x59b);
+    if (((*(int far *)((char far *)(wld_03_1add)+(98))) -= damage) <= 0) {
+        prfmsg(1435);
         outprf(usrnum);
-        (*(int far *)((char far *)(wld_03_1add)+(0x7e))) = (*(int far *)((char far *)(wld_03_1add)+(0x80))) = 0;
-        (*(int far *)((char far *)(wld_03_1add)+(0x64))) = (*(int far *)((char far *)(wld_03_1add)+(0x64))) - wld_02_4411(5,1);
-        (*(int far *)((char far *)(wld_03_1add)+(0x62))) = (*(int far *)((char far *)(wld_03_1add)+(0x64)))/2;
-        wld_02_d492(wld_03_1add,getmsg(0x648));
-        wld_02_d52a(wld_03_1add,wld_04_0592,getmsg(0x647));
+        (*(int far *)((char far *)(wld_03_1add)+(126))) = (*(int far *)((char far *)(wld_03_1add)+(128))) = 0;
+        (*(int far *)((char far *)(wld_03_1add)+(100))) = (*(int far *)((char far *)(wld_03_1add)+(100))) - wld_02_4411(5,1);
+        (*(int far *)((char far *)(wld_03_1add)+(98))) = (*(int far *)((char far *)(wld_03_1add)+(100)))/2;
+        wld_02_d492(wld_03_1add,getmsg(1608));
+        wld_02_d52a(wld_03_1add,wld_04_0592,getmsg(1607));
     }
 }
 #pragma option -O
 int far _loadds wld_02_27c7()
 {
     if (sameas(margv[0],wld_03_1c0d)) {
-        prfmsg(0x38);
+        prfmsg(56);
         outprf(usrnum);
         return 0;
     }
     if (sameas(margv[0],wld_03_1c15)) {
-        prfmsg(0x37,(char far *)wld_03_1add+0x32);
+        prfmsg(55,(char far *)wld_03_1add+50);
         wld_02_d09e();
         if (sameas(margv[1],wld_03_1c1a)) {
-            prfmsg(0x39);
+            prfmsg(57);
             outprf(usrnum);
             return 0;
         }
         if (sameas(margv[1],wld_03_1c1f)) {
-            prfmsg(0x3a);
+            prfmsg(58);
             outprf(usrnum);
             return 0;
         }
         if (sameas(margv[1],wld_03_1c24)) {
-            prfmsg(0x3b);
+            prfmsg(59);
             outprf(usrnum);
             return 0;
         }
         if (sameas(margv[1],wld_03_1c29)) {
-            prfmsg(0x3c);
+            prfmsg(60);
             outprf(usrnum);
             return 0;
         }
@@ -1082,7 +1082,7 @@ int far _loadds wld_02_27c7()
 int far _loadds wld_02_28d9()
 {
     if (sameas(margv[0],wld_03_1c2e)) {
-        prfmsg(0x433);
+        prfmsg(1075);
         outprf(usrnum);
         return 0;
     }
@@ -1091,44 +1091,44 @@ int far _loadds wld_02_28d9()
          sameas(margv[1],wld_03_1c3c) ||
          sameas(margv[1],wld_03_1c40))) {
         if (wld_02_445e(0,3) && sameas(margv[1],wld_03_1c37)) {
-            prfmsg(0x5a2);
+            prfmsg(1442);
             outprf(usrnum);
-            prfmsg(0x5a4,(char far *)wld_03_1add+0x32);
+            prfmsg(1444,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,3);
             wld_02_45f1(5);
             return 0;
         }
         else if (wld_02_445e(0,6) && sameas(margv[1],wld_03_1c40)) {
-            prfmsg(0x5a3);
+            prfmsg(1443);
             outprf(usrnum);
-            prfmsg(0x5a4,(char far *)wld_03_1add+0x32);
+            prfmsg(1444,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,6);
             wld_02_45f1(10);
             return 0;
         }
         else if (wld_02_445e(0,3) && sameas(margv[1],wld_03_1c3c)) {
-            prfmsg(0x5a8);
+            prfmsg(1448);
             outprf(usrnum);
-            prfmsg(0x5a9,(char far *)wld_03_1add+0x32);
+            prfmsg(1449,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,3);
             wld_02_45f1(2);
             return 0;
         }
         else {
-            prfmsg(0x5aa);
+            prfmsg(1450);
             outprf(usrnum);
-            wld_02_d492(wld_03_1add,getmsg(0x5ab));
-            wld_02_d52a(wld_03_1add,wld_04_10b6,getmsg(0x5ab));
+            wld_02_d492(wld_03_1add,getmsg(1451));
+            wld_02_d52a(wld_03_1add,wld_04_10b6,getmsg(1451));
             return 0;
         }
     }
     if (sameas(margv[0],wld_03_1c46) && sameas(margv[1],wld_03_1c4c)) {
-        prfmsg(0x5ac);
+        prfmsg(1452);
         outprf(usrnum);
-        prfmsg(0x5ad,(char far *)wld_03_1add+0x1e);
+        prfmsg(1453,(char far *)wld_03_1add+30);
         wld_02_d09e();
         return 0;
     }
@@ -1138,7 +1138,7 @@ int far _loadds wld_02_28d9()
 int far _loadds wld_02_2bd0()
 {
     if (sameas(margv[0],wld_03_1c2e)) {
-        prfmsg(0x434);
+        prfmsg(1076);
         outprf(usrnum);
         return 0;
     }
@@ -1147,34 +1147,34 @@ int far _loadds wld_02_2bd0()
          sameas(margv[1],wld_03_1c52) ||
          sameas(margv[1],wld_03_1c57))) {
         if (wld_02_445e(0,3) && sameas(margv[1],wld_03_1c3c)) {
-            prfmsg(0x5ae);
+            prfmsg(1454);
             outprf(usrnum);
-            prfmsg(0x5af,(char far *)wld_03_1add+0x32);
+            prfmsg(1455,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,3);
             return 0;
         }
         else if (wld_02_445e(0,5) && sameas(margv[1],wld_03_1c52)) {
-            prfmsg(0x5b0);
+            prfmsg(1456);
             outprf(usrnum);
-            prfmsg(0x5b1,(char far *)wld_03_1add+0x32);
+            prfmsg(1457,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,5);
             return 0;
         }
         else if (wld_02_445e(0,6) && sameas(margv[1],wld_03_1c57)) {
-            prfmsg(0x5b2);
+            prfmsg(1458);
             outprf(usrnum);
-            prfmsg(0x5b3,(char far *)wld_03_1add+0x32);
+            prfmsg(1459,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,6);
             return 0;
         }
         else {
-            prfmsg(0x5b4);
+            prfmsg(1460);
             outprf(usrnum);
-            wld_02_d492(wld_03_1add,getmsg(0x5b5));
-            wld_02_d52a(wld_03_1add,wld_04_0ae6,getmsg(0x5b5));
+            wld_02_d492(wld_03_1add,getmsg(1461));
+            wld_02_d52a(wld_03_1add,wld_04_0ae6,getmsg(1461));
             return 0;
         }
     }
@@ -1185,55 +1185,55 @@ int far _loadds wld_02_2e33()
 {
     if (sameas(margv[0],wld_03_1c67) && sameas(margv[2],wld_03_1c6f)) {
         if ((int)atol(margv[1]) > (*(int far *)((char far *)(wld_03_1add)+(0x7e))) || (int)atol(margv[1]) < 1) {
-            prfmsg(0x5b6);
+            prfmsg(1462);
             outprf(usrnum);
             return 0;
         }
-        prfmsg(0x5b7);
+        prfmsg(1463);
         outprf(usrnum);
-        (*(int far *)((char far *)(wld_03_1add)+(0x7e))) = (*(int far *)((char far *)(wld_03_1add)+(0x7e))) - (int)atol(margv[1]);
-        (*(int far *)((char far *)(wld_03_1add)+(0x82))) = (*(int far *)((char far *)(wld_03_1add)+(0x82))) + (int)atol(margv[1]);
+        (*(int far *)((char far *)(wld_03_1add)+(126))) = (*(int far *)((char far *)(wld_03_1add)+(126))) - (int)atol(margv[1]);
+        (*(int far *)((char far *)(wld_03_1add)+(130))) = (*(int far *)((char far *)(wld_03_1add)+(130))) + (int)atol(margv[1]);
         return 0;
     }
     else if (sameas(margv[0],wld_03_1c67) && sameas(margv[2],wld_03_1c74)) {
         if ((int)atol(margv[1]) > (*(int far *)((char far *)(wld_03_1add)+(0x80))) || (int)atol(margv[1]) < 1) {
-            prfmsg(0x5b8);
+            prfmsg(1464);
             outprf(usrnum);
             return 0;
         }
-        prfmsg(0x5b7);
+        prfmsg(1463);
         outprf(usrnum);
-        (*(int far *)((char far *)(wld_03_1add)+(0x80))) = (*(int far *)((char far *)(wld_03_1add)+(0x80))) - (int)atol(margv[1]);
-        (*(int far *)((char far *)(wld_03_1add)+(0x84))) = (*(int far *)((char far *)(wld_03_1add)+(0x84))) + (int)atol(margv[1]);
+        (*(int far *)((char far *)(wld_03_1add)+(128))) = (*(int far *)((char far *)(wld_03_1add)+(128))) - (int)atol(margv[1]);
+        (*(int far *)((char far *)(wld_03_1add)+(132))) = (*(int far *)((char far *)(wld_03_1add)+(132))) + (int)atol(margv[1]);
         return 0;
     }
     else if (sameas(margv[0],wld_03_1c7e)) {
-        prfmsg(0x5b9,(*(int far *)((char far *)(wld_03_1add)+(0x82))),(*(int far *)((char far *)(wld_03_1add)+(0x84))));
+        prfmsg(1465,(*(int far *)((char far *)(wld_03_1add)+(130))),(*(int far *)((char far *)(wld_03_1add)+(132))));
         outprf(usrnum);
         return 0;
     }
     else if (sameas(margv[0],wld_03_1c86) && sameas(margv[2],wld_03_1c6f)) {
         if ((int)atol(margv[1]) > (unsigned)(*(int far *)((char far *)(wld_03_1add)+(0x82))) || (int)atol(margv[1]) < 0) {
-            prfmsg(0x5ba);
+            prfmsg(1466);
             outprf(usrnum);
             return 0;
         }
-        prfmsg(0x5bb);
+        prfmsg(1467);
         outprf(usrnum);
-        (*(int far *)((char far *)(wld_03_1add)+(0x7e))) = (*(int far *)((char far *)(wld_03_1add)+(0x7e))) + (int)atol(margv[1]);
-        (*(int far *)((char far *)(wld_03_1add)+(0x82))) = (*(int far *)((char far *)(wld_03_1add)+(0x82))) - (int)atol(margv[1]);
+        (*(int far *)((char far *)(wld_03_1add)+(126))) = (*(int far *)((char far *)(wld_03_1add)+(126))) + (int)atol(margv[1]);
+        (*(int far *)((char far *)(wld_03_1add)+(130))) = (*(int far *)((char far *)(wld_03_1add)+(130))) - (int)atol(margv[1]);
         return 0;
     }
     else if (sameas(margv[0],wld_03_1c86) && sameas(margv[2],wld_03_1c74)) {
         if ((int)atol(margv[1]) > (unsigned)(*(int far *)((char far *)(wld_03_1add)+(0x84))) || (int)atol(margv[1]) < 0) {
-            prfmsg(0x5ba);
+            prfmsg(1466);
             outprf(usrnum);
             return 0;
         }
-        prfmsg(0x5bb);
+        prfmsg(1467);
         outprf(usrnum);
-        (*(int far *)((char far *)(wld_03_1add)+(0x80))) = (*(int far *)((char far *)(wld_03_1add)+(0x80))) + (int)atol(margv[1]);
-        (*(int far *)((char far *)(wld_03_1add)+(0x84))) = (*(int far *)((char far *)(wld_03_1add)+(0x84))) - (int)atol(margv[1]);
+        (*(int far *)((char far *)(wld_03_1add)+(128))) = (*(int far *)((char far *)(wld_03_1add)+(128))) + (int)atol(margv[1]);
+        (*(int far *)((char far *)(wld_03_1add)+(132))) = (*(int far *)((char far *)(wld_03_1add)+(132))) - (int)atol(margv[1]);
         return 0;
     }
     return 1;
