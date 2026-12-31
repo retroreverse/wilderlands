@@ -18,13 +18,14 @@ extern WLD_RECORD_OPAQUE far *wld_03_1ae1; /* ALCMEM return, 2:006e..0072 */
 int far wld_02_32d0(int choice);
 int far wld_02_3b27(int choice);
 int far wld_02_4791(int first, int second, int third);
-extern int far imp_usrnum;
-extern int far imp_margc;
+extern int far imp_usrnum;  /* Current user index supplied by the host */
+extern int far imp_margc;  /* Host argument count */
 /* DS:1add is the far record pointer; fields at +32h and +5ah. */
 void far wld_02_d09e(void);
 void far wld_02_aa09(void);
 /* 2:74c8..7505 */
-extern char far * near abs_03_1add;
+extern char far * near abs_03_1add;  /* Data segment 3 at +0x1ADD */
+/* Announce "frown" to the room and send the actor a separate reply. */
 int far _loadds wld_02_74c8(void)
 {
     prfmsg(WLDFRN1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -34,6 +35,7 @@ int far _loadds wld_02_74c8(void)
     return 0;
 }
 /* 2:7506..7557 */
+/* Announce "snarl" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7506(void)
 {
     if (imp_margc == 1) {
@@ -47,6 +49,7 @@ int far _loadds wld_02_7506(void)
     return 0;
 }
 /* 2:7558..75a9 */
+/* Announce "pout" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7558(void)
 {
     if (imp_margc == 1) {
@@ -60,6 +63,7 @@ int far _loadds wld_02_7558(void)
     return 0;
 }
 /* 2:75aa..75e7 */
+/* Announce "growl" to the room and send the actor a separate reply. */
 int far _loadds wld_02_75aa(void)
 {
     prfmsg(WLDGRW1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -69,6 +73,7 @@ int far _loadds wld_02_75aa(void)
     return 0;
 }
 /* 2:75e8..7625 */
+/* Announce "grunt" to the room and send the actor a separate reply. */
 int far _loadds wld_02_75e8(void)
 {
     prfmsg(WLDGRU1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -78,6 +83,7 @@ int far _loadds wld_02_75e8(void)
     return 0;
 }
 /* 2:7626..7663 */
+/* Announce "smile" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7626(void)
 {
     prfmsg(WLDSML1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -87,6 +93,7 @@ int far _loadds wld_02_7626(void)
     return 0;
 }
 /* 2:7664..76ac */
+/* Announce "grin" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7664(void)
 {
     prfmsg(WLDGRN1, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
@@ -96,6 +103,7 @@ int far _loadds wld_02_7664(void)
     return 0;
 }
 /* 2:76ad..76ea */
+/* Announce "dance" to the room and send the actor a separate reply. */
 int far _loadds wld_02_76ad(void)
 {
     prfmsg(WLDDAN1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -105,6 +113,7 @@ int far _loadds wld_02_76ad(void)
     return 0;
 }
 /* 2:76eb..7728 */
+/* Announce "sigh" to the room and send the actor a separate reply. */
 int far _loadds wld_02_76eb(void)
 {
     prfmsg(WLDSIH1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -114,6 +123,7 @@ int far _loadds wld_02_76eb(void)
     return 0;
 }
 /* 2:7729..7766 */
+/* Announce "sing" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7729(void)
 {
     prfmsg(WLDSIN1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -123,6 +133,7 @@ int far _loadds wld_02_7729(void)
     return 0;
 }
 /* 2:7767..77a4 */
+/* Announce "sneeze" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7767(void)
 {
     prfmsg(WLDSNZ1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -132,6 +143,7 @@ int far _loadds wld_02_7767(void)
     return 0;
 }
 /* 2:77a5..77e2 */
+/* Announce "fuss" to the room and send the actor a separate reply. */
 int far _loadds wld_02_77a5(void)
 {
     prfmsg(WLDWHM1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -141,6 +153,7 @@ int far _loadds wld_02_77a5(void)
     return 0;
 }
 /* 2:77e3..782b */
+/* Announce "smoke" to the room and send the actor a separate reply. */
 int far _loadds wld_02_77e3(void)
 {
     prfmsg(WLDSMO1, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
@@ -150,6 +163,7 @@ int far _loadds wld_02_77e3(void)
     return 0;
 }
 /* 2:782c..7869 */
+/* Announce "spit" to the room and send the actor a separate reply. */
 int far _loadds wld_02_782c(void)
 {
     prfmsg(WLDSPI1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -159,6 +173,7 @@ int far _loadds wld_02_782c(void)
     return 0;
 }
 /* 2:786a..78b2 */
+/* Announce "snicker" to the room and send the actor a separate reply. */
 int far _loadds wld_02_786a(void)
 {
     prfmsg(WLDSNK1, (*(char far * near *)&abs_03_1add) + 0x32, (*(char far * near *)&abs_03_1add) + 0x5a);
@@ -168,6 +183,7 @@ int far _loadds wld_02_786a(void)
     return 0;
 }
 /* 2:78b3..78f0 */
+/* Announce "groan" to the room and send the actor a separate reply. */
 int far _loadds wld_02_78b3(void)
 {
     prfmsg(WLDGON1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -177,6 +193,7 @@ int far _loadds wld_02_78b3(void)
     return 0;
 }
 /* 2:78f1..7942 */
+/* Announce "moan" to the room and send the actor a separate reply. */
 int far _loadds wld_02_78f1(void)
 {
     if (imp_margc == 1) {
@@ -190,6 +207,7 @@ int far _loadds wld_02_78f1(void)
     return 0;
 }
 /* 2:7943..7980 */
+/* Announce "belch" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7943(void)
 {
     prfmsg(WLDBUR1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -199,6 +217,7 @@ int far _loadds wld_02_7943(void)
     return 0;
 }
 /* 2:7981..79be */
+/* Announce "fart" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7981(void)
 {
     prfmsg(WLDFAR1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -208,6 +227,7 @@ int far _loadds wld_02_7981(void)
     return 0;
 }
 /* 2:79bf..79fc */
+/* Announce "yawn" to the room and send the actor a separate reply. */
 int far _loadds wld_02_79bf(void)
 {
     prfmsg(WLDYAW1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -217,6 +237,7 @@ int far _loadds wld_02_79bf(void)
     return 0;
 }
 /* 2:79fd..7a3a */
+/* Announce "redeyes" to the room and send the actor a separate reply. */
 int far _loadds wld_02_79fd(void)
 {
     prfmsg(WLDRED1, (*(char far * near *)&abs_03_1add) + 0x32);
@@ -226,6 +247,7 @@ int far _loadds wld_02_79fd(void)
     return 0;
 }
 /* 2:7a3b..7a78 */
+/* Announce "nod" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7a3b(void)
 {
     prfmsg(WLDNOD1, (*(char far * near *)&abs_03_1add) + 0x32);

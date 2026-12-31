@@ -45,6 +45,7 @@ void far wld_02_d09e(void);
 void far * far wld_02_e41e(P08_ROOM far *,char far *);
 void far wld_02_e167(P08_ROOM far *,char far *);
 extern int far p08_margc;
+/* Handle the player command "god". */
 int far _loadds wld_02_8dad(void)
 {
     wld_02_dfc1();
@@ -52,17 +53,21 @@ int far _loadds wld_02_8dad(void)
     prfmsg(GODSPEAK); prfmsg(GODSPK2, p08_margv[1]);
     wld_02_d21b(); return 0;
 }
+/* Handle the player command "quake". */
 int far _loadds wld_02_8dfd(void)
 {
     prfmsg(QUAKE); outprf(p08_usrnum);
     prfmsg(EARTHQ); wld_02_d21b(); return 0;
 }
+/* Handle the player command "broadcast". */
 int far _loadds wld_02_8e2e(void)
 {
     wld_02_dfc1(); prfmsg(BCAST1); outprf(p08_usrnum);
     prfmsg(BCAST2, p08_margv[1]); wld_02_d21b(); return 0;
 }
+/* Allow default action. */
 int far _loadds wld_02_9040(void) { return 1; }
+/* Handle the player command "unhide". */
 int far _loadds wld_02_9886(void)
 {
     if (p08_current->at68 > 0) {
@@ -71,7 +76,8 @@ int far _loadds wld_02_9886(void)
     } else prfmsg(URNHID);
     outprf(p08_usrnum); return 0;
 }
-extern char near abs_03_1b0b[];
+extern char near abs_03_1b0b[];  /* Data segment 3 at +0x1B0B */
+/* Handle the player command "disarm". */
 int far _loadds wld_02_8828(void)
 {
     if (sameas(p08_current->at113, ((char far *)MK_FP(_DS,abs_03_1b0b)))) {
@@ -85,7 +91,8 @@ int far _loadds wld_02_8828(void)
     }
     return 0;
 }
-extern char near abs_03_1b11[];
+extern char near abs_03_1b11[];  /* Data segment 3 at +0x1B11 */
+/* Handle the player command "remove". */
 int far _loadds wld_02_8aeb(void)
 {
     if (sameas(p08_current->at127,((char far *)MK_FP(_DS,abs_03_1b11)))) {
@@ -99,6 +106,7 @@ int far _loadds wld_02_8aeb(void)
     }
     return 0;
 }
+/* Announce "destroy" to the room and send the actor a separate reply. */
 void far _loadds wld_02_8c2b(void)
 {
     if(wld_02_e41e(p08_current->at5e,p08_margv[1])) {
@@ -107,8 +115,9 @@ void far _loadds wld_02_8c2b(void)
         prfmsg(ZOIKS,p08_current->at1e);wld_02_d09e();
     } else {prfmsg(TMINH);outprf(p08_usrnum);}
 }
-extern char near abs_03_1fbf[];
-extern char near abs_03_1c63[];
+extern char near abs_03_1fbf[];  /* Data segment 3 at +0x1FBF */
+extern char near abs_03_1c63[];  /* Data segment 3 at +0x1C63 */
+/* Use the ruby ring and report the change in visibility. */
 int far _loadds wld_02_96f2(void)
 {
     if(p08_current->at68>0) {
@@ -123,7 +132,8 @@ int far _loadds wld_02_96f2(void)
     }
     return 0;
 }
-extern char near abs_03_1fd7[];
+extern char near abs_03_1fd7[];  /* Data segment 3 at +0x1FD7 */
+/* Handle the player command "hide". */
 int far _loadds wld_02_97b9(void)
 {
     if(p08_current->at101==2 || p08_current->at101==6) {
@@ -138,10 +148,11 @@ int far _loadds wld_02_97b9(void)
     } else {prfmsg(NOTABL);outprf(p08_usrnum);}
     return 0;
 }
-extern char near abs_03_1db3[];
-extern char near abs_03_1f9d[];
-extern char near abs_03_1fa5[];
-extern char near abs_03_1fa9[];
+extern char near abs_03_1db3[];  /* Data segment 3 at +0x1DB3 */
+extern char near abs_03_1f9d[];  /* Data segment 3 at +0x1F9D */
+extern char near abs_03_1fa5[];  /* Data segment 3 at +0x1FA5 */
+extern char near abs_03_1fa9[];  /* Data segment 3 at +0x1FA9 */
+/* Test whether the verb describes an interaction. */
 int far _loadds wld_02_904b(void)
 {
     if(sameas(p08_margv[0],((char far *)MK_FP(_DS,abs_03_1db3))) ||
@@ -150,6 +161,7 @@ int far _loadds wld_02_904b(void)
        sameas(p08_margv[0],((char far *)MK_FP(_DS,abs_03_1fa9)))) return 1;
     else return 0;
 }
+/* Handle the player command "heavens". */
 int far _loadds wld_02_8568(void)
 {
     struct time t;
@@ -183,6 +195,7 @@ char far * far wld_02_e7ae(char far *);
 int far wld_02_eb03(void);
 /* Caller-local copy of the dice helper, needed for BCC's four-byte
  * same-translation-unit far call. It maps to 2:4411, outside shard coverage. */
+/* Roll the requested dice and return their sum. */
 int far _loadds wld_02_4411(int sides,int count)
 {
     int seed,die,i,total;
@@ -200,6 +213,7 @@ P08_COMMAND far * far wld_02_e310(char far *);
 char far * far wld_02_dc18(char far *);
 void far wld_02_e231(P08_RECORD far *,P08_COMMAND far *);
 void far wld_02_afa2(void);
+/* Handle the player command "fairy". */
 int far _loadds wld_02_8e75(void)
 {
     if((p08_other=wld_02_e4a4(p08_margv[1]))!=0) {
@@ -208,6 +222,7 @@ int far _loadds wld_02_8e75(void)
     } else prfmsg(FAIRY2,wld_02_e7ae(p08_margv[1]));
     outprf(p08_usrnum);return 0;
 }
+/* Handle the player command "vision". */
 int far _loadds wld_02_8fa8(void)
 {
     if((p08_other=wld_02_e4a4(p08_margv[1]))!=0) {
@@ -216,6 +231,7 @@ int far _loadds wld_02_8fa8(void)
     } else prfmsg(VISION2,wld_02_e7ae(p08_margv[1]));
     outprf(p08_usrnum);return 0;
 }
+/* Handle the player command "bless". */
 int far _loadds wld_02_8f0d(void)
 {
     if((p08_other=wld_02_e4a4(p08_margv[1]))!=0) {
@@ -225,6 +241,7 @@ int far _loadds wld_02_8f0d(void)
     } else {prfmsg(TUINH);outprf(p08_usrnum);}
     return 0;
 }
+/* Handle the player command "rub". */
 int far _loadds wld_02_93a7(void)
 {
     P08_COMMAND far *cmd;
@@ -240,6 +257,7 @@ int far _loadds wld_02_93a7(void)
     }
     return 0;
 }
+/* Handle the player command "concentrate". */
 int far _loadds wld_02_949b(void)
 {
     P08_COMMAND far *cmd;
@@ -254,6 +272,7 @@ int far _loadds wld_02_949b(void)
     } else cmd->at0e();
     return 0;
 }
+/* Handle the player command "aim". */
 int far _loadds wld_02_95bc(void)
 {
     P08_COMMAND far *cmd;
@@ -274,6 +293,7 @@ extern P08_TABLE far p08_table[48];
 typedef struct { unsigned char pad00[10]; int at0a; unsigned char pad0c[22]; } P08_TABLE34;
 extern P08_TABLE34 far p08_table34[52];
 void far wld_02_e2b8(P08_ROOM far *,int,int);
+/* Handle the player command "make". */
 int far _loadds wld_02_8ccc(void)
 {
     int value,valid;
@@ -292,6 +312,7 @@ int far _loadds wld_02_8ccc(void)
 #pragma option -Z-
 /* Enable expression caching and register allocation for the two table scans. */
 #pragma option -Og -Oe
+/* Handle the player command "ready". */
 int far _loadds wld_02_8664(void)
 {
     P08_COMMAND far *cmd;
@@ -319,8 +340,9 @@ int far _loadds wld_02_8664(void)
     } else {prfmsg(YARIGHT);outprf(p08_usrnum);}
     return 0;
 }
-extern char near abs_03_1f8b[];
-extern char near abs_03_1f91[];
+extern char near abs_03_1f8b[];  /* Data segment 3 at +0x1F8B */
+extern char near abs_03_1f91[];  /* Data segment 3 at +0x1F91 */
+/* Handle the player command "wear". */
 int far _loadds wld_02_88d4(void)
 {
     P08_COMMAND far *cmd;
@@ -351,6 +373,7 @@ int far _loadds wld_02_88d4(void)
 #pragma option -O
 #pragma option -Ob
 #pragma option -Z-
+/* Handle the player command "conjure". */
 int far _loadds wld_02_8b8c(void)
 {
     int i;
@@ -374,9 +397,10 @@ extern char far p08_seg4_064c;
 void far wld_02_d52a(P08_RECORD far *,void far *,char far *);
 void far wld_02_d16a(P08_RECORD far *);
 void far wld_02_d1d6(void far *);
-extern char near abs_03_1fb1[];
-extern char near abs_03_1fb7[];
-extern char near abs_03_1fbb[];
+extern char near abs_03_1fb1[];  /* Data segment 3 at +0x1FB1 */
+extern char near abs_03_1fb7[];  /* Data segment 3 at +0x1FB7 */
+extern char near abs_03_1fbb[];  /* Data segment 3 at +0x1FBB */
+/* Handle player interaction. */
 int far _loadds wld_02_90d6(void)
 {
     if(sameas(p08_margv[0],((char far *)MK_FP(_DS,abs_03_1fb1))) &&

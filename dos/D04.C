@@ -74,432 +74,432 @@ struct rooms_in_an_armory_d34e_record { char *f00; int f04; void (*f06)(); int f
 struct rooms_in_tree_e0b7_record { char *f00; int f04; void (*f06)(); int f0a; int f0c; int f0e; int f10; int f12; int f14; int f16; int f18; int f1a; int f1c; int f1e; int f20; int f22; int f24; int f26; int f28; int f2a; int f2c; int f2e; int f30; int f32; int f34; int f36; int f38; int f3a; int f3c; };
 struct rooms_on_ladder_e0c1_record { char *f00; int f04; void (*f06)(); int f0a; int f0c; int f0e; int f10; int f12; int f14; int f16; int f18; int f1a; int f1c; int f1e; int f20; int f22; int f24; int f26; int f28; int f2a; int f2c; int f2e; int f30; int f32; int f34; int f36; int f38; int f3a; int f3c; };
 struct rooms_in_statue_e0cd_record { char *f00; int f04; void (*f06)(); int f0a; int f0c; int f0e; int f10; int f12; int f14; int f16; int f18; int f1a; int f1c; int f1e; int f20; int f22; int f24; int f26; int f28; int f2a; int f2c; int f2e; int f30; int f32; int f34; int f36; int f38; int f3a; int f3c; };
-extern struct rooms_in_forest_c1fe_record rooms_in_forest_c1fe[23];
-extern struct rooms_just_inside_04_0592_row rooms_just_inside_the_04_0592[3];
-extern struct rooms_on_marryous_04_064c_row rooms_on_marryous_street_c3ce[19];
-extern struct rooms_on_main_stre_04_0ae6_row rooms_on_main_street_c4b6[24];
-extern struct rooms_on_main_stre_04_10b6_row rooms_on_main_street_c38f[130];
-extern struct rooms_in_corridor_c7bb_record rooms_in_corridor_c7bb[30];
-extern struct rooms_in_pine_fore_04_3776_row rooms_in_pine_forest_cc16[136];
-extern struct rooms_in_forest_c1_04_5866_row rooms_in_forest_c1fe_5866[91];
-extern struct rooms_at_the_botto_04_6e70_row rooms_at_the_bottom_of_04_6e70[79];
-extern struct rooms_in_druidic_c_04_8192_row rooms_in_druidic_circle_d6d0[29];
-extern struct rooms_in_dim_room_d7ad_record rooms_in_dim_room_d7ad[138];
-extern struct rooms_on_sandy_sho_04_aa04_row rooms_on_sandy_shoreline_ddd9[12];
-extern struct rooms_by_portcullis_04_acec_t rooms_by_portcullis_de5c;
-extern struct rooms_in_courtyard_d29b_record rooms_in_courtyard_d29b[18];
-extern struct rooms_in_small_pas_04_b186_row rooms_in_small_passage_df0e[4];
-extern struct rooms_on_rock_outcro_04_b27e_t rooms_on_rock_outcropping_d6b0;
-extern unsigned char wld_location_storage_b2a4[6];
-extern unsigned char wld_location_storage_b2aa[12];
-extern struct rooms_by_fountain_d6a2_record rooms_by_fountain_d6a2;
-extern struct rooms_in_strange_r_04_b2fa_row rooms_in_strange_room_d753[5];
-extern struct rooms_in_dark_room_df3e_record rooms_in_dark_room_df3e;
-extern struct rooms_in_dark_room_04_b46e_row rooms_in_dark_room_df3e_b46e[15];
-extern struct rooms_in_storage_r_04_b810_row rooms_in_storage_room_dfad[25];
-extern struct rooms_in_an_armory_d34e_record rooms_in_an_armory_d34e[12];
-extern struct rooms_in_tree_e0b7_record rooms_in_tree_e0b7;
-extern struct rooms_on_ladder_e0c1_record rooms_on_ladder_e0c1;
-extern struct rooms_in_statue_e0cd_record rooms_in_statue_e0cd[2];
-extern char text_in_forest_c1fe[11];
-extern unsigned char wld_location_storage_c209[1];
-extern char text_along_city_wall_c20a[18];
-extern char text_in_the_city_telep_04_c21c[26];
-extern char text_in_small_park_area_c236[21];
-extern char text_in_the_castle_din_04_c24b[26];
-extern char text_in_the_castle_gre_04_c265[28];
-extern char text_in_the_right_wing_04_c281[32];
-extern char text_in_the_pleasure_p_04_c2a1[30];
-extern char text_in_large_vacant_d_04_c2bf[27];
-extern char text_in_vacant_lot_c2da[16];
-extern char text_in_the_jousting_a_04_c2ea[22];
-extern char text_along_the_norther_04_c300[29];
-extern char text_on_forest_glade_b_04_c31d[31];
-extern char text_in_forest_by_river_c33c[23];
-extern char text_at_the_southern_g_04_c353[33];
-extern char text_just_inside_the_c_04_c374[27];
-extern char text_on_main_street_c38f[15];
-extern char text_at_the_intersecti_04_c39e[48];
-extern char text_on_marryous_street_c3ce[19];
-extern char text_at_the_intersecti_04_c3e1[51];
-extern char text_just_inside_the_a_04_c414[22];
-extern char text_next_to_the_city_04_c42a[22];
-extern char text_in_misty_forest_c440[18];
-extern char text_in_dense_forest_c452[18];
-extern char text_on_dirt_road_c464[15];
-extern char text_by_stream_next_to_04_c473[34];
-extern char text_at_the_intersecti_04_c495[33];
-extern char text_on_main_street_c4b6[17];
-extern char text_in_the_pub_c4c7[11];
-extern char text_in_the_hall_of_ju_04_c4d2[25];
-extern char text_on_fangrin_street_c4eb[18];
-extern char text_in_the_library_c4fd[15];
-extern char text_in_the_spell_shoppe_c50c[20];
-extern char text_in_the_weaponry_c520[16];
-extern char text_in_the_casino_c530[14];
-extern char text_in_airy_forest_c53e[17];
-extern char text_by_stream_c54f[12];
-extern char text_by_city_wall_c55b[15];
-extern char text_in_the_town_square_c56a[19];
-extern char text_at_the_intersecti_04_c57d[48];
-extern char text_at_the_northern_c_04_c5ad[27];
-extern char text_in_an_oak_grove_c5c8[16];
-extern char text_in_dismal_forest_c5d8[19];
-extern char text_at_an_abandon_cam_04_c5eb[23];
-extern char text_by_rocky_stream_c602[18];
-extern char text_inside_the_boars_04_c614[26];
-extern char text_in_sleeping_chamber_c62e[22];
-extern char text_in_the_general_store_c644[21];
-extern char text_in_the_armory_c659[14];
-extern char text_on_eastgate_street_c667[19];
-extern char text_along_stream_c67a[15];
-extern char text_in_swamp_c689[11];
-extern char text_in_monestary_c694[15];
-extern char text_in_the_bank_of_al_04_c6a3[24];
-extern char text_on_bridge_along_t_04_c6bb[33];
-extern char text_on_path_along_cit_04_c6dc[28];
-extern char text_just_outside_the_04_c6f8[43];
-extern char text_by_granite_tower_04_c723[37];
-extern char text_along_rushing_river_c748[22];
-extern char text_in_mist_filled_fo_04_c75e[24];
-extern char text_in_tunnel_beneath_04_c776[31];
-extern char text_in_an_old_aqueduct_c795[19];
-extern char text_in_an_old_corridor_c7a8[19];
-extern char text_in_corridor_c7bb[14];
-extern char text_in_passagway_c7c9[15];
-extern char text_at_the_intersecti_04_c7d8[37];
-extern char text_in_west_north_cor_04_c7fd[25];
-extern char text_in_narrow_passageway_c816[23];
-extern char text_in_an_ancient_mee_04_c82d[27];
-extern char text_in_the_northern_m_04_c848[29];
-extern char text_in_an_ancient_bar_c865[18];
-extern char text_in_large_room_c877[16];
-extern char text_in_the_northeast_04_c887[42];
-extern char text_in_dusty_corridor_c8b1[20];
-extern char text_at_the_junction_o_04_c8c5[33];
-extern char text_in_north_south_co_04_c8e6[26];
-extern char text_at_the_entrance_t_04_c900[31];
-extern char text_in_an_old_courtyard_c91f[20];
-extern char text_along_an_old_pala_04_c933[25];
-extern char text_in_an_audience_hall_c94c[20];
-extern char text_in_the_southern_a_04_c960[30];
-extern char text_in_the_royal_chamber_c97e[21];
-extern char text_in_northern_room_c993[19];
-extern char text_in_massive_meetin_04_c9a6[26];
-extern char text_in_large_meeting_04_c9c0[24];
-extern char text_in_the_southern_m_04_c9d8[29];
-extern char text_in_an_east_west_c_04_c9f5[25];
-extern char text_on_an_old_dancing_04_ca0e[24];
-extern char text_as_the_northern_e_04_ca26[38];
-extern char text_in_meeting_room_ca4c[18];
-extern char text_in_the_southern_r_04_ca5e[30];
-extern char text_in_an_audience_room_ca7c[20];
-extern char text_in_massive_audien_04_ca90[27];
-extern char text_in_the_northern_a_04_caab[33];
-extern char text_in_an_ancient_cou_04_cacc[24];
-extern char text_in_east_west_corr_04_cae4[24];
-extern char text_at_the_western_en_04_cafc[36];
-extern char text_in_rubble_filled_04_cb20[24];
-extern char text_in_royal_chamber_cb38[19];
-extern char text_in_the_center_of_04_cb4b[38];
-extern char text_in_an_audience_ch_04_cb71[23];
-extern char text_in_an_old_audienc_04_cb88[27];
-extern char text_in_the_southern_a_04_cba3[33];
-extern char text_just_cbc4[5];
-extern char text_to_the_east_of_an_04_cbc9[28];
-extern char text_on_an_old_dance_f_04_cbe5[22];
-extern char text_in_an_ancient_mee_04_cbfb[27];
-extern char text_in_pine_forest_cc16[17];
-extern char text_at_some_old_ruins_cc27[18];
-extern char text_by_an_altar_cc39[12];
-extern char text_in_the_bed_chamber_cc45[19];
-extern char text_in_the_southern_t_04_cc58[29];
-extern char text_in_the_northern_t_04_cc75[29];
-extern char text_in_the_western_ma_04_cc92[26];
-extern char text_in_the_eastern_ma_04_ccac[26];
-extern char text_in_the_northern_c_04_ccc6[32];
-extern char text_in_the_southern_c_04_cce6[32];
-extern char text_in_the_western_dr_04_cd06[28];
-extern char text_in_the_eastern_dr_04_cd22[28];
-extern char text_in_the_eastern_wa_04_cd3e[29];
-extern char text_in_the_western_wa_04_cd5b[29];
-extern char text_in_the_southern_r_04_cd78[29];
-extern char text_in_the_northern_r_04_cd95[29];
-extern char text_on_tharg_street_cdb2[16];
-extern char text_at_the_intersecto_04_cdc2[45];
-extern char text_in_house_cdef[11];
-extern char text_in_castle_cdfa[12];
-extern char text_in_the_city_manag_04_ce06[28];
-extern char text_in_vacant_office_ce22[19];
-extern char text_in_pub_ce35[9];
-extern char text_in_vacant_shop_ce3e[17];
-extern char text_in_temple_ce4f[12];
-extern char text_on_melmak_street_ce5b[17];
-extern char text_in_throne_room_ce6c[17];
-extern char text_in_belgarions_gre_04_ce7d[25];
-extern char text_in_hallway_ce96[13];
-extern char text_in_the_bank_cea3[12];
-extern char text_in_weaponry_ceaf[14];
-extern char text_in_mansion_cebd[13];
-extern char text_in_the_kings_priv_04_ceca[30];
-extern char text_in_the_castle_armory_cee8[21];
-extern char text_in_lobby_cefd[11];
-extern char text_in_the_castle_ent_04_cf08[23];
-extern char text_on_thig_street_cf1f[15];
-extern char text_in_small_house_cf2e[17];
-extern char text_in_bedroom_cf3f[13];
-extern char text_in_souvenier_shop_cf4c[20];
-extern char text_in_storage_building_cf60[22];
-extern char text_in_seedy_tavern_cf76[18];
-extern char text_in_ruined_house_cf88[16];
-extern char text_on_prophet_street_cf98[18];
-extern char text_in_the_grand_square_cfaa[20];
-extern char text_in_run_down_house_cfbe[20];
-extern char text_on_magus_street_cfd2[16];
-extern char text_in_spell_shoppe_cfe2[18];
-extern char text_in_an_old_house_cff4[16];
-extern char text_in_beautiful_house_d004[21];
-extern char text_in_large_house_d019[17];
-extern char text_on_kovah_street_d02a[16];
-extern char text_in_shack_d03a[11];
-extern char text_in_ruined_house_d045[18];
-extern char text_in_white_temple_d057[18];
-extern char text_on_cardinal_avenue_d069[19];
-extern char text_at_the_southern_c_04_d07c[27];
-extern char text_in_seedy_establis_04_d097[25];
-extern char text_in_torture_chamber_d0b0[21];
-extern char text_in_light_forest_d0c5[18];
-extern char text_by_small_pond_d0d7[16];
-extern char text_vacant_two_story_04_d0e7[26];
-extern char text_on_guild_street_d101[16];
-extern char text_vacant_one_story_04_d111[26];
-extern char text_at_the_end_of_an_04_d12b[23];
-extern char text_in_an_alley_d142[12];
-extern char text_on_morgan_street_d14e[17];
-extern char text_on_vacant_lot_d15f[16];
-extern char text_inside_the_fallen_04_d16f[25];
-extern char text_in_some_old_ruins_d188[18];
-extern char text_in_field_d19a[11];
-extern char text_in_vacant_building_d1a5[21];
-extern char text_in_the_servants_q_04_d1ba[25];
-extern char text_in_council_room_d1d3[18];
-extern char text_in_the_slums_d1e5[13];
-extern char text_in_some_ruins_d1f2[14];
-extern char text_in_kitchen_d200[13];
-extern char text_in_dining_room_d20d[17];
-extern char text_on_staircase_d21e[15];
-extern char text_in_the_sitting_mule_d22d[20];
-extern char text_in_wildflower_field_d241[22];
-extern char text_near_large_rock_d257[18];
-extern char text_in_cluster_of_pines_d269[22];
-extern char text_in_guardhouse_d27f[16];
-extern char text_in_stable_d28f[12];
-extern char text_in_courtyard_d29b[15];
-extern char text_in_guard_room_d2aa[16];
-extern char text_to_the_north_of_t_04_d2ba[33];
-extern char text_in_rocky_field_d2db[17];
-extern char text_on_marlin_street_d2ec[17];
-extern char text_on_marlin_street_d2fd[17];
-extern char text_on_rose_street_d30e[15];
-extern char text_next_to_the_easte_04_d31d[26];
-extern char text_on_the_edge_of_cliff_d337[23];
-extern char text_in_an_armory_d34e[13];
-extern char text_in_the_wayside_inn_d35b[19];
-extern char text_next_to_city_wall_d36e[20];
-extern char text_in_judgement_hall_d382[20];
-extern char text_on_sturgeon_lane_d396[17];
-extern char text_at_the_bottom_of_04_d3a7[24];
-extern char text_in_tunnel_d3bf[12];
-extern char text_at_the_bottom_of_04_d3cb[29];
-extern char text_in_treasure_room_d3e8[19];
-extern char text_at_the_bottom_of_04_d3fb[25];
-extern char text_in_sleeping_room_d414[19];
-extern char text_in_small_cottage_d427[19];
-extern char text_on_small_balcony_d43a[19];
-extern char text_in_library_d44d[13];
-extern char text_in_the_fish_market_d45a[19];
-extern char text_in_church_d46d[12];
-extern char text_on_park_street_d479[15];
-extern char text_in_martin_dry_goods_d488[22];
-extern char text_on_grassy_sward_d49e[18];
-extern char text_on_the_edge_of_gorge_d4b0[23];
-extern char text_in_graveyard_d4c7[15];
-extern char text_on_sturgeon_street_d4d6[19];
-extern char text_in_bank_d4e9[10];
-extern char text_in_teleport_shop_d4f3[19];
-extern char text_on_bridge_d506[12];
-extern char text_in_the_park_d512[12];
-extern char text_in_cluster_of_trees_d51e[22];
-extern char text_in_mosuleum_d534[14];
-extern char text_in_the_spell_shoppe_d542[20];
-extern char text_north_of_the_city_04_d556[24];
-extern char text_in_park_d56e[10];
-extern char text_in_raspberry_patch_d578[21];
-extern char text_inside_the_main_gate_d58d[21];
-extern char text_in_thicket_d5a2[13];
-extern char text_in_front_of_light_04_d5af[25];
-extern char text_in_lighthouse_d5c8[16];
-extern char text_on_sandy_beach_d5d8[17];
-extern char text_near_large_oak_d5e9[17];
-extern char text_in_meadow_d5fa[12];
-extern char text_before_the_main_g_04_d606[22];
-extern char text_at_the_city_gallows_d61c[20];
-extern char text_in_dead_forest_d630[17];
-extern char text_in_some_scrub_brush_d641[20];
-extern char text_in_shipyard_d655[14];
-extern char text_on_road_d663[10];
-extern char text_on_hill_d66d[10];
-extern char text_next_to_breakwater_d677[21];
-extern char text_on_an_expanse_of_04_d68c[22];
-extern char text_by_fountain_d6a2[14];
-extern char text_on_rock_outcropping_d6b0[22];
-extern char text_on_pier_d6c6[10];
-extern char text_in_druidic_circle_d6d0[20];
-extern char text_on_ship_d6e4[10];
-extern char text_on_an_island_d6ee[13];
-extern char text_in_tower_d6fb[11];
-extern char text_on_beach_d706[11];
-extern char text_in_council_chamber_d711[21];
-extern char text_in_the_room_of_maps_d726[20];
-extern char text_in_the_room_of_il_04_d73a[25];
-extern char text_in_strange_room_d753[18];
-extern char text_in_labratory_d765[15];
-extern char text_in_summoning_chamber_d774[23];
-extern char text_on_the_towers_roof_d78b[19];
-extern char text_on_stairwell_d79e[15];
-extern char text_in_dim_room_d7ad[14];
-extern char text_in_an_orc_camp_d7bb[15];
-extern char text_in_cave_d7ca[10];
-extern char text_in_hall_of_bats_d7d4[18];
-extern char text_in_cavern_d7e6[12];
-extern char text_on_ledge_d7f2[11];
-extern char text_by_wooden_door_d7fd[17];
-extern char text_on_narrow_ledge_d80e[18];
-extern char text_by_sheer_waterfall_d820[21];
-extern char text_near_sheet_of_fal_04_d835[30];
-extern char text_in_dirty_cave_d853[16];
-extern char text_by_misty_stair_d863[17];
-extern char text_in_narrow_cave_d874[17];
-extern char text_in_dusty_cave_d885[16];
-extern char text_by_cliff_d895[11];
-extern char text_in_mushroom_forest_d8a0[21];
-extern char text_in_an_illuminated_04_d8b5[23];
-extern char text_in_hall_d8cc[10];
-extern char text_in_hall_of_coffins_d8d6[21];
-extern char text_you_are_in_narrow_04_d8eb[28];
-extern char text_in_web_filled_cave_d907[21];
-extern char text_in_fissure_d91c[13];
-extern char text_by_cave_in_d929[13];
-extern char text_in_dry_good_shop_d936[19];
-extern char text_in_battlefield_d949[17];
-extern char text_in_damp_cave_d95a[15];
-extern char text_by_waterfall_d969[15];
-extern char text_in_large_cavern_d978[18];
-extern char text_in_dark_tunnel_d98a[17];
-extern char text_in_catacomb_d99b[14];
-extern char text_on_the_edge_of_chasm_d9a9[23];
-extern char text_by_an_underground_04_d9c0[24];
-extern char text_in_passageway_d9d8[16];
-extern char text_on_natural_bridge_d9e8[20];
-extern char text_in_an_underground_04_d9fc[24];
-extern char text_in_river_da14[11];
-extern char text_by_massive_waterfall_da1f[23];
-extern char text_on_small_ledge_da36[17];
-extern char text_at_dead_end_da47[14];
-extern char text_in_polished_mirro_04_da55[31];
-extern char text_in_rubble_filled_04_da74[24];
-extern char text_by_an_old_pit_trap_da8c[19];
-extern char text_by_gateway_da9f[13];
-extern char text_by_an_ocean_window_daac[19];
-extern char text_in_rib_cage_dabf[14];
-extern char text_in_lair_dacd[10];
-extern char text_in_frigid_tunnel_dad7[19];
-extern char text_in_cool_tunnel_daea[17];
-extern char text_at_the_bottom_of_04_dafb[25];
-extern char text_by_an_archway_db14[14];
-extern char text_on_stairway_db22[14];
-extern char text_on_an_tile_db30[15];
-extern char text_on_tile_db3f[14];
-extern char text_on_xx_tile_db4d[15];
-extern char text_on_an_xl_tile_db5c[15];
-extern char text_on_an_lxxx_tile_db6b[18];
-extern char text_on_the_clx_tile_db7d[18];
-extern char text_on_cdxx_tile_db8f[17];
-extern char text_in_burial_chamber_dba0[20];
-extern char text_in_barracks_dbb4[14];
-extern char text_in_storage_room_dbc2[18];
-extern char text_in_undecorated_ch_04_dbd4[25];
-extern char text_in_massive_room_dbed[18];
-extern char text_in_mud_filled_room_dbff[21];
-extern char text_on_ramp_dc14[10];
-extern char text_in_crevass_dc1e[13];
-extern char text_in_cobble_stone_room_dc2b[23];
-extern char text_in_dusty_room_dc42[16];
-extern char text_on_the_shore_of_a_04_dc52[36];
-extern char text_in_winding_corridor_dc76[22];
-extern char text_in_narrow_hallway_dc8c[20];
-extern char text_in_tomb_dca0[10];
-extern char text_in_winding_hall_dcaa[18];
-extern char text_at_the_opening_of_04_dcbc[28];
-extern char text_in_muddy_hole_dcd8[16];
-extern char text_in_narrow_passage_dce8[20];
-extern char text_in_narrow_hall_dcfc[17];
-extern char text_in_winding_passag_04_dd0d[24];
-extern char text_in_narrow_corridor_dd25[21];
-extern char text_in_musty_cellar_dd3a[18];
-extern char text_in_twisting_hall_dd4c[19];
-extern char text_in_winding_hallway_dd5f[21];
-extern char text_in_twisty_hallway_dd74[20];
-extern char text_in_living_area_dd88[17];
-extern char text_in_dark_closet_dd99[17];
-extern char text_in_large_library_ddaa[19];
-extern char text_in_the_entrance_t_04_ddbd[28];
-extern char text_on_sandy_shoreline_ddd9[21];
-extern char text_on_the_edge_of_fo_04_ddee[24];
-extern char text_in_dark_tropical_04_de06[26];
-extern char text_by_small_altar_de20[17];
-extern char text_on_stretch_of_beach_de31[22];
-extern char text_in_tropical_forest_de47[21];
-extern char text_by_portcullis_de5c[16];
-extern char text_on_causeway_de6c[14];
-extern char text_before_set_of_doors_de7a[22];
-extern char text_in_octagonal_room_de90[20];
-extern char text_at_the_base_of_stair_dea4[23];
-extern char text_at_the_entrance_t_04_debb[26];
-extern char text_on_spiral_staircase_ded5[22];
-extern char text_at_the_top_of_stair_deeb[22];
-extern char text_on_balcony_df01[13];
-extern char text_in_small_passage_df0e[19];
-extern char text_in_passage_df21[13];
-extern char text_in_an_airy_room_df2e[16];
-extern char text_in_dark_room_df3e[15];
-extern char text_in_sparse_forest_df4d[19];
-extern char text_in_small_clearing_df60[20];
-extern char text_near_large_tree_df74[18];
-extern char text_in_scorched_forest_df86[21];
-extern char text_in_dark_foresst_df9b[18];
-extern char text_in_storage_room_dfad[16];
-extern char text_in_garden_dfbd[12];
-extern char text_in_dungeon_dfc9[13];
-extern char text_in_large_hall_dfd6[14];
-extern char text_in_barren_area_dfe4[17];
-extern char text_in_flower_bed_dff5[16];
-extern char text_in_an_open_area_e005[16];
-extern char text_at_large_door_e015[16];
-extern char text_near_wall_e025[12];
-extern char text_in_clean_bedroom_e031[17];
-extern char text_in_large_hall_e042[16];
-extern char text_on_porch_e052[11];
-extern char text_in_small_library_e05d[19];
-extern char text_in_strange_compar_04_e070[25];
-extern char text_in_clearing_e089[14];
-extern char text_in_muddy_area_e097[16];
-extern char text_behind_statue_e0a7[16];
-extern char text_in_tree_e0b7[10];
-extern char text_on_ladder_e0c1[12];
-extern char text_in_statue_e0cd[12];
+extern struct rooms_in_forest_c1fe_record rooms_in_forest_c1fe[23];  /* Room data at +0xC1FE in segment 4 */
+extern struct rooms_just_inside_04_0592_row rooms_just_inside_the_04_0592[3];  /* Room data at +0x0592 in segment 4 */
+extern struct rooms_on_marryous_04_064c_row rooms_on_marryous_street_c3ce[19];  /* Room data at +0xC3CE in segment 4 */
+extern struct rooms_on_main_stre_04_0ae6_row rooms_on_main_street_c4b6[24];  /* Room data at +0xC4B6 in segment 4 */
+extern struct rooms_on_main_stre_04_10b6_row rooms_on_main_street_c38f[130];  /* Room data at +0xC38F in segment 4 */
+extern struct rooms_in_corridor_c7bb_record rooms_in_corridor_c7bb[30];  /* Room data at +0xC7BB in segment 4 */
+extern struct rooms_in_pine_fore_04_3776_row rooms_in_pine_forest_cc16[136];  /* Room data at +0xCC16 in segment 4 */
+extern struct rooms_in_forest_c1_04_5866_row rooms_in_forest_c1fe_5866[91];  /* Room data at +0x5866 in segment 4 */
+extern struct rooms_at_the_botto_04_6e70_row rooms_at_the_bottom_of_04_6e70[79];  /* Room data at +0x6E70 in segment 4 */
+extern struct rooms_in_druidic_c_04_8192_row rooms_in_druidic_circle_d6d0[29];  /* Room data at +0xD6D0 in segment 4 */
+extern struct rooms_in_dim_room_d7ad_record rooms_in_dim_room_d7ad[138];  /* Room data at +0xD7AD in segment 4 */
+extern struct rooms_on_sandy_sho_04_aa04_row rooms_on_sandy_shoreline_ddd9[12];  /* Room data at +0xDDD9 in segment 4 */
+extern struct rooms_by_portcullis_04_acec_t rooms_by_portcullis_de5c;  /* Room data at +0xDE5C in segment 4 */
+extern struct rooms_in_courtyard_d29b_record rooms_in_courtyard_d29b[18];  /* Room data at +0xD29B in segment 4 */
+extern struct rooms_in_small_pas_04_b186_row rooms_in_small_passage_df0e[4];  /* Room data at +0xDF0E in segment 4 */
+extern struct rooms_on_rock_outcro_04_b27e_t rooms_on_rock_outcropping_d6b0;  /* Room data at +0xD6B0 in segment 4 */
+extern unsigned char wld_location_storage_b2a4[6];  /* Location data at +0xB2A4 in segment 4 */
+extern unsigned char wld_location_storage_b2aa[12];  /* Location data at +0xB2AA in segment 4 */
+extern struct rooms_by_fountain_d6a2_record rooms_by_fountain_d6a2;  /* Room data at +0xD6A2 in segment 4 */
+extern struct rooms_in_strange_r_04_b2fa_row rooms_in_strange_room_d753[5];  /* Room data at +0xD753 in segment 4 */
+extern struct rooms_in_dark_room_df3e_record rooms_in_dark_room_df3e;  /* Room data at +0xDF3E in segment 4 */
+extern struct rooms_in_dark_room_04_b46e_row rooms_in_dark_room_df3e_b46e[15];  /* Room data at +0xB46E in segment 4 */
+extern struct rooms_in_storage_r_04_b810_row rooms_in_storage_room_dfad[25];  /* Room data at +0xDFAD in segment 4 */
+extern struct rooms_in_an_armory_d34e_record rooms_in_an_armory_d34e[12];  /* Room data at +0xD34E in segment 4 */
+extern struct rooms_in_tree_e0b7_record rooms_in_tree_e0b7;  /* Room data at +0xE0B7 in segment 4 */
+extern struct rooms_on_ladder_e0c1_record rooms_on_ladder_e0c1;  /* Room data at +0xE0C1 in segment 4 */
+extern struct rooms_in_statue_e0cd_record rooms_in_statue_e0cd[2];  /* Room data at +0xE0CD in segment 4 */
+extern char text_in_forest_c1fe[11];  /* Location text at +0xC1FE in segment 4 */
+extern unsigned char wld_location_storage_c209[1];  /* Location data at +0xC209 in segment 4 */
+extern char text_along_city_wall_c20a[18];  /* Location text at +0xC20A in segment 4 */
+extern char text_in_the_city_telep_04_c21c[26];  /* Location text at +0xC21C in segment 4 */
+extern char text_in_small_park_area_c236[21];  /* Location text at +0xC236 in segment 4 */
+extern char text_in_the_castle_din_04_c24b[26];  /* Location text at +0xC24B in segment 4 */
+extern char text_in_the_castle_gre_04_c265[28];  /* Location text at +0xC265 in segment 4 */
+extern char text_in_the_right_wing_04_c281[32];  /* Location text at +0xC281 in segment 4 */
+extern char text_in_the_pleasure_p_04_c2a1[30];  /* Location text at +0xC2A1 in segment 4 */
+extern char text_in_large_vacant_d_04_c2bf[27];  /* Location text at +0xC2BF in segment 4 */
+extern char text_in_vacant_lot_c2da[16];  /* Location text at +0xC2DA in segment 4 */
+extern char text_in_the_jousting_a_04_c2ea[22];  /* Location text at +0xC2EA in segment 4 */
+extern char text_along_the_norther_04_c300[29];  /* Location text at +0xC300 in segment 4 */
+extern char text_on_forest_glade_b_04_c31d[31];  /* Location text at +0xC31D in segment 4 */
+extern char text_in_forest_by_river_c33c[23];  /* Location text at +0xC33C in segment 4 */
+extern char text_at_the_southern_g_04_c353[33];  /* Location text at +0xC353 in segment 4 */
+extern char text_just_inside_the_c_04_c374[27];  /* Location text at +0xC374 in segment 4 */
+extern char text_on_main_street_c38f[15];  /* Location text at +0xC38F in segment 4 */
+extern char text_at_the_intersecti_04_c39e[48];  /* Location text at +0xC39E in segment 4 */
+extern char text_on_marryous_street_c3ce[19];  /* Location text at +0xC3CE in segment 4 */
+extern char text_at_the_intersecti_04_c3e1[51];  /* Location text at +0xC3E1 in segment 4 */
+extern char text_just_inside_the_a_04_c414[22];  /* Location text at +0xC414 in segment 4 */
+extern char text_next_to_the_city_04_c42a[22];  /* Location text at +0xC42A in segment 4 */
+extern char text_in_misty_forest_c440[18];  /* Location text at +0xC440 in segment 4 */
+extern char text_in_dense_forest_c452[18];  /* Location text at +0xC452 in segment 4 */
+extern char text_on_dirt_road_c464[15];  /* Location text at +0xC464 in segment 4 */
+extern char text_by_stream_next_to_04_c473[34];  /* Location text at +0xC473 in segment 4 */
+extern char text_at_the_intersecti_04_c495[33];  /* Location text at +0xC495 in segment 4 */
+extern char text_on_main_street_c4b6[17];  /* Location text at +0xC4B6 in segment 4 */
+extern char text_in_the_pub_c4c7[11];  /* Location text at +0xC4C7 in segment 4 */
+extern char text_in_the_hall_of_ju_04_c4d2[25];  /* Location text at +0xC4D2 in segment 4 */
+extern char text_on_fangrin_street_c4eb[18];  /* Location text at +0xC4EB in segment 4 */
+extern char text_in_the_library_c4fd[15];  /* Location text at +0xC4FD in segment 4 */
+extern char text_in_the_spell_shoppe_c50c[20];  /* Location text at +0xC50C in segment 4 */
+extern char text_in_the_weaponry_c520[16];  /* Location text at +0xC520 in segment 4 */
+extern char text_in_the_casino_c530[14];  /* Location text at +0xC530 in segment 4 */
+extern char text_in_airy_forest_c53e[17];  /* Location text at +0xC53E in segment 4 */
+extern char text_by_stream_c54f[12];  /* Location text at +0xC54F in segment 4 */
+extern char text_by_city_wall_c55b[15];  /* Location text at +0xC55B in segment 4 */
+extern char text_in_the_town_square_c56a[19];  /* Location text at +0xC56A in segment 4 */
+extern char text_at_the_intersecti_04_c57d[48];  /* Location text at +0xC57D in segment 4 */
+extern char text_at_the_northern_c_04_c5ad[27];  /* Location text at +0xC5AD in segment 4 */
+extern char text_in_an_oak_grove_c5c8[16];  /* Location text at +0xC5C8 in segment 4 */
+extern char text_in_dismal_forest_c5d8[19];  /* Location text at +0xC5D8 in segment 4 */
+extern char text_at_an_abandon_cam_04_c5eb[23];  /* Location text at +0xC5EB in segment 4 */
+extern char text_by_rocky_stream_c602[18];  /* Location text at +0xC602 in segment 4 */
+extern char text_inside_the_boars_04_c614[26];  /* Location text at +0xC614 in segment 4 */
+extern char text_in_sleeping_chamber_c62e[22];  /* Location text at +0xC62E in segment 4 */
+extern char text_in_the_general_store_c644[21];  /* Location text at +0xC644 in segment 4 */
+extern char text_in_the_armory_c659[14];  /* Location text at +0xC659 in segment 4 */
+extern char text_on_eastgate_street_c667[19];  /* Location text at +0xC667 in segment 4 */
+extern char text_along_stream_c67a[15];  /* Location text at +0xC67A in segment 4 */
+extern char text_in_swamp_c689[11];  /* Location text at +0xC689 in segment 4 */
+extern char text_in_monestary_c694[15];  /* Location text at +0xC694 in segment 4 */
+extern char text_in_the_bank_of_al_04_c6a3[24];  /* Location text at +0xC6A3 in segment 4 */
+extern char text_on_bridge_along_t_04_c6bb[33];  /* Location text at +0xC6BB in segment 4 */
+extern char text_on_path_along_cit_04_c6dc[28];  /* Location text at +0xC6DC in segment 4 */
+extern char text_just_outside_the_04_c6f8[43];  /* Location text at +0xC6F8 in segment 4 */
+extern char text_by_granite_tower_04_c723[37];  /* Location text at +0xC723 in segment 4 */
+extern char text_along_rushing_river_c748[22];  /* Location text at +0xC748 in segment 4 */
+extern char text_in_mist_filled_fo_04_c75e[24];  /* Location text at +0xC75E in segment 4 */
+extern char text_in_tunnel_beneath_04_c776[31];  /* Location text at +0xC776 in segment 4 */
+extern char text_in_an_old_aqueduct_c795[19];  /* Location text at +0xC795 in segment 4 */
+extern char text_in_an_old_corridor_c7a8[19];  /* Location text at +0xC7A8 in segment 4 */
+extern char text_in_corridor_c7bb[14];  /* Location text at +0xC7BB in segment 4 */
+extern char text_in_passagway_c7c9[15];  /* Location text at +0xC7C9 in segment 4 */
+extern char text_at_the_intersecti_04_c7d8[37];  /* Location text at +0xC7D8 in segment 4 */
+extern char text_in_west_north_cor_04_c7fd[25];  /* Location text at +0xC7FD in segment 4 */
+extern char text_in_narrow_passageway_c816[23];  /* Location text at +0xC816 in segment 4 */
+extern char text_in_an_ancient_mee_04_c82d[27];  /* Location text at +0xC82D in segment 4 */
+extern char text_in_the_northern_m_04_c848[29];  /* Location text at +0xC848 in segment 4 */
+extern char text_in_an_ancient_bar_c865[18];  /* Location text at +0xC865 in segment 4 */
+extern char text_in_large_room_c877[16];  /* Location text at +0xC877 in segment 4 */
+extern char text_in_the_northeast_04_c887[42];  /* Location text at +0xC887 in segment 4 */
+extern char text_in_dusty_corridor_c8b1[20];  /* Location text at +0xC8B1 in segment 4 */
+extern char text_at_the_junction_o_04_c8c5[33];  /* Location text at +0xC8C5 in segment 4 */
+extern char text_in_north_south_co_04_c8e6[26];  /* Location text at +0xC8E6 in segment 4 */
+extern char text_at_the_entrance_t_04_c900[31];  /* Location text at +0xC900 in segment 4 */
+extern char text_in_an_old_courtyard_c91f[20];  /* Location text at +0xC91F in segment 4 */
+extern char text_along_an_old_pala_04_c933[25];  /* Location text at +0xC933 in segment 4 */
+extern char text_in_an_audience_hall_c94c[20];  /* Location text at +0xC94C in segment 4 */
+extern char text_in_the_southern_a_04_c960[30];  /* Location text at +0xC960 in segment 4 */
+extern char text_in_the_royal_chamber_c97e[21];  /* Location text at +0xC97E in segment 4 */
+extern char text_in_northern_room_c993[19];  /* Location text at +0xC993 in segment 4 */
+extern char text_in_massive_meetin_04_c9a6[26];  /* Location text at +0xC9A6 in segment 4 */
+extern char text_in_large_meeting_04_c9c0[24];  /* Location text at +0xC9C0 in segment 4 */
+extern char text_in_the_southern_m_04_c9d8[29];  /* Location text at +0xC9D8 in segment 4 */
+extern char text_in_an_east_west_c_04_c9f5[25];  /* Location text at +0xC9F5 in segment 4 */
+extern char text_on_an_old_dancing_04_ca0e[24];  /* Location text at +0xCA0E in segment 4 */
+extern char text_as_the_northern_e_04_ca26[38];  /* Location text at +0xCA26 in segment 4 */
+extern char text_in_meeting_room_ca4c[18];  /* Location text at +0xCA4C in segment 4 */
+extern char text_in_the_southern_r_04_ca5e[30];  /* Location text at +0xCA5E in segment 4 */
+extern char text_in_an_audience_room_ca7c[20];  /* Location text at +0xCA7C in segment 4 */
+extern char text_in_massive_audien_04_ca90[27];  /* Location text at +0xCA90 in segment 4 */
+extern char text_in_the_northern_a_04_caab[33];  /* Location text at +0xCAAB in segment 4 */
+extern char text_in_an_ancient_cou_04_cacc[24];  /* Location text at +0xCACC in segment 4 */
+extern char text_in_east_west_corr_04_cae4[24];  /* Location text at +0xCAE4 in segment 4 */
+extern char text_at_the_western_en_04_cafc[36];  /* Location text at +0xCAFC in segment 4 */
+extern char text_in_rubble_filled_04_cb20[24];  /* Location text at +0xCB20 in segment 4 */
+extern char text_in_royal_chamber_cb38[19];  /* Location text at +0xCB38 in segment 4 */
+extern char text_in_the_center_of_04_cb4b[38];  /* Location text at +0xCB4B in segment 4 */
+extern char text_in_an_audience_ch_04_cb71[23];  /* Location text at +0xCB71 in segment 4 */
+extern char text_in_an_old_audienc_04_cb88[27];  /* Location text at +0xCB88 in segment 4 */
+extern char text_in_the_southern_a_04_cba3[33];  /* Location text at +0xCBA3 in segment 4 */
+extern char text_just_cbc4[5];  /* Location text at +0xCBC4 in segment 4 */
+extern char text_to_the_east_of_an_04_cbc9[28];  /* Location text at +0xCBC9 in segment 4 */
+extern char text_on_an_old_dance_f_04_cbe5[22];  /* Location text at +0xCBE5 in segment 4 */
+extern char text_in_an_ancient_mee_04_cbfb[27];  /* Location text at +0xCBFB in segment 4 */
+extern char text_in_pine_forest_cc16[17];  /* Location text at +0xCC16 in segment 4 */
+extern char text_at_some_old_ruins_cc27[18];  /* Location text at +0xCC27 in segment 4 */
+extern char text_by_an_altar_cc39[12];  /* Location text at +0xCC39 in segment 4 */
+extern char text_in_the_bed_chamber_cc45[19];  /* Location text at +0xCC45 in segment 4 */
+extern char text_in_the_southern_t_04_cc58[29];  /* Location text at +0xCC58 in segment 4 */
+extern char text_in_the_northern_t_04_cc75[29];  /* Location text at +0xCC75 in segment 4 */
+extern char text_in_the_western_ma_04_cc92[26];  /* Location text at +0xCC92 in segment 4 */
+extern char text_in_the_eastern_ma_04_ccac[26];  /* Location text at +0xCCAC in segment 4 */
+extern char text_in_the_northern_c_04_ccc6[32];  /* Location text at +0xCCC6 in segment 4 */
+extern char text_in_the_southern_c_04_cce6[32];  /* Location text at +0xCCE6 in segment 4 */
+extern char text_in_the_western_dr_04_cd06[28];  /* Location text at +0xCD06 in segment 4 */
+extern char text_in_the_eastern_dr_04_cd22[28];  /* Location text at +0xCD22 in segment 4 */
+extern char text_in_the_eastern_wa_04_cd3e[29];  /* Location text at +0xCD3E in segment 4 */
+extern char text_in_the_western_wa_04_cd5b[29];  /* Location text at +0xCD5B in segment 4 */
+extern char text_in_the_southern_r_04_cd78[29];  /* Location text at +0xCD78 in segment 4 */
+extern char text_in_the_northern_r_04_cd95[29];  /* Location text at +0xCD95 in segment 4 */
+extern char text_on_tharg_street_cdb2[16];  /* Location text at +0xCDB2 in segment 4 */
+extern char text_at_the_intersecto_04_cdc2[45];  /* Location text at +0xCDC2 in segment 4 */
+extern char text_in_house_cdef[11];  /* Location text at +0xCDEF in segment 4 */
+extern char text_in_castle_cdfa[12];  /* Location text at +0xCDFA in segment 4 */
+extern char text_in_the_city_manag_04_ce06[28];  /* Location text at +0xCE06 in segment 4 */
+extern char text_in_vacant_office_ce22[19];  /* Location text at +0xCE22 in segment 4 */
+extern char text_in_pub_ce35[9];  /* Location text at +0xCE35 in segment 4 */
+extern char text_in_vacant_shop_ce3e[17];  /* Location text at +0xCE3E in segment 4 */
+extern char text_in_temple_ce4f[12];  /* Location text at +0xCE4F in segment 4 */
+extern char text_on_melmak_street_ce5b[17];  /* Location text at +0xCE5B in segment 4 */
+extern char text_in_throne_room_ce6c[17];  /* Location text at +0xCE6C in segment 4 */
+extern char text_in_belgarions_gre_04_ce7d[25];  /* Location text at +0xCE7D in segment 4 */
+extern char text_in_hallway_ce96[13];  /* Location text at +0xCE96 in segment 4 */
+extern char text_in_the_bank_cea3[12];  /* Location text at +0xCEA3 in segment 4 */
+extern char text_in_weaponry_ceaf[14];  /* Location text at +0xCEAF in segment 4 */
+extern char text_in_mansion_cebd[13];  /* Location text at +0xCEBD in segment 4 */
+extern char text_in_the_kings_priv_04_ceca[30];  /* Location text at +0xCECA in segment 4 */
+extern char text_in_the_castle_armory_cee8[21];  /* Location text at +0xCEE8 in segment 4 */
+extern char text_in_lobby_cefd[11];  /* Location text at +0xCEFD in segment 4 */
+extern char text_in_the_castle_ent_04_cf08[23];  /* Location text at +0xCF08 in segment 4 */
+extern char text_on_thig_street_cf1f[15];  /* Location text at +0xCF1F in segment 4 */
+extern char text_in_small_house_cf2e[17];  /* Location text at +0xCF2E in segment 4 */
+extern char text_in_bedroom_cf3f[13];  /* Location text at +0xCF3F in segment 4 */
+extern char text_in_souvenier_shop_cf4c[20];  /* Location text at +0xCF4C in segment 4 */
+extern char text_in_storage_building_cf60[22];  /* Location text at +0xCF60 in segment 4 */
+extern char text_in_seedy_tavern_cf76[18];  /* Location text at +0xCF76 in segment 4 */
+extern char text_in_ruined_house_cf88[16];  /* Location text at +0xCF88 in segment 4 */
+extern char text_on_prophet_street_cf98[18];  /* Location text at +0xCF98 in segment 4 */
+extern char text_in_the_grand_square_cfaa[20];  /* Location text at +0xCFAA in segment 4 */
+extern char text_in_run_down_house_cfbe[20];  /* Location text at +0xCFBE in segment 4 */
+extern char text_on_magus_street_cfd2[16];  /* Location text at +0xCFD2 in segment 4 */
+extern char text_in_spell_shoppe_cfe2[18];  /* Location text at +0xCFE2 in segment 4 */
+extern char text_in_an_old_house_cff4[16];  /* Location text at +0xCFF4 in segment 4 */
+extern char text_in_beautiful_house_d004[21];  /* Location text at +0xD004 in segment 4 */
+extern char text_in_large_house_d019[17];  /* Location text at +0xD019 in segment 4 */
+extern char text_on_kovah_street_d02a[16];  /* Location text at +0xD02A in segment 4 */
+extern char text_in_shack_d03a[11];  /* Location text at +0xD03A in segment 4 */
+extern char text_in_ruined_house_d045[18];  /* Location text at +0xD045 in segment 4 */
+extern char text_in_white_temple_d057[18];  /* Location text at +0xD057 in segment 4 */
+extern char text_on_cardinal_avenue_d069[19];  /* Location text at +0xD069 in segment 4 */
+extern char text_at_the_southern_c_04_d07c[27];  /* Location text at +0xD07C in segment 4 */
+extern char text_in_seedy_establis_04_d097[25];  /* Location text at +0xD097 in segment 4 */
+extern char text_in_torture_chamber_d0b0[21];  /* Location text at +0xD0B0 in segment 4 */
+extern char text_in_light_forest_d0c5[18];  /* Location text at +0xD0C5 in segment 4 */
+extern char text_by_small_pond_d0d7[16];  /* Location text at +0xD0D7 in segment 4 */
+extern char text_vacant_two_story_04_d0e7[26];  /* Location text at +0xD0E7 in segment 4 */
+extern char text_on_guild_street_d101[16];  /* Location text at +0xD101 in segment 4 */
+extern char text_vacant_one_story_04_d111[26];  /* Location text at +0xD111 in segment 4 */
+extern char text_at_the_end_of_an_04_d12b[23];  /* Location text at +0xD12B in segment 4 */
+extern char text_in_an_alley_d142[12];  /* Location text at +0xD142 in segment 4 */
+extern char text_on_morgan_street_d14e[17];  /* Location text at +0xD14E in segment 4 */
+extern char text_on_vacant_lot_d15f[16];  /* Location text at +0xD15F in segment 4 */
+extern char text_inside_the_fallen_04_d16f[25];  /* Location text at +0xD16F in segment 4 */
+extern char text_in_some_old_ruins_d188[18];  /* Location text at +0xD188 in segment 4 */
+extern char text_in_field_d19a[11];  /* Location text at +0xD19A in segment 4 */
+extern char text_in_vacant_building_d1a5[21];  /* Location text at +0xD1A5 in segment 4 */
+extern char text_in_the_servants_q_04_d1ba[25];  /* Location text at +0xD1BA in segment 4 */
+extern char text_in_council_room_d1d3[18];  /* Location text at +0xD1D3 in segment 4 */
+extern char text_in_the_slums_d1e5[13];  /* Location text at +0xD1E5 in segment 4 */
+extern char text_in_some_ruins_d1f2[14];  /* Location text at +0xD1F2 in segment 4 */
+extern char text_in_kitchen_d200[13];  /* Location text at +0xD200 in segment 4 */
+extern char text_in_dining_room_d20d[17];  /* Location text at +0xD20D in segment 4 */
+extern char text_on_staircase_d21e[15];  /* Location text at +0xD21E in segment 4 */
+extern char text_in_the_sitting_mule_d22d[20];  /* Location text at +0xD22D in segment 4 */
+extern char text_in_wildflower_field_d241[22];  /* Location text at +0xD241 in segment 4 */
+extern char text_near_large_rock_d257[18];  /* Location text at +0xD257 in segment 4 */
+extern char text_in_cluster_of_pines_d269[22];  /* Location text at +0xD269 in segment 4 */
+extern char text_in_guardhouse_d27f[16];  /* Location text at +0xD27F in segment 4 */
+extern char text_in_stable_d28f[12];  /* Location text at +0xD28F in segment 4 */
+extern char text_in_courtyard_d29b[15];  /* Location text at +0xD29B in segment 4 */
+extern char text_in_guard_room_d2aa[16];  /* Location text at +0xD2AA in segment 4 */
+extern char text_to_the_north_of_t_04_d2ba[33];  /* Location text at +0xD2BA in segment 4 */
+extern char text_in_rocky_field_d2db[17];  /* Location text at +0xD2DB in segment 4 */
+extern char text_on_marlin_street_d2ec[17];  /* Location text at +0xD2EC in segment 4 */
+extern char text_on_marlin_street_d2fd[17];  /* Location text at +0xD2FD in segment 4 */
+extern char text_on_rose_street_d30e[15];  /* Location text at +0xD30E in segment 4 */
+extern char text_next_to_the_easte_04_d31d[26];  /* Location text at +0xD31D in segment 4 */
+extern char text_on_the_edge_of_cliff_d337[23];  /* Location text at +0xD337 in segment 4 */
+extern char text_in_an_armory_d34e[13];  /* Location text at +0xD34E in segment 4 */
+extern char text_in_the_wayside_inn_d35b[19];  /* Location text at +0xD35B in segment 4 */
+extern char text_next_to_city_wall_d36e[20];  /* Location text at +0xD36E in segment 4 */
+extern char text_in_judgement_hall_d382[20];  /* Location text at +0xD382 in segment 4 */
+extern char text_on_sturgeon_lane_d396[17];  /* Location text at +0xD396 in segment 4 */
+extern char text_at_the_bottom_of_04_d3a7[24];  /* Location text at +0xD3A7 in segment 4 */
+extern char text_in_tunnel_d3bf[12];  /* Location text at +0xD3BF in segment 4 */
+extern char text_at_the_bottom_of_04_d3cb[29];  /* Location text at +0xD3CB in segment 4 */
+extern char text_in_treasure_room_d3e8[19];  /* Location text at +0xD3E8 in segment 4 */
+extern char text_at_the_bottom_of_04_d3fb[25];  /* Location text at +0xD3FB in segment 4 */
+extern char text_in_sleeping_room_d414[19];  /* Location text at +0xD414 in segment 4 */
+extern char text_in_small_cottage_d427[19];  /* Location text at +0xD427 in segment 4 */
+extern char text_on_small_balcony_d43a[19];  /* Location text at +0xD43A in segment 4 */
+extern char text_in_library_d44d[13];  /* Location text at +0xD44D in segment 4 */
+extern char text_in_the_fish_market_d45a[19];  /* Location text at +0xD45A in segment 4 */
+extern char text_in_church_d46d[12];  /* Location text at +0xD46D in segment 4 */
+extern char text_on_park_street_d479[15];  /* Location text at +0xD479 in segment 4 */
+extern char text_in_martin_dry_goods_d488[22];  /* Location text at +0xD488 in segment 4 */
+extern char text_on_grassy_sward_d49e[18];  /* Location text at +0xD49E in segment 4 */
+extern char text_on_the_edge_of_gorge_d4b0[23];  /* Location text at +0xD4B0 in segment 4 */
+extern char text_in_graveyard_d4c7[15];  /* Location text at +0xD4C7 in segment 4 */
+extern char text_on_sturgeon_street_d4d6[19];  /* Location text at +0xD4D6 in segment 4 */
+extern char text_in_bank_d4e9[10];  /* Location text at +0xD4E9 in segment 4 */
+extern char text_in_teleport_shop_d4f3[19];  /* Location text at +0xD4F3 in segment 4 */
+extern char text_on_bridge_d506[12];  /* Location text at +0xD506 in segment 4 */
+extern char text_in_the_park_d512[12];  /* Location text at +0xD512 in segment 4 */
+extern char text_in_cluster_of_trees_d51e[22];  /* Location text at +0xD51E in segment 4 */
+extern char text_in_mosuleum_d534[14];  /* Location text at +0xD534 in segment 4 */
+extern char text_in_the_spell_shoppe_d542[20];  /* Location text at +0xD542 in segment 4 */
+extern char text_north_of_the_city_04_d556[24];  /* Location text at +0xD556 in segment 4 */
+extern char text_in_park_d56e[10];  /* Location text at +0xD56E in segment 4 */
+extern char text_in_raspberry_patch_d578[21];  /* Location text at +0xD578 in segment 4 */
+extern char text_inside_the_main_gate_d58d[21];  /* Location text at +0xD58D in segment 4 */
+extern char text_in_thicket_d5a2[13];  /* Location text at +0xD5A2 in segment 4 */
+extern char text_in_front_of_light_04_d5af[25];  /* Location text at +0xD5AF in segment 4 */
+extern char text_in_lighthouse_d5c8[16];  /* Location text at +0xD5C8 in segment 4 */
+extern char text_on_sandy_beach_d5d8[17];  /* Location text at +0xD5D8 in segment 4 */
+extern char text_near_large_oak_d5e9[17];  /* Location text at +0xD5E9 in segment 4 */
+extern char text_in_meadow_d5fa[12];  /* Location text at +0xD5FA in segment 4 */
+extern char text_before_the_main_g_04_d606[22];  /* Location text at +0xD606 in segment 4 */
+extern char text_at_the_city_gallows_d61c[20];  /* Location text at +0xD61C in segment 4 */
+extern char text_in_dead_forest_d630[17];  /* Location text at +0xD630 in segment 4 */
+extern char text_in_some_scrub_brush_d641[20];  /* Location text at +0xD641 in segment 4 */
+extern char text_in_shipyard_d655[14];  /* Location text at +0xD655 in segment 4 */
+extern char text_on_road_d663[10];  /* Location text at +0xD663 in segment 4 */
+extern char text_on_hill_d66d[10];  /* Location text at +0xD66D in segment 4 */
+extern char text_next_to_breakwater_d677[21];  /* Location text at +0xD677 in segment 4 */
+extern char text_on_an_expanse_of_04_d68c[22];  /* Location text at +0xD68C in segment 4 */
+extern char text_by_fountain_d6a2[14];  /* Location text at +0xD6A2 in segment 4 */
+extern char text_on_rock_outcropping_d6b0[22];  /* Location text at +0xD6B0 in segment 4 */
+extern char text_on_pier_d6c6[10];  /* Location text at +0xD6C6 in segment 4 */
+extern char text_in_druidic_circle_d6d0[20];  /* Location text at +0xD6D0 in segment 4 */
+extern char text_on_ship_d6e4[10];  /* Location text at +0xD6E4 in segment 4 */
+extern char text_on_an_island_d6ee[13];  /* Location text at +0xD6EE in segment 4 */
+extern char text_in_tower_d6fb[11];  /* Location text at +0xD6FB in segment 4 */
+extern char text_on_beach_d706[11];  /* Location text at +0xD706 in segment 4 */
+extern char text_in_council_chamber_d711[21];  /* Location text at +0xD711 in segment 4 */
+extern char text_in_the_room_of_maps_d726[20];  /* Location text at +0xD726 in segment 4 */
+extern char text_in_the_room_of_il_04_d73a[25];  /* Location text at +0xD73A in segment 4 */
+extern char text_in_strange_room_d753[18];  /* Location text at +0xD753 in segment 4 */
+extern char text_in_labratory_d765[15];  /* Location text at +0xD765 in segment 4 */
+extern char text_in_summoning_chamber_d774[23];  /* Location text at +0xD774 in segment 4 */
+extern char text_on_the_towers_roof_d78b[19];  /* Location text at +0xD78B in segment 4 */
+extern char text_on_stairwell_d79e[15];  /* Location text at +0xD79E in segment 4 */
+extern char text_in_dim_room_d7ad[14];  /* Location text at +0xD7AD in segment 4 */
+extern char text_in_an_orc_camp_d7bb[15];  /* Location text at +0xD7BB in segment 4 */
+extern char text_in_cave_d7ca[10];  /* Location text at +0xD7CA in segment 4 */
+extern char text_in_hall_of_bats_d7d4[18];  /* Location text at +0xD7D4 in segment 4 */
+extern char text_in_cavern_d7e6[12];  /* Location text at +0xD7E6 in segment 4 */
+extern char text_on_ledge_d7f2[11];  /* Location text at +0xD7F2 in segment 4 */
+extern char text_by_wooden_door_d7fd[17];  /* Location text at +0xD7FD in segment 4 */
+extern char text_on_narrow_ledge_d80e[18];  /* Location text at +0xD80E in segment 4 */
+extern char text_by_sheer_waterfall_d820[21];  /* Location text at +0xD820 in segment 4 */
+extern char text_near_sheet_of_fal_04_d835[30];  /* Location text at +0xD835 in segment 4 */
+extern char text_in_dirty_cave_d853[16];  /* Location text at +0xD853 in segment 4 */
+extern char text_by_misty_stair_d863[17];  /* Location text at +0xD863 in segment 4 */
+extern char text_in_narrow_cave_d874[17];  /* Location text at +0xD874 in segment 4 */
+extern char text_in_dusty_cave_d885[16];  /* Location text at +0xD885 in segment 4 */
+extern char text_by_cliff_d895[11];  /* Location text at +0xD895 in segment 4 */
+extern char text_in_mushroom_forest_d8a0[21];  /* Location text at +0xD8A0 in segment 4 */
+extern char text_in_an_illuminated_04_d8b5[23];  /* Location text at +0xD8B5 in segment 4 */
+extern char text_in_hall_d8cc[10];  /* Location text at +0xD8CC in segment 4 */
+extern char text_in_hall_of_coffins_d8d6[21];  /* Location text at +0xD8D6 in segment 4 */
+extern char text_you_are_in_narrow_04_d8eb[28];  /* Location text at +0xD8EB in segment 4 */
+extern char text_in_web_filled_cave_d907[21];  /* Location text at +0xD907 in segment 4 */
+extern char text_in_fissure_d91c[13];  /* Location text at +0xD91C in segment 4 */
+extern char text_by_cave_in_d929[13];  /* Location text at +0xD929 in segment 4 */
+extern char text_in_dry_good_shop_d936[19];  /* Location text at +0xD936 in segment 4 */
+extern char text_in_battlefield_d949[17];  /* Location text at +0xD949 in segment 4 */
+extern char text_in_damp_cave_d95a[15];  /* Location text at +0xD95A in segment 4 */
+extern char text_by_waterfall_d969[15];  /* Location text at +0xD969 in segment 4 */
+extern char text_in_large_cavern_d978[18];  /* Location text at +0xD978 in segment 4 */
+extern char text_in_dark_tunnel_d98a[17];  /* Location text at +0xD98A in segment 4 */
+extern char text_in_catacomb_d99b[14];  /* Location text at +0xD99B in segment 4 */
+extern char text_on_the_edge_of_chasm_d9a9[23];  /* Location text at +0xD9A9 in segment 4 */
+extern char text_by_an_underground_04_d9c0[24];  /* Location text at +0xD9C0 in segment 4 */
+extern char text_in_passageway_d9d8[16];  /* Location text at +0xD9D8 in segment 4 */
+extern char text_on_natural_bridge_d9e8[20];  /* Location text at +0xD9E8 in segment 4 */
+extern char text_in_an_underground_04_d9fc[24];  /* Location text at +0xD9FC in segment 4 */
+extern char text_in_river_da14[11];  /* Location text at +0xDA14 in segment 4 */
+extern char text_by_massive_waterfall_da1f[23];  /* Location text at +0xDA1F in segment 4 */
+extern char text_on_small_ledge_da36[17];  /* Location text at +0xDA36 in segment 4 */
+extern char text_at_dead_end_da47[14];  /* Location text at +0xDA47 in segment 4 */
+extern char text_in_polished_mirro_04_da55[31];  /* Location text at +0xDA55 in segment 4 */
+extern char text_in_rubble_filled_04_da74[24];  /* Location text at +0xDA74 in segment 4 */
+extern char text_by_an_old_pit_trap_da8c[19];  /* Location text at +0xDA8C in segment 4 */
+extern char text_by_gateway_da9f[13];  /* Location text at +0xDA9F in segment 4 */
+extern char text_by_an_ocean_window_daac[19];  /* Location text at +0xDAAC in segment 4 */
+extern char text_in_rib_cage_dabf[14];  /* Location text at +0xDABF in segment 4 */
+extern char text_in_lair_dacd[10];  /* Location text at +0xDACD in segment 4 */
+extern char text_in_frigid_tunnel_dad7[19];  /* Location text at +0xDAD7 in segment 4 */
+extern char text_in_cool_tunnel_daea[17];  /* Location text at +0xDAEA in segment 4 */
+extern char text_at_the_bottom_of_04_dafb[25];  /* Location text at +0xDAFB in segment 4 */
+extern char text_by_an_archway_db14[14];  /* Location text at +0xDB14 in segment 4 */
+extern char text_on_stairway_db22[14];  /* Location text at +0xDB22 in segment 4 */
+extern char text_on_an_tile_db30[15];  /* Location text at +0xDB30 in segment 4 */
+extern char text_on_tile_db3f[14];  /* Location text at +0xDB3F in segment 4 */
+extern char text_on_xx_tile_db4d[15];  /* Location text at +0xDB4D in segment 4 */
+extern char text_on_an_xl_tile_db5c[15];  /* Location text at +0xDB5C in segment 4 */
+extern char text_on_an_lxxx_tile_db6b[18];  /* Location text at +0xDB6B in segment 4 */
+extern char text_on_the_clx_tile_db7d[18];  /* Location text at +0xDB7D in segment 4 */
+extern char text_on_cdxx_tile_db8f[17];  /* Location text at +0xDB8F in segment 4 */
+extern char text_in_burial_chamber_dba0[20];  /* Location text at +0xDBA0 in segment 4 */
+extern char text_in_barracks_dbb4[14];  /* Location text at +0xDBB4 in segment 4 */
+extern char text_in_storage_room_dbc2[18];  /* Location text at +0xDBC2 in segment 4 */
+extern char text_in_undecorated_ch_04_dbd4[25];  /* Location text at +0xDBD4 in segment 4 */
+extern char text_in_massive_room_dbed[18];  /* Location text at +0xDBED in segment 4 */
+extern char text_in_mud_filled_room_dbff[21];  /* Location text at +0xDBFF in segment 4 */
+extern char text_on_ramp_dc14[10];  /* Location text at +0xDC14 in segment 4 */
+extern char text_in_crevass_dc1e[13];  /* Location text at +0xDC1E in segment 4 */
+extern char text_in_cobble_stone_room_dc2b[23];  /* Location text at +0xDC2B in segment 4 */
+extern char text_in_dusty_room_dc42[16];  /* Location text at +0xDC42 in segment 4 */
+extern char text_on_the_shore_of_a_04_dc52[36];  /* Location text at +0xDC52 in segment 4 */
+extern char text_in_winding_corridor_dc76[22];  /* Location text at +0xDC76 in segment 4 */
+extern char text_in_narrow_hallway_dc8c[20];  /* Location text at +0xDC8C in segment 4 */
+extern char text_in_tomb_dca0[10];  /* Location text at +0xDCA0 in segment 4 */
+extern char text_in_winding_hall_dcaa[18];  /* Location text at +0xDCAA in segment 4 */
+extern char text_at_the_opening_of_04_dcbc[28];  /* Location text at +0xDCBC in segment 4 */
+extern char text_in_muddy_hole_dcd8[16];  /* Location text at +0xDCD8 in segment 4 */
+extern char text_in_narrow_passage_dce8[20];  /* Location text at +0xDCE8 in segment 4 */
+extern char text_in_narrow_hall_dcfc[17];  /* Location text at +0xDCFC in segment 4 */
+extern char text_in_winding_passag_04_dd0d[24];  /* Location text at +0xDD0D in segment 4 */
+extern char text_in_narrow_corridor_dd25[21];  /* Location text at +0xDD25 in segment 4 */
+extern char text_in_musty_cellar_dd3a[18];  /* Location text at +0xDD3A in segment 4 */
+extern char text_in_twisting_hall_dd4c[19];  /* Location text at +0xDD4C in segment 4 */
+extern char text_in_winding_hallway_dd5f[21];  /* Location text at +0xDD5F in segment 4 */
+extern char text_in_twisty_hallway_dd74[20];  /* Location text at +0xDD74 in segment 4 */
+extern char text_in_living_area_dd88[17];  /* Location text at +0xDD88 in segment 4 */
+extern char text_in_dark_closet_dd99[17];  /* Location text at +0xDD99 in segment 4 */
+extern char text_in_large_library_ddaa[19];  /* Location text at +0xDDAA in segment 4 */
+extern char text_in_the_entrance_t_04_ddbd[28];  /* Location text at +0xDDBD in segment 4 */
+extern char text_on_sandy_shoreline_ddd9[21];  /* Location text at +0xDDD9 in segment 4 */
+extern char text_on_the_edge_of_fo_04_ddee[24];  /* Location text at +0xDDEE in segment 4 */
+extern char text_in_dark_tropical_04_de06[26];  /* Location text at +0xDE06 in segment 4 */
+extern char text_by_small_altar_de20[17];  /* Location text at +0xDE20 in segment 4 */
+extern char text_on_stretch_of_beach_de31[22];  /* Location text at +0xDE31 in segment 4 */
+extern char text_in_tropical_forest_de47[21];  /* Location text at +0xDE47 in segment 4 */
+extern char text_by_portcullis_de5c[16];  /* Location text at +0xDE5C in segment 4 */
+extern char text_on_causeway_de6c[14];  /* Location text at +0xDE6C in segment 4 */
+extern char text_before_set_of_doors_de7a[22];  /* Location text at +0xDE7A in segment 4 */
+extern char text_in_octagonal_room_de90[20];  /* Location text at +0xDE90 in segment 4 */
+extern char text_at_the_base_of_stair_dea4[23];  /* Location text at +0xDEA4 in segment 4 */
+extern char text_at_the_entrance_t_04_debb[26];  /* Location text at +0xDEBB in segment 4 */
+extern char text_on_spiral_staircase_ded5[22];  /* Location text at +0xDED5 in segment 4 */
+extern char text_at_the_top_of_stair_deeb[22];  /* Location text at +0xDEEB in segment 4 */
+extern char text_on_balcony_df01[13];  /* Location text at +0xDF01 in segment 4 */
+extern char text_in_small_passage_df0e[19];  /* Location text at +0xDF0E in segment 4 */
+extern char text_in_passage_df21[13];  /* Location text at +0xDF21 in segment 4 */
+extern char text_in_an_airy_room_df2e[16];  /* Location text at +0xDF2E in segment 4 */
+extern char text_in_dark_room_df3e[15];  /* Location text at +0xDF3E in segment 4 */
+extern char text_in_sparse_forest_df4d[19];  /* Location text at +0xDF4D in segment 4 */
+extern char text_in_small_clearing_df60[20];  /* Location text at +0xDF60 in segment 4 */
+extern char text_near_large_tree_df74[18];  /* Location text at +0xDF74 in segment 4 */
+extern char text_in_scorched_forest_df86[21];  /* Location text at +0xDF86 in segment 4 */
+extern char text_in_dark_foresst_df9b[18];  /* Location text at +0xDF9B in segment 4 */
+extern char text_in_storage_room_dfad[16];  /* Location text at +0xDFAD in segment 4 */
+extern char text_in_garden_dfbd[12];  /* Location text at +0xDFBD in segment 4 */
+extern char text_in_dungeon_dfc9[13];  /* Location text at +0xDFC9 in segment 4 */
+extern char text_in_large_hall_dfd6[14];  /* Location text at +0xDFD6 in segment 4 */
+extern char text_in_barren_area_dfe4[17];  /* Location text at +0xDFE4 in segment 4 */
+extern char text_in_flower_bed_dff5[16];  /* Location text at +0xDFF5 in segment 4 */
+extern char text_in_an_open_area_e005[16];  /* Location text at +0xE005 in segment 4 */
+extern char text_at_large_door_e015[16];  /* Location text at +0xE015 in segment 4 */
+extern char text_near_wall_e025[12];  /* Location text at +0xE025 in segment 4 */
+extern char text_in_clean_bedroom_e031[17];  /* Location text at +0xE031 in segment 4 */
+extern char text_in_large_hall_e042[16];  /* Location text at +0xE042 in segment 4 */
+extern char text_on_porch_e052[11];  /* Location text at +0xE052 in segment 4 */
+extern char text_in_small_library_e05d[19];  /* Location text at +0xE05D in segment 4 */
+extern char text_in_strange_compar_04_e070[25];  /* Location text at +0xE070 in segment 4 */
+extern char text_in_clearing_e089[14];  /* Location text at +0xE089 in segment 4 */
+extern char text_in_muddy_area_e097[16];  /* Location text at +0xE097 in segment 4 */
+extern char text_behind_statue_e0a7[16];  /* Location text at +0xE0A7 in segment 4 */
+extern char text_in_tree_e0b7[10];  /* Location text at +0xE0B7 in segment 4 */
+extern char text_on_ladder_e0c1[12];  /* Location text at +0xE0C1 in segment 4 */
+extern char text_in_statue_e0cd[12];  /* Location text at +0xE0CD in segment 4 */
 
-struct rooms_in_forest_c1fe_record rooms_in_forest_c1fe[23] = {
+struct rooms_in_forest_c1fe_record rooms_in_forest_c1fe[23] = {  /* Room data at +0xC1FE in segment 4 */
     {text_in_forest_c1fe, 62, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 1, 255, 20, 255, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_forest_c1fe, 63, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 2, 0, 21, 255, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_along_city_wall_c20a, 64, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 1, 22, 255, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -524,12 +524,12 @@ struct rooms_in_forest_c1fe_record rooms_in_forest_c1fe[23] = {
     {text_in_forest_by_river_c33c, 83, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 22, 20, 41, 1, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_at_the_southern_g_04_c353, 84, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 23, 21, 42, 2, 255, 255, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_just_inside_04_0592_row rooms_just_inside_the_04_0592[3] = {
+struct rooms_just_inside_04_0592_row rooms_just_inside_the_04_0592[3] = {  /* Room data at +0x0592 in segment 4 */
     {text_just_inside_the_c_04_c374, 85, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 24, 22, 255, 3, 255, 255, 2, 3855, 0, 0, 255, 255, 0, 0, 0, 0, 2, 30840, 30840},
     {text_on_main_street_c38f, 86, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 25, 23, 255, 4, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_at_the_intersecti_04_c39e, 87, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 26, 24, 45, 255, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_on_marryous_04_064c_row rooms_on_marryous_street_c3ce[19] = {
+struct rooms_on_marryous_04_064c_row rooms_on_marryous_street_c3ce[19] = {  /* Room data at +0xC3CE in segment 4 */
     {text_on_marryous_street_c3ce, 88, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 27, 25, 255, 6, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_on_marryous_street_c3ce, 89, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 28, 26, 255, 255, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_at_the_intersecti_04_c3e1, 90, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 29, 27, 48, -32761, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 13671, 12653},
@@ -550,7 +550,7 @@ struct rooms_on_marryous_04_064c_row rooms_on_marryous_street_c3ce[19] = {
     {text_by_stream_next_to_04_c473, 105, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 44, 42, 63, 255, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_at_the_intersecti_04_c495, 106, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 43, 64, 255, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_on_main_stre_04_0ae6_row rooms_on_main_street_c4b6[24] = {
+struct rooms_on_main_stre_04_0ae6_row rooms_on_main_street_c4b6[24] = {  /* Room data at +0xC4B6 in segment 4 */
     {text_on_main_street_c4b6, 107, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 46, 255, 65, 25, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_the_pub_c4c7, 108, visit_in_the_pub, 0, 0, 0, 0, -1, -1, -1, 255, 45, 255, 255, 255, 255, 1, 13, 0, 0, 255, 0, 0, 0, 0, 0, 1, 30840, 30840},
     {text_in_the_hall_of_ju_04_c4d2, 109, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 67, 255, 255, 255, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -576,7 +576,7 @@ struct rooms_on_main_stre_04_0ae6_row rooms_on_main_street_c4b6[24] = {
     {text_in_the_town_square_c56a, 129, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 68, 66, 87, 47, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_the_town_square_c56a, 130, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 69, 67, 88, 48, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_on_main_stre_04_10b6_row rooms_on_main_street_c38f[130] = {
+struct rooms_on_main_stre_04_10b6_row rooms_on_main_street_c38f[130] = {  /* Room data at +0xC38F in segment 4 */
     {text_on_main_street_c38f, 131, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 70, 68, 89, 49, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_on_main_street_c38f, 132, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 71, 69, 255, 50, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_on_main_street_c38f, 133, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 72, 70, 91, 51, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -708,7 +708,7 @@ struct rooms_on_main_stre_04_10b6_row rooms_on_main_street_c38f[130] = {
     {text_in_meeting_room_ca4c, 254, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 224, 196, 187, 219, 255, 255, 10, 259, 0, 0, 255, 200, 0, 0, 0, 0, 2, 30840, 30840},
     {text_in_corridor_c7bb, 256, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 192, 217, 255, 255, 10, 4, 0, 0, 75, 0, 0, 0, 0, 0, 1, 30840, 30840}
 };
-struct rooms_in_corridor_c7bb_record rooms_in_corridor_c7bb[30] = {
+struct rooms_in_corridor_c7bb_record rooms_in_corridor_c7bb[30] = {  /* Room data at +0xC7BB in segment 4 */
     {text_in_corridor_c7bb, 257, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 185, 216, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_the_southern_r_04_ca5e, 258, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 201, 255, 184, 215, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_an_audience_room_ca7c, 259, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 202, 200, 183, 214, 255, 255, 10, 9, 0, 0, 160, 0, 0, 0, 0, 0, 1, 30840, 30840},
@@ -740,7 +740,7 @@ struct rooms_in_corridor_c7bb_record rooms_in_corridor_c7bb[30] = {
     {text_in_pine_forest_cc16, 293, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 226, 228, 232, 252, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_pine_forest_cc16, 301, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 227, 229, 233, 253, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_in_pine_fore_04_3776_row rooms_in_pine_forest_cc16[136] = {
+struct rooms_in_pine_fore_04_3776_row rooms_in_pine_forest_cc16[136] = {  /* Room data at +0xCC16 in segment 4 */
     {text_in_pine_forest_cc16, 302, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 228, 255, 234, 254, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_pine_forest_cc16, 291, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 231, 239, 225, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_pine_forest_cc16, 289, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 230, 232, 238, 226, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -878,7 +878,7 @@ struct rooms_in_pine_fore_04_3776_row rooms_in_pine_forest_cc16[136] = {
     {text_in_torture_chamber_d0b0, 427, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 675, 255, 308, 255, 9, 3, 0, 0, 509, 0, 0, 0, 0, 0, 1, 30840, 30840},
     {text_in_dense_forest_c452, 455, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 378, 365, 255, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_in_forest_c1_04_5866_row rooms_in_forest_c1fe_5866[91] = {
+struct rooms_in_forest_c1_04_5866_row rooms_in_forest_c1fe_5866[91] = {  /* Room data at +0x5866 in segment 4 */
     {text_in_forest_c1fe, 456, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 379, 366, 364, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_light_forest_d0c5, 457, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 380, 367, 365, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_by_small_pond_d0d7, 458, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 381, 255, 366, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -971,7 +971,7 @@ struct rooms_in_forest_c1_04_5866_row rooms_in_forest_c1fe_5866[91] = {
     {text_in_the_town_square_c56a, 546, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 441, 478, 455, 453, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_the_town_square_c56a, 547, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 442, 479, 466, 454, 255, 255, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_at_the_botto_04_6e70_row rooms_at_the_bottom_of_04_6e70[79] = {
+struct rooms_at_the_botto_04_6e70_row rooms_at_the_bottom_of_04_6e70[79] = {  /* Room data at +0x6E70 in segment 4 */
     {text_at_the_bottom_of_04_d3a7, 645, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 457, 255, 255, 506, 255, 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_tunnel_d3bf, 646, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 456, 458, 255, 255, 255, 255, 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_tunnel_d3bf, 647, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 457, 459, 255, 255, 255, 255, 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -1052,7 +1052,7 @@ struct rooms_at_the_botto_04_6e70_row rooms_at_the_bottom_of_04_6e70[79] = {
     {text_on_pier_d6c6, 616, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 526, 255, 255, 255, 255, 255, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_on_pier_d6c6, 617, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 528, 538, 255, 255, 255, 255, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_in_druidic_c_04_8192_row rooms_in_druidic_circle_d6d0[29] = {
+struct rooms_in_druidic_c_04_8192_row rooms_in_druidic_circle_d6d0[29] = {  /* Room data at +0xD6D0 in segment 4 */
     {text_in_druidic_circle_d6d0, 618, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 530, 255, 536, 255, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_cluster_of_trees_d51e, 619, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 531, 255, 255, 535, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_on_rock_outcropping_d6b0, 620, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 532, 539, 255, 255, 255, 255, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -1083,7 +1083,7 @@ struct rooms_in_druidic_c_04_8192_row rooms_in_druidic_circle_d6d0[29] = {
     {text_in_bedroom_cf3f, 635, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 255, 561, 255, 255, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_corridor_c7bb, 326, visit_in_corridor, 0, 0, 0, 0, -1, -1, -1, 255, 255, 223, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_in_dim_room_d7ad_record rooms_in_dim_room_d7ad[138] = {
+struct rooms_in_dim_room_d7ad_record rooms_in_dim_room_d7ad[138] = {  /* Room data at +0xD7AD in segment 4 */
     {text_in_dim_room_d7ad, 327, allow_default_action, 1, 0, 0, 0, -1, -1, -1, 255, 255, 563, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_an_orc_camp_d7bb, 655, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 572, 255, 255, 255, 255, 9, 2056, 2056, 2056, 240, 240, 240, 240, 240, 240, 6, 30840, 30840},
     {text_on_rock_outcropping_d6b0, 620, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 532, 539, 255, 255, 255, 255, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -1223,7 +1223,7 @@ struct rooms_in_dim_room_d7ad_record rooms_in_dim_room_d7ad[138] = {
     {text_in_corridor_c7bb, 453, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 691, 255, 701, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_the_entrance_t_04_ddbd, 454, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 692, 255, 255, 700, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_on_sandy_sho_04_aa04_row rooms_on_sandy_shoreline_ddd9[12] = {
+struct rooms_on_sandy_sho_04_aa04_row rooms_on_sandy_shoreline_ddd9[12] = {  /* Room data at +0xDDD9 in segment 4 */
     {text_on_sandy_shoreline_ddd9, 759, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 703, 255, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_on_the_edge_of_fo_04_ddee, 760, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 702, 704, 255, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_dark_tropical_04_de06, 761, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 703, 705, 706, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -1237,8 +1237,8 @@ struct rooms_on_sandy_sho_04_aa04_row rooms_on_sandy_shoreline_ddd9[12] = {
     {text_in_tropical_forest_de47, 769, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 711, 713, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_tropical_forest_de47, 770, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 723, 255, 712, 714, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_by_portcullis_04_acec_t rooms_by_portcullis_de5c = {text_by_portcullis_de5c, 771, visit_by_portcullis, 0, 0, 0, 0, -1, -1, -1, 255, 255, 713, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840};
-struct rooms_in_courtyard_d29b_record rooms_in_courtyard_d29b[18] = {
+struct rooms_by_portcullis_04_acec_t rooms_by_portcullis_de5c = {text_by_portcullis_de5c, 771, visit_by_portcullis, 0, 0, 0, 0, -1, -1, -1, 255, 255, 713, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840};  /* Room data at +0xDE5C in segment 4 */
+struct rooms_in_courtyard_d29b_record rooms_in_courtyard_d29b[18] = {  /* Room data at +0xD29B in segment 4 */
     {text_in_courtyard_d29b, 772, visit_in_courtyard, 0, 0, 0, 0, -1, -1, -1, 255, 716, 255, 738, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_on_causeway_de6c, 773, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 715, 717, 255, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_before_set_of_doors_de7a, 774, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 716, 718, 255, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -1258,25 +1258,25 @@ struct rooms_in_courtyard_d29b_record rooms_in_courtyard_d29b[18] = {
     {text_on_balcony_df01, 788, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 732, 255, 255, 730, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_strange_room_d753, 789, visit_in_strange_room, 0, 0, 0, 0, -1, -1, -1, 255, 731, 255, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_in_small_pas_04_b186_row rooms_in_small_passage_df0e[4] = {
+struct rooms_in_small_pas_04_b186_row rooms_in_small_passage_df0e[4] = {  /* Room data at +0xDF0E in segment 4 */
     {text_in_small_passage_df0e, 790, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 719, 734, 255, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_passage_df21, 791, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 733, 735, 255, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_cavern_d7e6, 792, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 734, 255, 255, 736, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_cavern_d7e6, 793, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 735, 737, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_on_rock_outcro_04_b27e_t rooms_on_rock_outcropping_d6b0 = {text_on_rock_outcropping_d6b0, 794, visit_on_rock_outcropping, 0, 0, 0, 0, -1, -1, -1, 255, 255, 736, 255, 255, 255, 10};
-unsigned char wld_location_storage_b2a4[6] = {0};
-unsigned char wld_location_storage_b2aa[12] = {0};
-struct rooms_by_fountain_d6a2_record rooms_by_fountain_d6a2 = {0, 30840, 30840, text_by_fountain_d6a2, 795, visit_by_fountain, 0, 0, 0, 0, -1, -1, -1, 255, 255, 715, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840};
-struct rooms_in_strange_r_04_b2fa_row rooms_in_strange_room_d753[5] = {
+struct rooms_on_rock_outcro_04_b27e_t rooms_on_rock_outcropping_d6b0 = {text_on_rock_outcropping_d6b0, 794, visit_on_rock_outcropping, 0, 0, 0, 0, -1, -1, -1, 255, 255, 736, 255, 255, 255, 10};  /* Room data at +0xD6B0 in segment 4 */
+unsigned char wld_location_storage_b2a4[6] = {0};  /* Location data at +0xB2A4 in segment 4 */
+unsigned char wld_location_storage_b2aa[12] = {0};  /* Location data at +0xB2AA in segment 4 */
+struct rooms_by_fountain_d6a2_record rooms_by_fountain_d6a2 = {0, 30840, 30840, text_by_fountain_d6a2, 795, visit_by_fountain, 0, 0, 0, 0, -1, -1, -1, 255, 255, 715, 255, 255, 255, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840};  /* Room data at +0xD6A2 in segment 4 */
+struct rooms_in_strange_r_04_b2fa_row rooms_in_strange_room_d753[5] = {  /* Room data at +0xD753 in segment 4 */
     {text_in_strange_room_d753, 796, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 740, 255, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_tunnel_d3bf, 797, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 739, 741, 255, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_tunnel_d3bf, 798, visit_in_tunnel, 0, 0, 0, 0, -1, -1, -1, 740, 255, 742, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_tunnel_d3bf, 799, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 743, 741, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_an_airy_room_df2e, 800, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 255, 742, 255, 255, 8, 48, 0, 0, 1500, 0, 0, 0, 0, 0, 1, 30840, 30840}
 };
-struct rooms_in_dark_room_df3e_record rooms_in_dark_room_df3e = {text_in_dark_room_df3e, 864, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 255, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840};
-struct rooms_in_dark_room_04_b46e_row rooms_in_dark_room_df3e_b46e[15] = {
+struct rooms_in_dark_room_df3e_record rooms_in_dark_room_df3e = {text_in_dark_room_df3e, 864, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 255, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840};  /* Room data at +0xDF3E in segment 4 */
+struct rooms_in_dark_room_04_b46e_row rooms_in_dark_room_df3e_b46e[15] = {  /* Room data at +0xB46E in segment 4 */
     {text_in_dark_room_df3e, 801, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 741, 255, 255, 255, 255, 255, 8, 49, 0, 0, 600, 0, 0, 0, 0, 0, 1, 30840, 30840},
     {text_in_sparse_forest_df4d, 802, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 754, 747, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_small_clearing_df60, 803, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 748, 746, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -1293,7 +1293,7 @@ struct rooms_in_dark_room_04_b46e_row rooms_in_dark_room_df3e_b46e[15] = {
     {text_in_mansion_cebd, 814, visit_in_mansion, 0, 0, 0, 0, -1, -1, -1, 255, 765, 759, 757, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_mansion_cebd, 818, visit_in_mansion_5f5c, 0, 0, 0, 0, -1, -1, -1, 255, 766, 760, 758, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_in_storage_r_04_b810_row rooms_in_storage_room_dfad[25] = {
+struct rooms_in_storage_r_04_b810_row rooms_in_storage_room_dfad[25] = {  /* Room data at +0xDFAD in segment 4 */
     {text_in_storage_room_dfad, 820, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 255, 759, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_garden_dfbd, 821, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 754, 768, 255, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_dungeon_dfc9, 822, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 763, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -1320,7 +1320,7 @@ struct rooms_in_storage_r_04_b810_row rooms_in_storage_room_dfad[25] = {
     {text_in_dark_room_df3e, 845, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 776, 255, 784, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_small_library_e05d, 846, visit_in_small_library, 0, 0, 0, 0, -1, -1, -1, 777, 255, 255, 783, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_in_an_armory_d34e_record rooms_in_an_armory_d34e[12] = {
+struct rooms_in_an_armory_d34e_record rooms_in_an_armory_d34e[12] = {  /* Room data at +0xD34E in segment 4 */
     {text_in_an_armory_d34e, 848, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 255, 784, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_corridor_c7bb, 849, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 779, 255, 787, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_corridor_c7bb, 850, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 788, 786, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
@@ -1334,406 +1334,406 @@ struct rooms_in_an_armory_d34e_record rooms_in_an_armory_d34e[12] = {
     {text_behind_statue_e0a7, 858, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 796, 794, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_dense_forest_c452, 859, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 255, 795, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-struct rooms_in_tree_e0b7_record rooms_in_tree_e0b7 = {text_in_tree_e0b7, 860, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 798, 255, 255, 255, 749, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840};
-struct rooms_on_ladder_e0c1_record rooms_on_ladder_e0c1 = {text_on_ladder_e0c1, 861, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 255, 255, 255, 757, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840};
-struct rooms_in_statue_e0cd_record rooms_in_statue_e0cd[2] = {
+struct rooms_in_tree_e0b7_record rooms_in_tree_e0b7 = {text_in_tree_e0b7, 860, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 798, 255, 255, 255, 749, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840};  /* Room data at +0xE0B7 in segment 4 */
+struct rooms_on_ladder_e0c1_record rooms_on_ladder_e0c1 = {text_on_ladder_e0c1, 861, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 255, 255, 255, 757, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840};  /* Room data at +0xE0C1 in segment 4 */
+struct rooms_in_statue_e0cd_record rooms_in_statue_e0cd[2] = {  /* Room data at +0xE0CD in segment 4 */
     {text_in_statue_e0cd, 862, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 781, 795, 255, 255, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840},
     {text_in_forest_c1fe, 863, allow_default_action, 0, 0, 0, 0, -1, -1, -1, 255, 255, 18, 774, 255, 255, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30840, 30840}
 };
-char text_in_forest_c1fe[11] = "in a forest";
-unsigned char wld_location_storage_c209[1] = {0};
-char text_along_city_wall_c20a[] = "along a city wall";
-char text_in_the_city_telep_04_c21c[] = "in the city teleport shop";
-char text_in_small_park_area_c236[] = "in a small park area";
-char text_in_the_castle_din_04_c24b[] = "in the castle dinner room";
-char text_in_the_castle_gre_04_c265[] = "in the castle greeting room";
-char text_in_the_right_wing_04_c281[] = "in the right wing of the castle";
-char text_in_the_pleasure_p_04_c2a1[] = "in the Pleasure Palace Lounge";
-char text_in_large_vacant_d_04_c2bf[] = "in a large vacant dwelling";
-char text_in_vacant_lot_c2da[] = "in a vacant lot";
-char text_in_the_jousting_a_04_c2ea[] = "in the jousting arena";
-char text_along_the_norther_04_c300[] = "along the northern city wall";
-char text_on_forest_glade_b_04_c31d[] = "on a forest glade by the river";
-char text_in_forest_by_river_c33c[] = "in a forest by a river";
-char text_at_the_southern_g_04_c353[] = "at the southern gate of Alcabeth";
-char text_just_inside_the_c_04_c374[] = "just inside the city gates";
-char text_on_main_street_c38f[] = "on Main Street";
-char text_at_the_intersecti_04_c39e[] = "at the intersection of Main and Marryous Street";
-char text_on_marryous_street_c3ce[] = "on Marryous Street";
-char text_at_the_intersecti_04_c3e1[] = "at the intersection of Marryous and Fangrin Street";
-char text_just_inside_the_a_04_c414[] = "just inside the arena";
-char text_next_to_the_city_04_c42a[] = "next to the city wall";
-char text_in_misty_forest_c440[] = "in a misty forest";
-char text_in_dense_forest_c452[] = "in a dense forest";
-char text_on_dirt_road_c464[] = "on a dirt road";
-char text_by_stream_next_to_04_c473[] = "by a stream next to the city wall";
-char text_at_the_intersecti_04_c495[] = "at the intersection of two walls";
-char text_on_main_street_c4b6[] = "on a Main Street";
-char text_in_the_pub_c4c7[] = "in the pub";
-char text_in_the_hall_of_ju_04_c4d2[] = "in the Hall of Judgement";
-char text_on_fangrin_street_c4eb[] = "on Fangrin Street";
-char text_in_the_library_c4fd[] = "in the library";
-char text_in_the_spell_shoppe_c50c[] = "in the spell shoppe";
-char text_in_the_weaponry_c520[] = "in the weaponry";
-char text_in_the_casino_c530[] = "in the casino";
-char text_in_airy_forest_c53e[] = "in a airy forest";
-char text_by_stream_c54f[] = "by a stream";
-char text_by_city_wall_c55b[] = "by a city wall";
-char text_in_the_town_square_c56a[] = "in the town square";
-char text_at_the_intersecti_04_c57d[] = "at the intersection of Main and Eastgate Street";
-char text_at_the_northern_c_04_c5ad[] = "at the northern city gates";
-char text_in_an_oak_grove_c5c8[] = "in an oak grove";
-char text_in_dismal_forest_c5d8[] = "in a dismal forest";
-char text_at_an_abandon_cam_04_c5eb[] = "at an abandon campsite";
-char text_by_rocky_stream_c602[] = "by a rocky stream";
-char text_inside_the_boars_04_c614[] = "inside the Boars Tusk Inn";
-char text_in_sleeping_chamber_c62e[] = "in a sleeping chamber";
-char text_in_the_general_store_c644[] = "in the general store";
-char text_in_the_armory_c659[] = "in the armory";
-char text_on_eastgate_street_c667[] = "on Eastgate Street";
-char text_along_stream_c67a[] = "along a stream";
-char text_in_swamp_c689[] = "in a swamp";
-char text_in_monestary_c694[] = "in a monestary";
-char text_in_the_bank_of_al_04_c6a3[] = "in the Bank of Alcabeth";
-char text_on_bridge_along_t_04_c6bb[] = "on a bridge along the city walls";
-char text_on_path_along_cit_04_c6dc[] = "on a path along a city wall";
-char text_just_outside_the_04_c6f8[] = "just outside the eastern gates of Alcabeth";
-char text_by_granite_tower_04_c723[] = "by a granite tower along a city wall";
-char text_along_rushing_river_c748[] = "along a rushing river";
-char text_in_mist_filled_fo_04_c75e[] = "in a mist filled forest";
-char text_in_tunnel_beneath_04_c776[] = "in a tunnel beneath the street";
-char text_in_an_old_aqueduct_c795[] = "in an old aqueduct";
-char text_in_an_old_corridor_c7a8[] = "in an old corridor";
-char text_in_corridor_c7bb[] = "in a corridor";
-char text_in_passagway_c7c9[] = "in a passagway";
-char text_at_the_intersecti_04_c7d8[] = "at the intersection of two corridors";
-char text_in_west_north_cor_04_c7fd[] = "in a west-north corridor";
-char text_in_narrow_passageway_c816[] = "in a narrow passageway";
-char text_in_an_ancient_mee_04_c82d[] = "in an ancient meeting room";
-char text_in_the_northern_m_04_c848[] = "in the northern meeting hall";
-char text_in_an_ancient_bar_c865[] = "in an ancient bar";
-char text_in_large_room_c877[] = "in a large room";
-char text_in_the_northeast_04_c887[] = "in the northeast corner of a meeting room";
-char text_in_dusty_corridor_c8b1[] = "in a dusty corridor";
-char text_at_the_junction_o_04_c8c5[] = "at the junction of two corridors";
-char text_in_north_south_co_04_c8e6[] = "in a north-south corridor";
-char text_at_the_entrance_t_04_c900[] = "at the entrance to a courtyard";
-char text_in_an_old_courtyard_c91f[] = "in an old courtyard";
-char text_along_an_old_pala_04_c933[] = "along an old palace wall";
-char text_in_an_audience_hall_c94c[] = "in an audience hall";
-char text_in_the_southern_a_04_c960[] = "in the southern audience hall";
-char text_in_the_royal_chamber_c97e[] = "in the royal chamber";
-char text_in_northern_room_c993[] = "in a northern room";
-char text_in_massive_meetin_04_c9a6[] = "in a massive meeting room";
-char text_in_large_meeting_04_c9c0[] = "in a large meeting room";
-char text_in_the_southern_m_04_c9d8[] = "in the southern meeting hall";
-char text_in_an_east_west_c_04_c9f5[] = "in an east-west corridor";
-char text_on_an_old_dancing_04_ca0e[] = "on an old dancing floor";
-char text_as_the_northern_e_04_ca26[] = "as the northern edge of a dance floor";
-char text_in_meeting_room_ca4c[] = "in a meeting room";
-char text_in_the_southern_r_04_ca5e[] = "in the southern royal chamber";
-char text_in_an_audience_room_ca7c[] = "in an audience room";
-char text_in_massive_audien_04_ca90[] = "in a massive audience room";
-char text_in_the_northern_a_04_caab[] = "in the northern audience chamber";
-char text_in_an_ancient_cou_04_cacc[] = "in an ancient courtyard";
-char text_in_east_west_corr_04_cae4[] = "in a east-west corridor";
-char text_at_the_western_en_04_cafc[] = "at the western end of the courtyard";
-char text_in_rubble_filled_04_cb20[] = "in a rubble filled room";
-char text_in_royal_chamber_cb38[] = "in a royal chamber";
-char text_in_the_center_of_04_cb4b[] = "in the center of the audience chamber";
-char text_in_an_audience_ch_04_cb71[] = "in an audience chamber";
-char text_in_an_old_audienc_04_cb88[] = "in an old audience chamber";
-char text_in_the_southern_a_04_cba3[] = "in the southern audience chamber";
-char text_just_cbc4[5] = "just ";
-char text_to_the_east_of_an_04_cbc9[] = "to the east of an old stage";
-char text_on_an_old_dance_f_04_cbe5[] = "on an old dance floor";
-char text_in_an_ancient_mee_04_cbfb[] = "in an ancient meeting hall";
-char text_in_pine_forest_cc16[] = "in a pine forest";
-char text_at_some_old_ruins_cc27[] = "at some old ruins";
-char text_by_an_altar_cc39[] = "by an altar";
-char text_in_the_bed_chamber_cc45[] = "in the bed chamber";
-char text_in_the_southern_t_04_cc58[] = "in the southern Thieves Hall";
-char text_in_the_northern_t_04_cc75[] = "in the northern Thieves Hall";
-char text_in_the_western_ma_04_cc92[] = "in the western Mages Hall";
-char text_in_the_eastern_ma_04_ccac[] = "in the eastern Mages Hall";
-char text_in_the_northern_c_04_ccc6[] = "in the northern Clerical Temple";
-char text_in_the_southern_c_04_cce6[] = "in the southern Clerical Temple";
-char text_in_the_western_dr_04_cd06[] = "in the western Druidic Hall";
-char text_in_the_eastern_dr_04_cd22[] = "in the eastern Druidic Hall";
-char text_in_the_eastern_wa_04_cd3e[] = "in the eastern Warriors Hall";
-char text_in_the_western_wa_04_cd5b[] = "in the western Warriors Hall";
-char text_in_the_southern_r_04_cd78[] = "in the southern Rangers Hall";
-char text_in_the_northern_r_04_cd95[] = "in the northern Rangers Hall";
-char text_on_tharg_street_cdb2[] = "on Tharg Street";
-char text_at_the_intersecto_04_cdc2[] = "at the intersecton of Main and Tharg Streets";
-char text_in_house_cdef[] = "in a house";
-char text_in_castle_cdfa[] = "in a castle";
-char text_in_the_city_manag_04_ce06[] = "in the city-managers office";
-char text_in_vacant_office_ce22[] = "in a vacant office";
-char text_in_pub_ce35[] = "in a pub";
-char text_in_vacant_shop_ce3e[] = "in a vacant shop";
-char text_in_temple_ce4f[] = "in a temple";
-char text_on_melmak_street_ce5b[] = "on Melmak Street";
-char text_in_throne_room_ce6c[] = "in a throne room";
-char text_in_belgarions_gre_04_ce7d[] = "in Belgarions Great Hall";
-char text_in_hallway_ce96[] = "in a hallway";
-char text_in_the_bank_cea3[] = "in the bank";
-char text_in_weaponry_ceaf[] = "in a weaponry";
-char text_in_mansion_cebd[] = "in a mansion";
-char text_in_the_kings_priv_04_ceca[] = "in the Kings private quarters";
-char text_in_the_castle_armory_cee8[] = "in the castle armory";
-char text_in_lobby_cefd[] = "in a lobby";
-char text_in_the_castle_ent_04_cf08[] = "in the castle entrance";
-char text_on_thig_street_cf1f[] = "on Thig Street";
-char text_in_small_house_cf2e[] = "in a small house";
-char text_in_bedroom_cf3f[] = "in a bedroom";
-char text_in_souvenier_shop_cf4c[] = "in a souvenier shop";
-char text_in_storage_building_cf60[] = "in a storage building";
-char text_in_seedy_tavern_cf76[] = "in a seedy tavern";
-char text_in_ruined_house_cf88[] = "in ruined house";
-char text_on_prophet_street_cf98[] = "on Prophet Street";
-char text_in_the_grand_square_cfaa[] = "in the Grand Square";
-char text_in_run_down_house_cfbe[] = "in a run-down house";
-char text_on_magus_street_cfd2[] = "on Magus Street";
-char text_in_spell_shoppe_cfe2[] = "in a spell shoppe";
-char text_in_an_old_house_cff4[] = "in an old house";
-char text_in_beautiful_house_d004[] = "in a beautiful house";
-char text_in_large_house_d019[] = "in a large house";
-char text_on_kovah_street_d02a[] = "on Kovah Street";
-char text_in_shack_d03a[] = "in a shack";
-char text_in_ruined_house_d045[] = "in a ruined house";
-char text_in_white_temple_d057[] = "in a white temple";
-char text_on_cardinal_avenue_d069[] = "on Cardinal Avenue";
-char text_at_the_southern_c_04_d07c[] = "at the southern city gates";
-char text_in_seedy_establis_04_d097[] = "in a seedy establishment";
-char text_in_torture_chamber_d0b0[] = "in a torture chamber";
-char text_in_light_forest_d0c5[] = "in a light forest";
-char text_by_small_pond_d0d7[] = "by a small pond";
-char text_vacant_two_story_04_d0e7[] = "vacant two story building";
-char text_on_guild_street_d101[] = "on Guild Street";
-char text_vacant_one_story_04_d111[] = "Vacant one story building";
-char text_at_the_end_of_an_04_d12b[] = "at the end of an alley";
-char text_in_an_alley_d142[] = "in an alley";
-char text_on_morgan_street_d14e[] = "on Morgan Street";
-char text_on_vacant_lot_d15f[] = "on a vacant lot";
-char text_inside_the_fallen_04_d16f[] = "inside the Fallen Virgin";
-char text_in_some_old_ruins_d188[] = "in some old ruins";
-char text_in_field_d19a[] = "in a field";
-char text_in_vacant_building_d1a5[] = "in a vacant building";
-char text_in_the_servants_q_04_d1ba[] = "in the servants quarters";
-char text_in_council_room_d1d3[] = "in a council room";
-char text_in_the_slums_d1e5[] = "in the slums";
-char text_in_some_ruins_d1f2[] = "in some ruins";
-char text_in_kitchen_d200[] = "in a kitchen";
-char text_in_dining_room_d20d[] = "in a dining room";
-char text_on_staircase_d21e[] = "on a staircase";
-char text_in_the_sitting_mule_d22d[] = "in the Sitting Mule";
-char text_in_wildflower_field_d241[] = "in a wildflower field";
-char text_near_large_rock_d257[] = "near a large rock";
-char text_in_cluster_of_pines_d269[] = "in a cluster of pines";
-char text_in_guardhouse_d27f[] = "in a guardhouse";
-char text_in_stable_d28f[] = "in a stable";
-char text_in_courtyard_d29b[] = "in a courtyard";
-char text_in_guard_room_d2aa[] = "in a guard room";
-char text_to_the_north_of_t_04_d2ba[] = "to the north of the eastern gate";
-char text_in_rocky_field_d2db[] = "in a rocky field";
-char text_on_marlin_street_d2ec[] = "on Marlin Street";
-char text_on_marlin_street_d2fd[] = "on Marlin street";
-char text_on_rose_street_d30e[] = "on Rose Street";
-char text_next_to_the_easte_04_d31d[] = "next to the eastern gates";
-char text_on_the_edge_of_cliff_d337[] = "on the edge of a cliff";
-char text_in_an_armory_d34e[] = "in an armory";
-char text_in_the_wayside_inn_d35b[] = "in the Wayside Inn";
-char text_next_to_city_wall_d36e[] = "next to a city wall";
-char text_in_judgement_hall_d382[] = "in a Judgement Hall";
-char text_on_sturgeon_lane_d396[] = "on Sturgeon Lane";
-char text_at_the_bottom_of_04_d3a7[] = "at the bottom of a well";
-char text_in_tunnel_d3bf[] = "in a tunnel";
-char text_at_the_bottom_of_04_d3cb[] = "at the bottom of a stairwell";
-char text_in_treasure_room_d3e8[] = "in a treasure room";
-char text_at_the_bottom_of_04_d3fb[] = "at the bottom of a stair";
-char text_in_sleeping_room_d414[] = "in a sleeping room";
-char text_in_small_cottage_d427[] = "in a small cottage";
-char text_on_small_balcony_d43a[] = "on a small balcony";
-char text_in_library_d44d[] = "in a library";
-char text_in_the_fish_market_d45a[] = "in the fish market";
-char text_in_church_d46d[] = "in a church";
-char text_on_park_street_d479[] = "on Park Street";
-char text_in_martin_dry_goods_d488[] = "in Martin's Dry Goods";
-char text_on_grassy_sward_d49e[] = "on a grassy sward";
-char text_on_the_edge_of_gorge_d4b0[] = "on the edge of a gorge";
-char text_in_graveyard_d4c7[] = "in a graveyard";
-char text_on_sturgeon_street_d4d6[] = "on Sturgeon Street";
-char text_in_bank_d4e9[] = "in a bank";
-char text_in_teleport_shop_d4f3[] = "in a teleport shop";
-char text_on_bridge_d506[] = "on a bridge";
-char text_in_the_park_d512[] = "in the park";
-char text_in_cluster_of_trees_d51e[] = "in a cluster of trees";
-char text_in_mosuleum_d534[] = "in a mosuleum";
-char text_in_the_spell_shoppe_d542[] = "in the Spell Shoppe";
-char text_north_of_the_city_04_d556[] = "north of the city gates";
-char text_in_park_d56e[] = "in a park";
-char text_in_raspberry_patch_d578[] = "in a raspberry patch";
-char text_inside_the_main_gate_d58d[] = "inside the main gate";
-char text_in_thicket_d5a2[] = "in a thicket";
-char text_in_front_of_light_04_d5af[] = "in front of a lighthouse";
-char text_in_lighthouse_d5c8[] = "in a lighthouse";
-char text_on_sandy_beach_d5d8[] = "on a sandy beach";
-char text_near_large_oak_d5e9[] = "near a large oak";
-char text_in_meadow_d5fa[] = "in a meadow";
-char text_before_the_main_g_04_d606[] = "before the main gates";
-char text_at_the_city_gallows_d61c[] = "at the city gallows";
-char text_in_dead_forest_d630[] = "in a dead forest";
-char text_in_some_scrub_brush_d641[] = "in some scrub brush";
-char text_in_shipyard_d655[] = "in a shipyard";
-char text_on_road_d663[] = "on a road";
-char text_on_hill_d66d[] = "on a hill";
-char text_next_to_breakwater_d677[] = "next to a breakwater";
-char text_on_an_expanse_of_04_d68c[] = "on an expanse of rock";
-char text_by_fountain_d6a2[] = "by a fountain";
-char text_on_rock_outcropping_d6b0[] = "on a rock outcropping";
-char text_on_pier_d6c6[] = "on a pier";
-char text_in_druidic_circle_d6d0[] = "in a druidic circle";
-char text_on_ship_d6e4[] = "on a ship";
-char text_on_an_island_d6ee[] = "on an island";
-char text_in_tower_d6fb[] = "in a tower";
-char text_on_beach_d706[] = "on a beach";
-char text_in_council_chamber_d711[] = "in a council chamber";
-char text_in_the_room_of_maps_d726[] = "in the room of maps";
-char text_in_the_room_of_il_04_d73a[] = "in the room of illusions";
-char text_in_strange_room_d753[] = "in a strange room";
-char text_in_labratory_d765[] = "in a labratory";
-char text_in_summoning_chamber_d774[] = "in a summoning chamber";
-char text_on_the_towers_roof_d78b[] = "on the towers roof";
-char text_on_stairwell_d79e[] = "on a stairwell";
-char text_in_dim_room_d7ad[] = "in a dim room";
-char text_in_an_orc_camp_d7bb[] = "in an orc camp";
-char text_in_cave_d7ca[] = "in a cave";
-char text_in_hall_of_bats_d7d4[] = "in a hall of bats";
-char text_in_cavern_d7e6[] = "in a cavern";
-char text_on_ledge_d7f2[] = "on a ledge";
-char text_by_wooden_door_d7fd[] = "by a wooden door";
-char text_on_narrow_ledge_d80e[] = "on a narrow ledge";
-char text_by_sheer_waterfall_d820[] = "by a sheer waterfall";
-char text_near_sheet_of_fal_04_d835[] = "near a sheet of falling water";
-char text_in_dirty_cave_d853[] = "in a dirty cave";
-char text_by_misty_stair_d863[] = "by a misty stair";
-char text_in_narrow_cave_d874[] = "in a narrow cave";
-char text_in_dusty_cave_d885[] = "in a dusty cave";
-char text_by_cliff_d895[] = "by a cliff";
-char text_in_mushroom_forest_d8a0[] = "in a mushroom forest";
-char text_in_an_illuminated_04_d8b5[] = "in an illuminated cave";
-char text_in_hall_d8cc[] = "in a hall";
-char text_in_hall_of_coffins_d8d6[] = "in a hall of coffins";
-char text_you_are_in_narrow_04_d8eb[] = "you are in a narrow crevass";
-char text_in_web_filled_cave_d907[] = "in a web filled cave";
-char text_in_fissure_d91c[] = "in a fissure";
-char text_by_cave_in_d929[] = "by a cave-in";
-char text_in_dry_good_shop_d936[] = "in a dry good shop";
-char text_in_battlefield_d949[] = "in a battlefield";
-char text_in_damp_cave_d95a[] = "in a damp cave";
-char text_by_waterfall_d969[] = "by a waterfall";
-char text_in_large_cavern_d978[] = "in a large cavern";
-char text_in_dark_tunnel_d98a[] = "in a dark tunnel";
-char text_in_catacomb_d99b[] = "in a catacomb";
-char text_on_the_edge_of_chasm_d9a9[] = "on the edge of a chasm";
-char text_by_an_underground_04_d9c0[] = "by an underground river";
-char text_in_passageway_d9d8[] = "in a passageway";
-char text_on_natural_bridge_d9e8[] = "on a natural bridge";
-char text_in_an_underground_04_d9fc[] = "in an underground river";
-char text_in_river_da14[] = "in a river";
-char text_by_massive_waterfall_da1f[] = "by a massive waterfall";
-char text_on_small_ledge_da36[] = "on a small ledge";
-char text_at_dead_end_da47[] = "at a dead end";
-char text_in_polished_mirro_04_da55[] = "in a polished mirror-like room";
-char text_in_rubble_filled_04_da74[] = "in a rubble filled cave";
-char text_by_an_old_pit_trap_da8c[] = "by an old pit trap";
-char text_by_gateway_da9f[] = "by a gateway";
-char text_by_an_ocean_window_daac[] = "by an ocean window";
-char text_in_rib_cage_dabf[] = "in a rib cage";
-char text_in_lair_dacd[] = "in a lair";
-char text_in_frigid_tunnel_dad7[] = "in a frigid tunnel";
-char text_in_cool_tunnel_daea[] = "in a cool tunnel";
-char text_at_the_bottom_of_04_dafb[] = "at the bottom of a cliff";
-char text_by_an_archway_db14[] = "by an archway";
-char text_on_stairway_db22[] = "on a stairway";
-char text_on_an_tile_db30[] = "on an 'V' tile";
-char text_on_tile_db3f[] = "on a 'X' tile";
-char text_on_xx_tile_db4d[] = "on a 'XX' tile";
-char text_on_an_xl_tile_db5c[] = "on an 'XL'tile";
-char text_on_an_lxxx_tile_db6b[] = "on an 'LXXX' tile";
-char text_on_the_clx_tile_db7d[] = "on the 'CLX' tile";
-char text_on_cdxx_tile_db8f[] = "on a 'CDXX' tile";
-char text_in_burial_chamber_dba0[] = "in a burial chamber";
-char text_in_barracks_dbb4[] = "in a barracks";
-char text_in_storage_room_dbc2[] = "in a storage room";
-char text_in_undecorated_ch_04_dbd4[] = "in a undecorated chamber";
-char text_in_massive_room_dbed[] = "in a massive room";
-char text_in_mud_filled_room_dbff[] = "in a mud filled room";
-char text_on_ramp_dc14[] = "on a ramp";
-char text_in_crevass_dc1e[] = "in a crevass";
-char text_in_cobble_stone_room_dc2b[] = "in a cobble stone room";
-char text_in_dusty_room_dc42[] = "in a dusty room";
-char text_on_the_shore_of_a_04_dc52[] = "on the shore of an underground lake";
-char text_in_winding_corridor_dc76[] = "in a winding corridor";
-char text_in_narrow_hallway_dc8c[] = "in a narrow hallway";
-char text_in_tomb_dca0[] = "in a tomb";
-char text_in_winding_hall_dcaa[] = "in a winding hall";
-char text_at_the_opening_of_04_dcbc[] = "at the opening of a hallway";
-char text_in_muddy_hole_dcd8[] = "in a muddy hole";
-char text_in_narrow_passage_dce8[] = "in a narrow passage";
-char text_in_narrow_hall_dcfc[] = "in a narrow hall";
-char text_in_winding_passag_04_dd0d[] = "in a winding passageway";
-char text_in_narrow_corridor_dd25[] = "in a narrow corridor";
-char text_in_musty_cellar_dd3a[] = "in a musty cellar";
-char text_in_twisting_hall_dd4c[] = "in a twisting hall";
-char text_in_winding_hallway_dd5f[] = "in a winding hallway";
-char text_in_twisty_hallway_dd74[] = "in a twisty hallway";
-char text_in_living_area_dd88[] = "in a living area";
-char text_in_dark_closet_dd99[] = "in a dark closet";
-char text_in_large_library_ddaa[] = "in a large library";
-char text_in_the_entrance_t_04_ddbd[] = "in the entrance to a bunker";
-char text_on_sandy_shoreline_ddd9[] = "on a sandy shoreline";
-char text_on_the_edge_of_fo_04_ddee[] = "on the edge of a forest";
-char text_in_dark_tropical_04_de06[] = "in a dark tropical forest";
-char text_by_small_altar_de20[] = "by a small altar";
-char text_on_stretch_of_beach_de31[] = "on a stretch of beach";
-char text_in_tropical_forest_de47[] = "in a tropical forest";
-char text_by_portcullis_de5c[] = "by a portcullis";
-char text_on_causeway_de6c[] = "on a causeway";
-char text_before_set_of_doors_de7a[] = "before a set of doors";
-char text_in_octagonal_room_de90[] = "in a octagonal room";
-char text_at_the_base_of_stair_dea4[] = "at the base of a stair";
-char text_at_the_entrance_t_04_debb[] = "at the entrance to a cave";
-char text_on_spiral_staircase_ded5[] = "on a spiral staircase";
-char text_at_the_top_of_stair_deeb[] = "at the top of a stair";
-char text_on_balcony_df01[] = "on a balcony";
-char text_in_small_passage_df0e[] = "in a small passage";
-char text_in_passage_df21[] = "in a passage";
-char text_in_an_airy_room_df2e[] = "in an airy room";
-char text_in_dark_room_df3e[] = "in a dark room";
-char text_in_sparse_forest_df4d[] = "in a sparse forest";
-char text_in_small_clearing_df60[] = "in a small clearing";
-char text_near_large_tree_df74[] = "near a large tree";
-char text_in_scorched_forest_df86[] = "in a scorched forest";
-char text_in_dark_foresst_df9b[] = "in a dark foresst";
-char text_in_storage_room_dfad[] = "in storage room";
-char text_in_garden_dfbd[] = "in a garden";
-char text_in_dungeon_dfc9[] = "in a dungeon";
-char text_in_large_hall_dfd6[] = "in large hall";
-char text_in_barren_area_dfe4[] = "in a barren area";
-char text_in_flower_bed_dff5[] = "in a flower bed";
-char text_in_an_open_area_e005[] = "in an open area";
-char text_at_large_door_e015[] = "at a large door";
-char text_near_wall_e025[] = "near a wall";
-char text_in_clean_bedroom_e031[] = "in clean bedroom";
-char text_in_large_hall_e042[] = "in a large hall";
-char text_on_porch_e052[] = "on a porch";
-char text_in_small_library_e05d[] = "in a small library";
-char text_in_strange_compar_04_e070[] = "in a strange compartment";
-char text_in_clearing_e089[] = "in a clearing";
-char text_in_muddy_area_e097[] = "in a muddy area";
-char text_behind_statue_e0a7[] = "behind a statue";
-char text_in_tree_e0b7[] = "in a tree";
-char text_on_ladder_e0c1[] = "on a ladder";
-char text_in_statue_e0cd[] = "in a statue";
+char text_in_forest_c1fe[11] = "in a forest";  /* Location text at +0xC1FE in segment 4 */
+unsigned char wld_location_storage_c209[1] = {0};  /* Location data at +0xC209 in segment 4 */
+char text_along_city_wall_c20a[] = "along a city wall";  /* Location text at +0xC20A in segment 4 */
+char text_in_the_city_telep_04_c21c[] = "in the city teleport shop";  /* Location text at +0xC21C in segment 4 */
+char text_in_small_park_area_c236[] = "in a small park area";  /* Location text at +0xC236 in segment 4 */
+char text_in_the_castle_din_04_c24b[] = "in the castle dinner room";  /* Location text at +0xC24B in segment 4 */
+char text_in_the_castle_gre_04_c265[] = "in the castle greeting room";  /* Location text at +0xC265 in segment 4 */
+char text_in_the_right_wing_04_c281[] = "in the right wing of the castle";  /* Location text at +0xC281 in segment 4 */
+char text_in_the_pleasure_p_04_c2a1[] = "in the Pleasure Palace Lounge";  /* Location text at +0xC2A1 in segment 4 */
+char text_in_large_vacant_d_04_c2bf[] = "in a large vacant dwelling";  /* Location text at +0xC2BF in segment 4 */
+char text_in_vacant_lot_c2da[] = "in a vacant lot";  /* Location text at +0xC2DA in segment 4 */
+char text_in_the_jousting_a_04_c2ea[] = "in the jousting arena";  /* Location text at +0xC2EA in segment 4 */
+char text_along_the_norther_04_c300[] = "along the northern city wall";  /* Location text at +0xC300 in segment 4 */
+char text_on_forest_glade_b_04_c31d[] = "on a forest glade by the river";  /* Location text at +0xC31D in segment 4 */
+char text_in_forest_by_river_c33c[] = "in a forest by a river";  /* Location text at +0xC33C in segment 4 */
+char text_at_the_southern_g_04_c353[] = "at the southern gate of Alcabeth";  /* Location text at +0xC353 in segment 4 */
+char text_just_inside_the_c_04_c374[] = "just inside the city gates";  /* Location text at +0xC374 in segment 4 */
+char text_on_main_street_c38f[] = "on Main Street";  /* Location text at +0xC38F in segment 4 */
+char text_at_the_intersecti_04_c39e[] = "at the intersection of Main and Marryous Street";  /* Location text at +0xC39E in segment 4 */
+char text_on_marryous_street_c3ce[] = "on Marryous Street";  /* Location text at +0xC3CE in segment 4 */
+char text_at_the_intersecti_04_c3e1[] = "at the intersection of Marryous and Fangrin Street";  /* Location text at +0xC3E1 in segment 4 */
+char text_just_inside_the_a_04_c414[] = "just inside the arena";  /* Location text at +0xC414 in segment 4 */
+char text_next_to_the_city_04_c42a[] = "next to the city wall";  /* Location text at +0xC42A in segment 4 */
+char text_in_misty_forest_c440[] = "in a misty forest";  /* Location text at +0xC440 in segment 4 */
+char text_in_dense_forest_c452[] = "in a dense forest";  /* Location text at +0xC452 in segment 4 */
+char text_on_dirt_road_c464[] = "on a dirt road";  /* Location text at +0xC464 in segment 4 */
+char text_by_stream_next_to_04_c473[] = "by a stream next to the city wall";  /* Location text at +0xC473 in segment 4 */
+char text_at_the_intersecti_04_c495[] = "at the intersection of two walls";  /* Location text at +0xC495 in segment 4 */
+char text_on_main_street_c4b6[] = "on a Main Street";  /* Location text at +0xC4B6 in segment 4 */
+char text_in_the_pub_c4c7[] = "in the pub";  /* Location text at +0xC4C7 in segment 4 */
+char text_in_the_hall_of_ju_04_c4d2[] = "in the Hall of Judgement";  /* Location text at +0xC4D2 in segment 4 */
+char text_on_fangrin_street_c4eb[] = "on Fangrin Street";  /* Location text at +0xC4EB in segment 4 */
+char text_in_the_library_c4fd[] = "in the library";  /* Location text at +0xC4FD in segment 4 */
+char text_in_the_spell_shoppe_c50c[] = "in the spell shoppe";  /* Location text at +0xC50C in segment 4 */
+char text_in_the_weaponry_c520[] = "in the weaponry";  /* Location text at +0xC520 in segment 4 */
+char text_in_the_casino_c530[] = "in the casino";  /* Location text at +0xC530 in segment 4 */
+char text_in_airy_forest_c53e[] = "in a airy forest";  /* Location text at +0xC53E in segment 4 */
+char text_by_stream_c54f[] = "by a stream";  /* Location text at +0xC54F in segment 4 */
+char text_by_city_wall_c55b[] = "by a city wall";  /* Location text at +0xC55B in segment 4 */
+char text_in_the_town_square_c56a[] = "in the town square";  /* Location text at +0xC56A in segment 4 */
+char text_at_the_intersecti_04_c57d[] = "at the intersection of Main and Eastgate Street";  /* Location text at +0xC57D in segment 4 */
+char text_at_the_northern_c_04_c5ad[] = "at the northern city gates";  /* Location text at +0xC5AD in segment 4 */
+char text_in_an_oak_grove_c5c8[] = "in an oak grove";  /* Location text at +0xC5C8 in segment 4 */
+char text_in_dismal_forest_c5d8[] = "in a dismal forest";  /* Location text at +0xC5D8 in segment 4 */
+char text_at_an_abandon_cam_04_c5eb[] = "at an abandon campsite";  /* Location text at +0xC5EB in segment 4 */
+char text_by_rocky_stream_c602[] = "by a rocky stream";  /* Location text at +0xC602 in segment 4 */
+char text_inside_the_boars_04_c614[] = "inside the Boars Tusk Inn";  /* Location text at +0xC614 in segment 4 */
+char text_in_sleeping_chamber_c62e[] = "in a sleeping chamber";  /* Location text at +0xC62E in segment 4 */
+char text_in_the_general_store_c644[] = "in the general store";  /* Location text at +0xC644 in segment 4 */
+char text_in_the_armory_c659[] = "in the armory";  /* Location text at +0xC659 in segment 4 */
+char text_on_eastgate_street_c667[] = "on Eastgate Street";  /* Location text at +0xC667 in segment 4 */
+char text_along_stream_c67a[] = "along a stream";  /* Location text at +0xC67A in segment 4 */
+char text_in_swamp_c689[] = "in a swamp";  /* Location text at +0xC689 in segment 4 */
+char text_in_monestary_c694[] = "in a monestary";  /* Location text at +0xC694 in segment 4 */
+char text_in_the_bank_of_al_04_c6a3[] = "in the Bank of Alcabeth";  /* Location text at +0xC6A3 in segment 4 */
+char text_on_bridge_along_t_04_c6bb[] = "on a bridge along the city walls";  /* Location text at +0xC6BB in segment 4 */
+char text_on_path_along_cit_04_c6dc[] = "on a path along a city wall";  /* Location text at +0xC6DC in segment 4 */
+char text_just_outside_the_04_c6f8[] = "just outside the eastern gates of Alcabeth";  /* Location text at +0xC6F8 in segment 4 */
+char text_by_granite_tower_04_c723[] = "by a granite tower along a city wall";  /* Location text at +0xC723 in segment 4 */
+char text_along_rushing_river_c748[] = "along a rushing river";  /* Location text at +0xC748 in segment 4 */
+char text_in_mist_filled_fo_04_c75e[] = "in a mist filled forest";  /* Location text at +0xC75E in segment 4 */
+char text_in_tunnel_beneath_04_c776[] = "in a tunnel beneath the street";  /* Location text at +0xC776 in segment 4 */
+char text_in_an_old_aqueduct_c795[] = "in an old aqueduct";  /* Location text at +0xC795 in segment 4 */
+char text_in_an_old_corridor_c7a8[] = "in an old corridor";  /* Location text at +0xC7A8 in segment 4 */
+char text_in_corridor_c7bb[] = "in a corridor";  /* Location text at +0xC7BB in segment 4 */
+char text_in_passagway_c7c9[] = "in a passagway";  /* Location text at +0xC7C9 in segment 4 */
+char text_at_the_intersecti_04_c7d8[] = "at the intersection of two corridors";  /* Location text at +0xC7D8 in segment 4 */
+char text_in_west_north_cor_04_c7fd[] = "in a west-north corridor";  /* Location text at +0xC7FD in segment 4 */
+char text_in_narrow_passageway_c816[] = "in a narrow passageway";  /* Location text at +0xC816 in segment 4 */
+char text_in_an_ancient_mee_04_c82d[] = "in an ancient meeting room";  /* Location text at +0xC82D in segment 4 */
+char text_in_the_northern_m_04_c848[] = "in the northern meeting hall";  /* Location text at +0xC848 in segment 4 */
+char text_in_an_ancient_bar_c865[] = "in an ancient bar";  /* Location text at +0xC865 in segment 4 */
+char text_in_large_room_c877[] = "in a large room";  /* Location text at +0xC877 in segment 4 */
+char text_in_the_northeast_04_c887[] = "in the northeast corner of a meeting room";  /* Location text at +0xC887 in segment 4 */
+char text_in_dusty_corridor_c8b1[] = "in a dusty corridor";  /* Location text at +0xC8B1 in segment 4 */
+char text_at_the_junction_o_04_c8c5[] = "at the junction of two corridors";  /* Location text at +0xC8C5 in segment 4 */
+char text_in_north_south_co_04_c8e6[] = "in a north-south corridor";  /* Location text at +0xC8E6 in segment 4 */
+char text_at_the_entrance_t_04_c900[] = "at the entrance to a courtyard";  /* Location text at +0xC900 in segment 4 */
+char text_in_an_old_courtyard_c91f[] = "in an old courtyard";  /* Location text at +0xC91F in segment 4 */
+char text_along_an_old_pala_04_c933[] = "along an old palace wall";  /* Location text at +0xC933 in segment 4 */
+char text_in_an_audience_hall_c94c[] = "in an audience hall";  /* Location text at +0xC94C in segment 4 */
+char text_in_the_southern_a_04_c960[] = "in the southern audience hall";  /* Location text at +0xC960 in segment 4 */
+char text_in_the_royal_chamber_c97e[] = "in the royal chamber";  /* Location text at +0xC97E in segment 4 */
+char text_in_northern_room_c993[] = "in a northern room";  /* Location text at +0xC993 in segment 4 */
+char text_in_massive_meetin_04_c9a6[] = "in a massive meeting room";  /* Location text at +0xC9A6 in segment 4 */
+char text_in_large_meeting_04_c9c0[] = "in a large meeting room";  /* Location text at +0xC9C0 in segment 4 */
+char text_in_the_southern_m_04_c9d8[] = "in the southern meeting hall";  /* Location text at +0xC9D8 in segment 4 */
+char text_in_an_east_west_c_04_c9f5[] = "in an east-west corridor";  /* Location text at +0xC9F5 in segment 4 */
+char text_on_an_old_dancing_04_ca0e[] = "on an old dancing floor";  /* Location text at +0xCA0E in segment 4 */
+char text_as_the_northern_e_04_ca26[] = "as the northern edge of a dance floor";  /* Location text at +0xCA26 in segment 4 */
+char text_in_meeting_room_ca4c[] = "in a meeting room";  /* Location text at +0xCA4C in segment 4 */
+char text_in_the_southern_r_04_ca5e[] = "in the southern royal chamber";  /* Location text at +0xCA5E in segment 4 */
+char text_in_an_audience_room_ca7c[] = "in an audience room";  /* Location text at +0xCA7C in segment 4 */
+char text_in_massive_audien_04_ca90[] = "in a massive audience room";  /* Location text at +0xCA90 in segment 4 */
+char text_in_the_northern_a_04_caab[] = "in the northern audience chamber";  /* Location text at +0xCAAB in segment 4 */
+char text_in_an_ancient_cou_04_cacc[] = "in an ancient courtyard";  /* Location text at +0xCACC in segment 4 */
+char text_in_east_west_corr_04_cae4[] = "in a east-west corridor";  /* Location text at +0xCAE4 in segment 4 */
+char text_at_the_western_en_04_cafc[] = "at the western end of the courtyard";  /* Location text at +0xCAFC in segment 4 */
+char text_in_rubble_filled_04_cb20[] = "in a rubble filled room";  /* Location text at +0xCB20 in segment 4 */
+char text_in_royal_chamber_cb38[] = "in a royal chamber";  /* Location text at +0xCB38 in segment 4 */
+char text_in_the_center_of_04_cb4b[] = "in the center of the audience chamber";  /* Location text at +0xCB4B in segment 4 */
+char text_in_an_audience_ch_04_cb71[] = "in an audience chamber";  /* Location text at +0xCB71 in segment 4 */
+char text_in_an_old_audienc_04_cb88[] = "in an old audience chamber";  /* Location text at +0xCB88 in segment 4 */
+char text_in_the_southern_a_04_cba3[] = "in the southern audience chamber";  /* Location text at +0xCBA3 in segment 4 */
+char text_just_cbc4[5] = "just ";  /* Location text at +0xCBC4 in segment 4 */
+char text_to_the_east_of_an_04_cbc9[] = "to the east of an old stage";  /* Location text at +0xCBC9 in segment 4 */
+char text_on_an_old_dance_f_04_cbe5[] = "on an old dance floor";  /* Location text at +0xCBE5 in segment 4 */
+char text_in_an_ancient_mee_04_cbfb[] = "in an ancient meeting hall";  /* Location text at +0xCBFB in segment 4 */
+char text_in_pine_forest_cc16[] = "in a pine forest";  /* Location text at +0xCC16 in segment 4 */
+char text_at_some_old_ruins_cc27[] = "at some old ruins";  /* Location text at +0xCC27 in segment 4 */
+char text_by_an_altar_cc39[] = "by an altar";  /* Location text at +0xCC39 in segment 4 */
+char text_in_the_bed_chamber_cc45[] = "in the bed chamber";  /* Location text at +0xCC45 in segment 4 */
+char text_in_the_southern_t_04_cc58[] = "in the southern Thieves Hall";  /* Location text at +0xCC58 in segment 4 */
+char text_in_the_northern_t_04_cc75[] = "in the northern Thieves Hall";  /* Location text at +0xCC75 in segment 4 */
+char text_in_the_western_ma_04_cc92[] = "in the western Mages Hall";  /* Location text at +0xCC92 in segment 4 */
+char text_in_the_eastern_ma_04_ccac[] = "in the eastern Mages Hall";  /* Location text at +0xCCAC in segment 4 */
+char text_in_the_northern_c_04_ccc6[] = "in the northern Clerical Temple";  /* Location text at +0xCCC6 in segment 4 */
+char text_in_the_southern_c_04_cce6[] = "in the southern Clerical Temple";  /* Location text at +0xCCE6 in segment 4 */
+char text_in_the_western_dr_04_cd06[] = "in the western Druidic Hall";  /* Location text at +0xCD06 in segment 4 */
+char text_in_the_eastern_dr_04_cd22[] = "in the eastern Druidic Hall";  /* Location text at +0xCD22 in segment 4 */
+char text_in_the_eastern_wa_04_cd3e[] = "in the eastern Warriors Hall";  /* Location text at +0xCD3E in segment 4 */
+char text_in_the_western_wa_04_cd5b[] = "in the western Warriors Hall";  /* Location text at +0xCD5B in segment 4 */
+char text_in_the_southern_r_04_cd78[] = "in the southern Rangers Hall";  /* Location text at +0xCD78 in segment 4 */
+char text_in_the_northern_r_04_cd95[] = "in the northern Rangers Hall";  /* Location text at +0xCD95 in segment 4 */
+char text_on_tharg_street_cdb2[] = "on Tharg Street";  /* Location text at +0xCDB2 in segment 4 */
+char text_at_the_intersecto_04_cdc2[] = "at the intersecton of Main and Tharg Streets";  /* Location text at +0xCDC2 in segment 4 */
+char text_in_house_cdef[] = "in a house";  /* Location text at +0xCDEF in segment 4 */
+char text_in_castle_cdfa[] = "in a castle";  /* Location text at +0xCDFA in segment 4 */
+char text_in_the_city_manag_04_ce06[] = "in the city-managers office";  /* Location text at +0xCE06 in segment 4 */
+char text_in_vacant_office_ce22[] = "in a vacant office";  /* Location text at +0xCE22 in segment 4 */
+char text_in_pub_ce35[] = "in a pub";  /* Location text at +0xCE35 in segment 4 */
+char text_in_vacant_shop_ce3e[] = "in a vacant shop";  /* Location text at +0xCE3E in segment 4 */
+char text_in_temple_ce4f[] = "in a temple";  /* Location text at +0xCE4F in segment 4 */
+char text_on_melmak_street_ce5b[] = "on Melmak Street";  /* Location text at +0xCE5B in segment 4 */
+char text_in_throne_room_ce6c[] = "in a throne room";  /* Location text at +0xCE6C in segment 4 */
+char text_in_belgarions_gre_04_ce7d[] = "in Belgarions Great Hall";  /* Location text at +0xCE7D in segment 4 */
+char text_in_hallway_ce96[] = "in a hallway";  /* Location text at +0xCE96 in segment 4 */
+char text_in_the_bank_cea3[] = "in the bank";  /* Location text at +0xCEA3 in segment 4 */
+char text_in_weaponry_ceaf[] = "in a weaponry";  /* Location text at +0xCEAF in segment 4 */
+char text_in_mansion_cebd[] = "in a mansion";  /* Location text at +0xCEBD in segment 4 */
+char text_in_the_kings_priv_04_ceca[] = "in the Kings private quarters";  /* Location text at +0xCECA in segment 4 */
+char text_in_the_castle_armory_cee8[] = "in the castle armory";  /* Location text at +0xCEE8 in segment 4 */
+char text_in_lobby_cefd[] = "in a lobby";  /* Location text at +0xCEFD in segment 4 */
+char text_in_the_castle_ent_04_cf08[] = "in the castle entrance";  /* Location text at +0xCF08 in segment 4 */
+char text_on_thig_street_cf1f[] = "on Thig Street";  /* Location text at +0xCF1F in segment 4 */
+char text_in_small_house_cf2e[] = "in a small house";  /* Location text at +0xCF2E in segment 4 */
+char text_in_bedroom_cf3f[] = "in a bedroom";  /* Location text at +0xCF3F in segment 4 */
+char text_in_souvenier_shop_cf4c[] = "in a souvenier shop";  /* Location text at +0xCF4C in segment 4 */
+char text_in_storage_building_cf60[] = "in a storage building";  /* Location text at +0xCF60 in segment 4 */
+char text_in_seedy_tavern_cf76[] = "in a seedy tavern";  /* Location text at +0xCF76 in segment 4 */
+char text_in_ruined_house_cf88[] = "in ruined house";  /* Location text at +0xCF88 in segment 4 */
+char text_on_prophet_street_cf98[] = "on Prophet Street";  /* Location text at +0xCF98 in segment 4 */
+char text_in_the_grand_square_cfaa[] = "in the Grand Square";  /* Location text at +0xCFAA in segment 4 */
+char text_in_run_down_house_cfbe[] = "in a run-down house";  /* Location text at +0xCFBE in segment 4 */
+char text_on_magus_street_cfd2[] = "on Magus Street";  /* Location text at +0xCFD2 in segment 4 */
+char text_in_spell_shoppe_cfe2[] = "in a spell shoppe";  /* Location text at +0xCFE2 in segment 4 */
+char text_in_an_old_house_cff4[] = "in an old house";  /* Location text at +0xCFF4 in segment 4 */
+char text_in_beautiful_house_d004[] = "in a beautiful house";  /* Location text at +0xD004 in segment 4 */
+char text_in_large_house_d019[] = "in a large house";  /* Location text at +0xD019 in segment 4 */
+char text_on_kovah_street_d02a[] = "on Kovah Street";  /* Location text at +0xD02A in segment 4 */
+char text_in_shack_d03a[] = "in a shack";  /* Location text at +0xD03A in segment 4 */
+char text_in_ruined_house_d045[] = "in a ruined house";  /* Location text at +0xD045 in segment 4 */
+char text_in_white_temple_d057[] = "in a white temple";  /* Location text at +0xD057 in segment 4 */
+char text_on_cardinal_avenue_d069[] = "on Cardinal Avenue";  /* Location text at +0xD069 in segment 4 */
+char text_at_the_southern_c_04_d07c[] = "at the southern city gates";  /* Location text at +0xD07C in segment 4 */
+char text_in_seedy_establis_04_d097[] = "in a seedy establishment";  /* Location text at +0xD097 in segment 4 */
+char text_in_torture_chamber_d0b0[] = "in a torture chamber";  /* Location text at +0xD0B0 in segment 4 */
+char text_in_light_forest_d0c5[] = "in a light forest";  /* Location text at +0xD0C5 in segment 4 */
+char text_by_small_pond_d0d7[] = "by a small pond";  /* Location text at +0xD0D7 in segment 4 */
+char text_vacant_two_story_04_d0e7[] = "vacant two story building";  /* Location text at +0xD0E7 in segment 4 */
+char text_on_guild_street_d101[] = "on Guild Street";  /* Location text at +0xD101 in segment 4 */
+char text_vacant_one_story_04_d111[] = "Vacant one story building";  /* Location text at +0xD111 in segment 4 */
+char text_at_the_end_of_an_04_d12b[] = "at the end of an alley";  /* Location text at +0xD12B in segment 4 */
+char text_in_an_alley_d142[] = "in an alley";  /* Location text at +0xD142 in segment 4 */
+char text_on_morgan_street_d14e[] = "on Morgan Street";  /* Location text at +0xD14E in segment 4 */
+char text_on_vacant_lot_d15f[] = "on a vacant lot";  /* Location text at +0xD15F in segment 4 */
+char text_inside_the_fallen_04_d16f[] = "inside the Fallen Virgin";  /* Location text at +0xD16F in segment 4 */
+char text_in_some_old_ruins_d188[] = "in some old ruins";  /* Location text at +0xD188 in segment 4 */
+char text_in_field_d19a[] = "in a field";  /* Location text at +0xD19A in segment 4 */
+char text_in_vacant_building_d1a5[] = "in a vacant building";  /* Location text at +0xD1A5 in segment 4 */
+char text_in_the_servants_q_04_d1ba[] = "in the servants quarters";  /* Location text at +0xD1BA in segment 4 */
+char text_in_council_room_d1d3[] = "in a council room";  /* Location text at +0xD1D3 in segment 4 */
+char text_in_the_slums_d1e5[] = "in the slums";  /* Location text at +0xD1E5 in segment 4 */
+char text_in_some_ruins_d1f2[] = "in some ruins";  /* Location text at +0xD1F2 in segment 4 */
+char text_in_kitchen_d200[] = "in a kitchen";  /* Location text at +0xD200 in segment 4 */
+char text_in_dining_room_d20d[] = "in a dining room";  /* Location text at +0xD20D in segment 4 */
+char text_on_staircase_d21e[] = "on a staircase";  /* Location text at +0xD21E in segment 4 */
+char text_in_the_sitting_mule_d22d[] = "in the Sitting Mule";  /* Location text at +0xD22D in segment 4 */
+char text_in_wildflower_field_d241[] = "in a wildflower field";  /* Location text at +0xD241 in segment 4 */
+char text_near_large_rock_d257[] = "near a large rock";  /* Location text at +0xD257 in segment 4 */
+char text_in_cluster_of_pines_d269[] = "in a cluster of pines";  /* Location text at +0xD269 in segment 4 */
+char text_in_guardhouse_d27f[] = "in a guardhouse";  /* Location text at +0xD27F in segment 4 */
+char text_in_stable_d28f[] = "in a stable";  /* Location text at +0xD28F in segment 4 */
+char text_in_courtyard_d29b[] = "in a courtyard";  /* Location text at +0xD29B in segment 4 */
+char text_in_guard_room_d2aa[] = "in a guard room";  /* Location text at +0xD2AA in segment 4 */
+char text_to_the_north_of_t_04_d2ba[] = "to the north of the eastern gate";  /* Location text at +0xD2BA in segment 4 */
+char text_in_rocky_field_d2db[] = "in a rocky field";  /* Location text at +0xD2DB in segment 4 */
+char text_on_marlin_street_d2ec[] = "on Marlin Street";  /* Location text at +0xD2EC in segment 4 */
+char text_on_marlin_street_d2fd[] = "on Marlin street";  /* Location text at +0xD2FD in segment 4 */
+char text_on_rose_street_d30e[] = "on Rose Street";  /* Location text at +0xD30E in segment 4 */
+char text_next_to_the_easte_04_d31d[] = "next to the eastern gates";  /* Location text at +0xD31D in segment 4 */
+char text_on_the_edge_of_cliff_d337[] = "on the edge of a cliff";  /* Location text at +0xD337 in segment 4 */
+char text_in_an_armory_d34e[] = "in an armory";  /* Location text at +0xD34E in segment 4 */
+char text_in_the_wayside_inn_d35b[] = "in the Wayside Inn";  /* Location text at +0xD35B in segment 4 */
+char text_next_to_city_wall_d36e[] = "next to a city wall";  /* Location text at +0xD36E in segment 4 */
+char text_in_judgement_hall_d382[] = "in a Judgement Hall";  /* Location text at +0xD382 in segment 4 */
+char text_on_sturgeon_lane_d396[] = "on Sturgeon Lane";  /* Location text at +0xD396 in segment 4 */
+char text_at_the_bottom_of_04_d3a7[] = "at the bottom of a well";  /* Location text at +0xD3A7 in segment 4 */
+char text_in_tunnel_d3bf[] = "in a tunnel";  /* Location text at +0xD3BF in segment 4 */
+char text_at_the_bottom_of_04_d3cb[] = "at the bottom of a stairwell";  /* Location text at +0xD3CB in segment 4 */
+char text_in_treasure_room_d3e8[] = "in a treasure room";  /* Location text at +0xD3E8 in segment 4 */
+char text_at_the_bottom_of_04_d3fb[] = "at the bottom of a stair";  /* Location text at +0xD3FB in segment 4 */
+char text_in_sleeping_room_d414[] = "in a sleeping room";  /* Location text at +0xD414 in segment 4 */
+char text_in_small_cottage_d427[] = "in a small cottage";  /* Location text at +0xD427 in segment 4 */
+char text_on_small_balcony_d43a[] = "on a small balcony";  /* Location text at +0xD43A in segment 4 */
+char text_in_library_d44d[] = "in a library";  /* Location text at +0xD44D in segment 4 */
+char text_in_the_fish_market_d45a[] = "in the fish market";  /* Location text at +0xD45A in segment 4 */
+char text_in_church_d46d[] = "in a church";  /* Location text at +0xD46D in segment 4 */
+char text_on_park_street_d479[] = "on Park Street";  /* Location text at +0xD479 in segment 4 */
+char text_in_martin_dry_goods_d488[] = "in Martin's Dry Goods";  /* Location text at +0xD488 in segment 4 */
+char text_on_grassy_sward_d49e[] = "on a grassy sward";  /* Location text at +0xD49E in segment 4 */
+char text_on_the_edge_of_gorge_d4b0[] = "on the edge of a gorge";  /* Location text at +0xD4B0 in segment 4 */
+char text_in_graveyard_d4c7[] = "in a graveyard";  /* Location text at +0xD4C7 in segment 4 */
+char text_on_sturgeon_street_d4d6[] = "on Sturgeon Street";  /* Location text at +0xD4D6 in segment 4 */
+char text_in_bank_d4e9[] = "in a bank";  /* Location text at +0xD4E9 in segment 4 */
+char text_in_teleport_shop_d4f3[] = "in a teleport shop";  /* Location text at +0xD4F3 in segment 4 */
+char text_on_bridge_d506[] = "on a bridge";  /* Location text at +0xD506 in segment 4 */
+char text_in_the_park_d512[] = "in the park";  /* Location text at +0xD512 in segment 4 */
+char text_in_cluster_of_trees_d51e[] = "in a cluster of trees";  /* Location text at +0xD51E in segment 4 */
+char text_in_mosuleum_d534[] = "in a mosuleum";  /* Location text at +0xD534 in segment 4 */
+char text_in_the_spell_shoppe_d542[] = "in the Spell Shoppe";  /* Location text at +0xD542 in segment 4 */
+char text_north_of_the_city_04_d556[] = "north of the city gates";  /* Location text at +0xD556 in segment 4 */
+char text_in_park_d56e[] = "in a park";  /* Location text at +0xD56E in segment 4 */
+char text_in_raspberry_patch_d578[] = "in a raspberry patch";  /* Location text at +0xD578 in segment 4 */
+char text_inside_the_main_gate_d58d[] = "inside the main gate";  /* Location text at +0xD58D in segment 4 */
+char text_in_thicket_d5a2[] = "in a thicket";  /* Location text at +0xD5A2 in segment 4 */
+char text_in_front_of_light_04_d5af[] = "in front of a lighthouse";  /* Location text at +0xD5AF in segment 4 */
+char text_in_lighthouse_d5c8[] = "in a lighthouse";  /* Location text at +0xD5C8 in segment 4 */
+char text_on_sandy_beach_d5d8[] = "on a sandy beach";  /* Location text at +0xD5D8 in segment 4 */
+char text_near_large_oak_d5e9[] = "near a large oak";  /* Location text at +0xD5E9 in segment 4 */
+char text_in_meadow_d5fa[] = "in a meadow";  /* Location text at +0xD5FA in segment 4 */
+char text_before_the_main_g_04_d606[] = "before the main gates";  /* Location text at +0xD606 in segment 4 */
+char text_at_the_city_gallows_d61c[] = "at the city gallows";  /* Location text at +0xD61C in segment 4 */
+char text_in_dead_forest_d630[] = "in a dead forest";  /* Location text at +0xD630 in segment 4 */
+char text_in_some_scrub_brush_d641[] = "in some scrub brush";  /* Location text at +0xD641 in segment 4 */
+char text_in_shipyard_d655[] = "in a shipyard";  /* Location text at +0xD655 in segment 4 */
+char text_on_road_d663[] = "on a road";  /* Location text at +0xD663 in segment 4 */
+char text_on_hill_d66d[] = "on a hill";  /* Location text at +0xD66D in segment 4 */
+char text_next_to_breakwater_d677[] = "next to a breakwater";  /* Location text at +0xD677 in segment 4 */
+char text_on_an_expanse_of_04_d68c[] = "on an expanse of rock";  /* Location text at +0xD68C in segment 4 */
+char text_by_fountain_d6a2[] = "by a fountain";  /* Location text at +0xD6A2 in segment 4 */
+char text_on_rock_outcropping_d6b0[] = "on a rock outcropping";  /* Location text at +0xD6B0 in segment 4 */
+char text_on_pier_d6c6[] = "on a pier";  /* Location text at +0xD6C6 in segment 4 */
+char text_in_druidic_circle_d6d0[] = "in a druidic circle";  /* Location text at +0xD6D0 in segment 4 */
+char text_on_ship_d6e4[] = "on a ship";  /* Location text at +0xD6E4 in segment 4 */
+char text_on_an_island_d6ee[] = "on an island";  /* Location text at +0xD6EE in segment 4 */
+char text_in_tower_d6fb[] = "in a tower";  /* Location text at +0xD6FB in segment 4 */
+char text_on_beach_d706[] = "on a beach";  /* Location text at +0xD706 in segment 4 */
+char text_in_council_chamber_d711[] = "in a council chamber";  /* Location text at +0xD711 in segment 4 */
+char text_in_the_room_of_maps_d726[] = "in the room of maps";  /* Location text at +0xD726 in segment 4 */
+char text_in_the_room_of_il_04_d73a[] = "in the room of illusions";  /* Location text at +0xD73A in segment 4 */
+char text_in_strange_room_d753[] = "in a strange room";  /* Location text at +0xD753 in segment 4 */
+char text_in_labratory_d765[] = "in a labratory";  /* Location text at +0xD765 in segment 4 */
+char text_in_summoning_chamber_d774[] = "in a summoning chamber";  /* Location text at +0xD774 in segment 4 */
+char text_on_the_towers_roof_d78b[] = "on the towers roof";  /* Location text at +0xD78B in segment 4 */
+char text_on_stairwell_d79e[] = "on a stairwell";  /* Location text at +0xD79E in segment 4 */
+char text_in_dim_room_d7ad[] = "in a dim room";  /* Location text at +0xD7AD in segment 4 */
+char text_in_an_orc_camp_d7bb[] = "in an orc camp";  /* Location text at +0xD7BB in segment 4 */
+char text_in_cave_d7ca[] = "in a cave";  /* Location text at +0xD7CA in segment 4 */
+char text_in_hall_of_bats_d7d4[] = "in a hall of bats";  /* Location text at +0xD7D4 in segment 4 */
+char text_in_cavern_d7e6[] = "in a cavern";  /* Location text at +0xD7E6 in segment 4 */
+char text_on_ledge_d7f2[] = "on a ledge";  /* Location text at +0xD7F2 in segment 4 */
+char text_by_wooden_door_d7fd[] = "by a wooden door";  /* Location text at +0xD7FD in segment 4 */
+char text_on_narrow_ledge_d80e[] = "on a narrow ledge";  /* Location text at +0xD80E in segment 4 */
+char text_by_sheer_waterfall_d820[] = "by a sheer waterfall";  /* Location text at +0xD820 in segment 4 */
+char text_near_sheet_of_fal_04_d835[] = "near a sheet of falling water";  /* Location text at +0xD835 in segment 4 */
+char text_in_dirty_cave_d853[] = "in a dirty cave";  /* Location text at +0xD853 in segment 4 */
+char text_by_misty_stair_d863[] = "by a misty stair";  /* Location text at +0xD863 in segment 4 */
+char text_in_narrow_cave_d874[] = "in a narrow cave";  /* Location text at +0xD874 in segment 4 */
+char text_in_dusty_cave_d885[] = "in a dusty cave";  /* Location text at +0xD885 in segment 4 */
+char text_by_cliff_d895[] = "by a cliff";  /* Location text at +0xD895 in segment 4 */
+char text_in_mushroom_forest_d8a0[] = "in a mushroom forest";  /* Location text at +0xD8A0 in segment 4 */
+char text_in_an_illuminated_04_d8b5[] = "in an illuminated cave";  /* Location text at +0xD8B5 in segment 4 */
+char text_in_hall_d8cc[] = "in a hall";  /* Location text at +0xD8CC in segment 4 */
+char text_in_hall_of_coffins_d8d6[] = "in a hall of coffins";  /* Location text at +0xD8D6 in segment 4 */
+char text_you_are_in_narrow_04_d8eb[] = "you are in a narrow crevass";  /* Location text at +0xD8EB in segment 4 */
+char text_in_web_filled_cave_d907[] = "in a web filled cave";  /* Location text at +0xD907 in segment 4 */
+char text_in_fissure_d91c[] = "in a fissure";  /* Location text at +0xD91C in segment 4 */
+char text_by_cave_in_d929[] = "by a cave-in";  /* Location text at +0xD929 in segment 4 */
+char text_in_dry_good_shop_d936[] = "in a dry good shop";  /* Location text at +0xD936 in segment 4 */
+char text_in_battlefield_d949[] = "in a battlefield";  /* Location text at +0xD949 in segment 4 */
+char text_in_damp_cave_d95a[] = "in a damp cave";  /* Location text at +0xD95A in segment 4 */
+char text_by_waterfall_d969[] = "by a waterfall";  /* Location text at +0xD969 in segment 4 */
+char text_in_large_cavern_d978[] = "in a large cavern";  /* Location text at +0xD978 in segment 4 */
+char text_in_dark_tunnel_d98a[] = "in a dark tunnel";  /* Location text at +0xD98A in segment 4 */
+char text_in_catacomb_d99b[] = "in a catacomb";  /* Location text at +0xD99B in segment 4 */
+char text_on_the_edge_of_chasm_d9a9[] = "on the edge of a chasm";  /* Location text at +0xD9A9 in segment 4 */
+char text_by_an_underground_04_d9c0[] = "by an underground river";  /* Location text at +0xD9C0 in segment 4 */
+char text_in_passageway_d9d8[] = "in a passageway";  /* Location text at +0xD9D8 in segment 4 */
+char text_on_natural_bridge_d9e8[] = "on a natural bridge";  /* Location text at +0xD9E8 in segment 4 */
+char text_in_an_underground_04_d9fc[] = "in an underground river";  /* Location text at +0xD9FC in segment 4 */
+char text_in_river_da14[] = "in a river";  /* Location text at +0xDA14 in segment 4 */
+char text_by_massive_waterfall_da1f[] = "by a massive waterfall";  /* Location text at +0xDA1F in segment 4 */
+char text_on_small_ledge_da36[] = "on a small ledge";  /* Location text at +0xDA36 in segment 4 */
+char text_at_dead_end_da47[] = "at a dead end";  /* Location text at +0xDA47 in segment 4 */
+char text_in_polished_mirro_04_da55[] = "in a polished mirror-like room";  /* Location text at +0xDA55 in segment 4 */
+char text_in_rubble_filled_04_da74[] = "in a rubble filled cave";  /* Location text at +0xDA74 in segment 4 */
+char text_by_an_old_pit_trap_da8c[] = "by an old pit trap";  /* Location text at +0xDA8C in segment 4 */
+char text_by_gateway_da9f[] = "by a gateway";  /* Location text at +0xDA9F in segment 4 */
+char text_by_an_ocean_window_daac[] = "by an ocean window";  /* Location text at +0xDAAC in segment 4 */
+char text_in_rib_cage_dabf[] = "in a rib cage";  /* Location text at +0xDABF in segment 4 */
+char text_in_lair_dacd[] = "in a lair";  /* Location text at +0xDACD in segment 4 */
+char text_in_frigid_tunnel_dad7[] = "in a frigid tunnel";  /* Location text at +0xDAD7 in segment 4 */
+char text_in_cool_tunnel_daea[] = "in a cool tunnel";  /* Location text at +0xDAEA in segment 4 */
+char text_at_the_bottom_of_04_dafb[] = "at the bottom of a cliff";  /* Location text at +0xDAFB in segment 4 */
+char text_by_an_archway_db14[] = "by an archway";  /* Location text at +0xDB14 in segment 4 */
+char text_on_stairway_db22[] = "on a stairway";  /* Location text at +0xDB22 in segment 4 */
+char text_on_an_tile_db30[] = "on an 'V' tile";  /* Location text at +0xDB30 in segment 4 */
+char text_on_tile_db3f[] = "on a 'X' tile";  /* Location text at +0xDB3F in segment 4 */
+char text_on_xx_tile_db4d[] = "on a 'XX' tile";  /* Location text at +0xDB4D in segment 4 */
+char text_on_an_xl_tile_db5c[] = "on an 'XL'tile";  /* Location text at +0xDB5C in segment 4 */
+char text_on_an_lxxx_tile_db6b[] = "on an 'LXXX' tile";  /* Location text at +0xDB6B in segment 4 */
+char text_on_the_clx_tile_db7d[] = "on the 'CLX' tile";  /* Location text at +0xDB7D in segment 4 */
+char text_on_cdxx_tile_db8f[] = "on a 'CDXX' tile";  /* Location text at +0xDB8F in segment 4 */
+char text_in_burial_chamber_dba0[] = "in a burial chamber";  /* Location text at +0xDBA0 in segment 4 */
+char text_in_barracks_dbb4[] = "in a barracks";  /* Location text at +0xDBB4 in segment 4 */
+char text_in_storage_room_dbc2[] = "in a storage room";  /* Location text at +0xDBC2 in segment 4 */
+char text_in_undecorated_ch_04_dbd4[] = "in a undecorated chamber";  /* Location text at +0xDBD4 in segment 4 */
+char text_in_massive_room_dbed[] = "in a massive room";  /* Location text at +0xDBED in segment 4 */
+char text_in_mud_filled_room_dbff[] = "in a mud filled room";  /* Location text at +0xDBFF in segment 4 */
+char text_on_ramp_dc14[] = "on a ramp";  /* Location text at +0xDC14 in segment 4 */
+char text_in_crevass_dc1e[] = "in a crevass";  /* Location text at +0xDC1E in segment 4 */
+char text_in_cobble_stone_room_dc2b[] = "in a cobble stone room";  /* Location text at +0xDC2B in segment 4 */
+char text_in_dusty_room_dc42[] = "in a dusty room";  /* Location text at +0xDC42 in segment 4 */
+char text_on_the_shore_of_a_04_dc52[] = "on the shore of an underground lake";  /* Location text at +0xDC52 in segment 4 */
+char text_in_winding_corridor_dc76[] = "in a winding corridor";  /* Location text at +0xDC76 in segment 4 */
+char text_in_narrow_hallway_dc8c[] = "in a narrow hallway";  /* Location text at +0xDC8C in segment 4 */
+char text_in_tomb_dca0[] = "in a tomb";  /* Location text at +0xDCA0 in segment 4 */
+char text_in_winding_hall_dcaa[] = "in a winding hall";  /* Location text at +0xDCAA in segment 4 */
+char text_at_the_opening_of_04_dcbc[] = "at the opening of a hallway";  /* Location text at +0xDCBC in segment 4 */
+char text_in_muddy_hole_dcd8[] = "in a muddy hole";  /* Location text at +0xDCD8 in segment 4 */
+char text_in_narrow_passage_dce8[] = "in a narrow passage";  /* Location text at +0xDCE8 in segment 4 */
+char text_in_narrow_hall_dcfc[] = "in a narrow hall";  /* Location text at +0xDCFC in segment 4 */
+char text_in_winding_passag_04_dd0d[] = "in a winding passageway";  /* Location text at +0xDD0D in segment 4 */
+char text_in_narrow_corridor_dd25[] = "in a narrow corridor";  /* Location text at +0xDD25 in segment 4 */
+char text_in_musty_cellar_dd3a[] = "in a musty cellar";  /* Location text at +0xDD3A in segment 4 */
+char text_in_twisting_hall_dd4c[] = "in a twisting hall";  /* Location text at +0xDD4C in segment 4 */
+char text_in_winding_hallway_dd5f[] = "in a winding hallway";  /* Location text at +0xDD5F in segment 4 */
+char text_in_twisty_hallway_dd74[] = "in a twisty hallway";  /* Location text at +0xDD74 in segment 4 */
+char text_in_living_area_dd88[] = "in a living area";  /* Location text at +0xDD88 in segment 4 */
+char text_in_dark_closet_dd99[] = "in a dark closet";  /* Location text at +0xDD99 in segment 4 */
+char text_in_large_library_ddaa[] = "in a large library";  /* Location text at +0xDDAA in segment 4 */
+char text_in_the_entrance_t_04_ddbd[] = "in the entrance to a bunker";  /* Location text at +0xDDBD in segment 4 */
+char text_on_sandy_shoreline_ddd9[] = "on a sandy shoreline";  /* Location text at +0xDDD9 in segment 4 */
+char text_on_the_edge_of_fo_04_ddee[] = "on the edge of a forest";  /* Location text at +0xDDEE in segment 4 */
+char text_in_dark_tropical_04_de06[] = "in a dark tropical forest";  /* Location text at +0xDE06 in segment 4 */
+char text_by_small_altar_de20[] = "by a small altar";  /* Location text at +0xDE20 in segment 4 */
+char text_on_stretch_of_beach_de31[] = "on a stretch of beach";  /* Location text at +0xDE31 in segment 4 */
+char text_in_tropical_forest_de47[] = "in a tropical forest";  /* Location text at +0xDE47 in segment 4 */
+char text_by_portcullis_de5c[] = "by a portcullis";  /* Location text at +0xDE5C in segment 4 */
+char text_on_causeway_de6c[] = "on a causeway";  /* Location text at +0xDE6C in segment 4 */
+char text_before_set_of_doors_de7a[] = "before a set of doors";  /* Location text at +0xDE7A in segment 4 */
+char text_in_octagonal_room_de90[] = "in a octagonal room";  /* Location text at +0xDE90 in segment 4 */
+char text_at_the_base_of_stair_dea4[] = "at the base of a stair";  /* Location text at +0xDEA4 in segment 4 */
+char text_at_the_entrance_t_04_debb[] = "at the entrance to a cave";  /* Location text at +0xDEBB in segment 4 */
+char text_on_spiral_staircase_ded5[] = "on a spiral staircase";  /* Location text at +0xDED5 in segment 4 */
+char text_at_the_top_of_stair_deeb[] = "at the top of a stair";  /* Location text at +0xDEEB in segment 4 */
+char text_on_balcony_df01[] = "on a balcony";  /* Location text at +0xDF01 in segment 4 */
+char text_in_small_passage_df0e[] = "in a small passage";  /* Location text at +0xDF0E in segment 4 */
+char text_in_passage_df21[] = "in a passage";  /* Location text at +0xDF21 in segment 4 */
+char text_in_an_airy_room_df2e[] = "in an airy room";  /* Location text at +0xDF2E in segment 4 */
+char text_in_dark_room_df3e[] = "in a dark room";  /* Location text at +0xDF3E in segment 4 */
+char text_in_sparse_forest_df4d[] = "in a sparse forest";  /* Location text at +0xDF4D in segment 4 */
+char text_in_small_clearing_df60[] = "in a small clearing";  /* Location text at +0xDF60 in segment 4 */
+char text_near_large_tree_df74[] = "near a large tree";  /* Location text at +0xDF74 in segment 4 */
+char text_in_scorched_forest_df86[] = "in a scorched forest";  /* Location text at +0xDF86 in segment 4 */
+char text_in_dark_foresst_df9b[] = "in a dark foresst";  /* Location text at +0xDF9B in segment 4 */
+char text_in_storage_room_dfad[] = "in storage room";  /* Location text at +0xDFAD in segment 4 */
+char text_in_garden_dfbd[] = "in a garden";  /* Location text at +0xDFBD in segment 4 */
+char text_in_dungeon_dfc9[] = "in a dungeon";  /* Location text at +0xDFC9 in segment 4 */
+char text_in_large_hall_dfd6[] = "in large hall";  /* Location text at +0xDFD6 in segment 4 */
+char text_in_barren_area_dfe4[] = "in a barren area";  /* Location text at +0xDFE4 in segment 4 */
+char text_in_flower_bed_dff5[] = "in a flower bed";  /* Location text at +0xDFF5 in segment 4 */
+char text_in_an_open_area_e005[] = "in an open area";  /* Location text at +0xE005 in segment 4 */
+char text_at_large_door_e015[] = "at a large door";  /* Location text at +0xE015 in segment 4 */
+char text_near_wall_e025[] = "near a wall";  /* Location text at +0xE025 in segment 4 */
+char text_in_clean_bedroom_e031[] = "in clean bedroom";  /* Location text at +0xE031 in segment 4 */
+char text_in_large_hall_e042[] = "in a large hall";  /* Location text at +0xE042 in segment 4 */
+char text_on_porch_e052[] = "on a porch";  /* Location text at +0xE052 in segment 4 */
+char text_in_small_library_e05d[] = "in a small library";  /* Location text at +0xE05D in segment 4 */
+char text_in_strange_compar_04_e070[] = "in a strange compartment";  /* Location text at +0xE070 in segment 4 */
+char text_in_clearing_e089[] = "in a clearing";  /* Location text at +0xE089 in segment 4 */
+char text_in_muddy_area_e097[] = "in a muddy area";  /* Location text at +0xE097 in segment 4 */
+char text_behind_statue_e0a7[] = "behind a statue";  /* Location text at +0xE0A7 in segment 4 */
+char text_in_tree_e0b7[] = "in a tree";  /* Location text at +0xE0B7 in segment 4 */
+char text_on_ladder_e0c1[] = "on a ladder";  /* Location text at +0xE0C1 in segment 4 */
+char text_in_statue_e0cd[] = "in a statue";  /* Location text at +0xE0CD in segment 4 */

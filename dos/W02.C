@@ -45,31 +45,31 @@ typedef int far handle_shop_transaction__p01(int);
 typedef struct {
     char far *name;
     int message;
-    char bytes0006[30];
+    char bytes0006[30];  /* Record bytes at +0x0006 */
     int type;
-    unsigned char slots[6];
-    int hp[6];
-    char bytes0038[2];
-    char password[4];
+    unsigned char slots[6];  /* Occupied slot numbers */
+    int hp[6];  /* Hit points */
+    char bytes0038[2];  /* Record bytes at +0x0038 */
+    char password[4];  /* Password field */
 } p01_WLD_LOCATION;
 typedef struct { char bytes[30]; } p01_WLD_ITEM;
 typedef struct {
-    char s0000[30];
-    char s001e[20];
-    char s0032[34];
+    char s0000[30];  /* Record bytes at +0x0000 */
+    char s001e[20];  /* Record bytes at +0x001E */
+    char s0032[34];  /* Record bytes at +0x0032 */
     int channel, flags, sex;
-    char s005a[4];
-    p01_WLD_LOCATION far *location;
-    char bytes0062[14];
+    char s005a[4];  /* Record bytes at +0x005A */
+    p01_WLD_LOCATION far *location;  /* Room being processed */
+    char bytes0062[14];  /* Record bytes at +0x0062 */
     int count;
-    char bytes0072[24];
-    p01_WLD_ITEM far *items[12];
+    char bytes0072[24];  /* Record bytes at +0x0072 */
+    p01_WLD_ITEM far *items[12];  /* Items held in these slots */
     long flags00ba, experience;
-    char bytes00c2[9];
+    char bytes00c2[9];  /* Record bytes at +0x00C2 */
     char s00cb[15], s00da[15];
-    char bytes00e9[14];
+    char bytes00e9[14];  /* Record bytes at +0x00E9 */
     int attack, defense, v00fb, v00fd, v00ff;
-    char bytes0101[18];
+    char bytes0101[18];  /* Record bytes at +0x0101 */
     char s0113[20], s0127[20];
 } p01_WLD_RECORD;
 typedef char p01_wld_record_size_check[sizeof(p01_WLD_RECORD)==0x13b ? 1 : -1];
@@ -156,14 +156,14 @@ typedef char far rooms_on_main_street_c4b6__p01[];
 typedef long far atol__p01(char far *);
 typedef struct {
     char far *name;
-    char bytes0004[4];
-    int level;
-    char bytes000a[6];
-    char far *weapon;
+    char bytes0004[4];  /* Record bytes at +0x0004 */
+    int level;  /* Character level */
+    char bytes000a[6];  /* Record bytes at +0x000A */
+    char far *weapon;  /* Weapon used in combat */
     int attack, armor;
-    char bytes0018[2];
+    char bytes0018[2];  /* Record bytes at +0x0018 */
     int gold, silver;
-    char bytes001e[2];
+    char bytes001e[2];  /* Record bytes at +0x001E */
     int id;
 } p01_WLD_MONSTER;
 typedef char near text_ruby_ring_1bbb__p01[];
@@ -642,42 +642,42 @@ typedef p04_RECORD04 far * far find_online_player__p04(char far *);
 typedef char far * far capitalize_command_text__p04(char far *);
 int far cast_healing_spell(int);
 typedef struct {
-    char bytes0000[36];
+    char bytes0000[36];  /* Record bytes at +0x0000 */
     int type;
-    unsigned char slots[6];
-    int hp[6];
-    char bytes0038[6];
+    unsigned char slots[6];  /* Occupied slot numbers */
+    int hp[6];  /* Hit points */
+    char bytes0038[6];  /* Record bytes at +0x0038 */
 } p04_WLD_LOCATION;
 typedef struct { char bytes[30]; } p04_WLD_ITEM;
 typedef struct {
-    char s0000[30];
-    char s001e[20];
-    char s0032[34];
+    char s0000[30];  /* Record bytes at +0x0000 */
+    char s001e[20];  /* Record bytes at +0x001E */
+    char s0032[34];  /* Record bytes at +0x0032 */
     int channel, flags, sex;
-    char s005a[4];
-    p04_WLD_LOCATION far *location;
-    char bytes0062[14];
+    char s005a[4];  /* Record bytes at +0x005A */
+    p04_WLD_LOCATION far *location;  /* Room being processed */
+    char bytes0062[14];  /* Record bytes at +0x0062 */
     int count;
-    char bytes0072[24];
-    p04_WLD_ITEM far *items[12];
+    char bytes0072[24];  /* Record bytes at +0x0072 */
+    p04_WLD_ITEM far *items[12];  /* Items held in these slots */
     long flags00ba, experience;
-    char bytes00c2[9];
+    char bytes00c2[9];  /* Record bytes at +0x00C2 */
     char s00cb[15], s00da[15];
-    char bytes00e9[14];
+    char bytes00e9[14];  /* Record bytes at +0x00E9 */
     int attack, defense, v00fb, v00fd, v00ff;
-    char bytes0101[18];
+    char bytes0101[18];  /* Record bytes at +0x0101 */
     char s0113[20], s0127[20];
 } p04_WLD_RECORD;
 typedef struct {
     char far *name;
-    char bytes0004[4];
-    int level;
-    char bytes000a[6];
-    char far *weapon;
+    char bytes0004[4];  /* Record bytes at +0x0004 */
+    int level;  /* Character level */
+    char bytes000a[6];  /* Record bytes at +0x000A */
+    char far *weapon;  /* Weapon used in combat */
     int attack, armor;
-    char bytes0018[2];
+    char bytes0018[2];  /* Record bytes at +0x0018 */
     int gold, silver;
-    char bytes001e[2];
+    char bytes001e[2];  /* Record bytes at +0x001E */
     int id;
 } p04_WLD_MONSTER;
 typedef p04_WLD_MONSTER far * far find_location_monster__p04(p04_WLD_LOCATION far *,char far *);
@@ -1376,12 +1376,12 @@ void far _loadds dispatch_player_command(void);
 typedef unsigned near wld_command_dispat_03_0df3_p12;
 void far _loadds advance_command_random_state(void);
 /* addresses first named by part12: declared with its types */
-extern int far margc;
-extern char * far margn[];
-extern char far * far margv[];
-extern int far nterms;
-extern int far usrnum;
-extern struct user far * far usrptr;
+extern int far margc;  /* Number of parsed command words */
+extern char * far margn[];  /* Boundaries between parsed command words */
+extern char far * far margv[];  /* Parsed command words */
+extern int far nterms;  /* Number of host channels */
+extern int far usrnum;  /* Current host channel */
+extern struct user far * far usrptr;  /* Host state for the current user */
 
 /* differently typed views of an address: further symbols at the same place */
 extern usrptr__p01 usrptr_t1;
@@ -1393,13 +1393,11 @@ extern usrptr__p10 usrptr_t3;
 
 /* macros of the shards */
 
-/*
- * Initialize wilderlands.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O
+/* Register the game and open its message catalog and player file. */
 void far _loadds initialize_wilderlands()
 {
     (*(stzcpy__p01 *)stzcpy)((*(wld_module_descriptor__p01 *)&wld_module_descriptor), (*(gmdnam__p01 *)gmdnam)((*(text_wld_mdf_1ae5__p01 *)&text_wld_mdf_1ae5)), 25);
@@ -1415,18 +1413,16 @@ void far _loadds initialize_wilderlands()
     (*(rtkick__p01 *)rtkick)(5, (*(advance_world_tick__p01 *)advance_world_tick));
 }
 
-/*
- * Process player input. The repeated state test follows the original (sic).
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O
 #pragma option -Oe -Ob
+/* Route input by game state. The repeated state test is original (sic). */
 int far _loadds process_player_input()
 {
     register int state;
-    int roll;
+    int roll;  /* Random roll for this check */
     (*(setmbk__p01 *)setmbk)((*(wld_message_catalog__p01 *)&wld_message_catalog));
     (*(setbtv__p01 *)setbtv)((*(wld_player_database__p01 *)&wld_player_database));
     (*(wld_current_player__p01 *)&wld_current_player) = (*(wld_online_players__p01 *)&wld_online_players) + usrnum;
@@ -1882,19 +1878,17 @@ int far _loadds process_player_input()
     return 1;
 }
 
-/*
- * Create player record.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O
 #pragma option -Oe -Ob
 #pragma option -O
+/* Initialize a new character for the selected user. */
 int far _loadds create_player_record(int user)
 {
-    p01_WLD_RECORD far *record;
-    char far *account;
+    p01_WLD_RECORD far *record;  /* Player data for the current operation */
+    char far *account;  /* Host account record */
     register int number = user;
     record = (*(wld_online_players__p01 *)&wld_online_players) + number;
     account = (*(uacoff__p01 *)uacoff)(number);
@@ -1925,9 +1919,6 @@ int far _loadds create_player_record(int user)
     return 0;
 }
 
-/*
- * Load player record.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -1935,10 +1926,11 @@ int far _loadds create_player_record(int user)
 #pragma option -Oe -Ob
 #pragma option -O
 #pragma option -Oe
+/* Read the user's character from the player database. */
 int far _loadds load_player_record(register int user)
 {
-    p01_WLD_RECORD far *record;
-    char far *account;
+    p01_WLD_RECORD far *record;  /* Player data for the current operation */
+    char far *account;  /* Host account record */
     record = (*(wld_online_players__p01 *)&wld_online_players) + user;
     account = (*(uacoff__p01 *)uacoff)(user);
     (*(strcpy__p01 *)strcpy)((char far *)record, account);
@@ -1964,9 +1956,6 @@ int far _loadds load_player_record(register int user)
     return 0;
 }
 
-/*
- * Save departing player.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -1975,6 +1964,7 @@ int far _loadds load_player_record(register int user)
 #pragma option -O
 #pragma option -Oe
 #pragma option -O
+/* Write back the character when the player leaves. */
 void far _loadds save_departing_player()
 {
     (*(wld_current_player__p01 *)&wld_current_player) = (*(wld_online_players__p01 *)&wld_online_players) + usrnum;
@@ -1990,9 +1980,6 @@ void far _loadds save_departing_player()
     }
 }
 
-/*
- * Count player item weight.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2001,6 +1988,7 @@ void far _loadds save_departing_player()
 #pragma option -O
 #pragma option -Oe
 #pragma option -O
+/* Convert room and item pointers to catalog indices before saving. */
 int far _loadds count_player_item_weight()
 {
     int i;
@@ -2010,9 +1998,6 @@ int far _loadds count_player_item_weight()
     return 0;
 }
 
-/*
- * Count location items.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2021,6 +2006,7 @@ int far _loadds count_player_item_weight()
 #pragma option -O
 #pragma option -Oe
 #pragma option -O
+/* Rebuild room and item pointers from the saved catalog indices. */
 int far _loadds count_location_items()
 {
     int i;
@@ -2030,9 +2016,6 @@ int far _loadds count_location_items()
     return 0;
 }
 
-/*
- * Delete player record.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2041,6 +2024,7 @@ int far _loadds count_location_items()
 #pragma option -O
 #pragma option -Oe
 #pragma option -O
+/* Delete the departing account's character from the player file. */
 void far _loadds delete_player_record(void far *key)
 {
     (*(setbtv__p01 *)setbtv)((*(wld_player_database__p01 *)&wld_player_database));
@@ -2048,9 +2032,6 @@ void far _loadds delete_player_record(void far *key)
         (*(delbtv__p01 *)delbtv)();
 }
 
-/*
- * Close wilderlands.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2059,15 +2040,13 @@ void far _loadds delete_player_record(void far *key)
 #pragma option -O
 #pragma option -Oe
 #pragma option -O
+/* Close the player file and message catalog at shutdown. */
 void far _loadds close_wilderlands()
 {
     (*(clsmsg__p01 *)clsmsg)((*(wld_message_catalog__p01 *)&wld_message_catalog));
     (*(clsbtv__p01 *)clsbtv)((*(wld_player_database__p01 *)&wld_player_database));
 }
 
-/*
- * Announce wilderlands login.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2076,6 +2055,7 @@ void far _loadds close_wilderlands()
 #pragma option -O
 #pragma option -Oe
 #pragma option -O
+/* Send the game's login announcement to the caller. */
 int far _loadds announce_wld_login()
 {
     (*(setmbk__p01 *)setmbk)((*(wld_message_catalog__p01 *)&wld_message_catalog));
@@ -2084,9 +2064,6 @@ int far _loadds announce_wld_login()
     return 0;
 }
 
-/*
- * Handle the attack command. The constant-false loop preserves the compiler cleanup boundary (sic).
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2096,14 +2073,16 @@ int far _loadds announce_wld_login()
 #pragma option -Oe
 #pragma option -O
 #pragma option -Og -Ob
+/* Resolve an attack against the selected opponent.
+ * The constant-false loop preserves the compiler cleanup boundary (sic). */
 int far _loadds command_attack()
 {
-    int slot;
-    p01_WLD_MONSTER far *monster;
-    void far *item;
+    int slot;  /* Index into the slot table */
+    p01_WLD_MONSTER far *monster;  /* Monster being processed */
+    void far *item;  /* Item being processed */
     int i;
-    register int enabled;
-    register int damage;
+    register int enabled;  /* Whether this option is active */
+    register int damage;  /* Damage applied by the attack */
     enabled = 1;
     if ((*(int far *)((char far *)((*(wld_current_player__p01 *)&wld_current_player))+(0x68)))>0) {
         if ((item = (*(find_inventory_item__p01 *)find_inventory_item)((*(wld_current_player__p01 *)&wld_current_player),(*(text_ruby_ring_1bbb__p01 *)&text_ruby_ring_1bbb))) != (void far *)0)
@@ -2194,9 +2173,6 @@ int far _loadds command_attack()
     return 0;
 }
 
-/*
- * Handle the follow command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2207,6 +2183,7 @@ int far _loadds command_attack()
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* Set the character the player will follow. */
 int far _loadds command_follow()
 {
     if ((*(sameas__p01 *)sameas)((char far *)(*(wld_current_player__p01 *)&wld_current_player)+0xda,(*(text_no_go_1bb4__p01 *)&text_no_go_1bb4))) {
@@ -2231,9 +2208,6 @@ int far _loadds command_follow()
     return 0;
 }
 
-/*
- * Resolve weapon attack.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2245,14 +2219,15 @@ int far _loadds command_follow()
 #pragma option -Og -Ob
 #pragma option -O
 #pragma option -Og -Ob
+/* Resolve the attack and report its effect on the target. */
 void far _loadds resolve_weapon_attack(int input, char far *weapon)
 {
-    int slot;
-    p01_WLD_MONSTER far *monster;
-    void far *item;
+    int slot;  /* Index into the slot table */
+    p01_WLD_MONSTER far *monster;  /* Monster being processed */
+    void far *item;  /* Item being processed */
     int i;
-    register int enabled;
-    register int damage;
+    register int enabled;  /* Whether this option is active */
+    register int damage;  /* Damage applied by the attack */
     damage = input;
     enabled = 1;
     if ((*(int far *)((char far *)((*(wld_current_player__p01 *)&wld_current_player))+(0x68)))>0) {
@@ -2343,9 +2318,6 @@ void far _loadds resolve_weapon_attack(int input, char far *weapon)
     }
 }
 
-/*
- * Damage target player.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2358,6 +2330,7 @@ void far _loadds resolve_weapon_attack(int input, char far *weapon)
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* Apply combat damage to the selected opponent. */
 void far _loadds damage_target_player(int damage)
 {
     if (((*(int far *)((char far *)((*(wld_target_player__p01 *)&wld_target_player))+(0x62))) -= damage) <= 0) {
@@ -2377,9 +2350,6 @@ void far _loadds damage_target_player(int damage)
     }
 }
 
-/*
- * Damage current player.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2392,6 +2362,7 @@ void far _loadds damage_target_player(int damage)
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* Apply incoming damage to the acting character. */
 void far _loadds damage_current_player(int damage)
 {
     if (((*(int far *)((char far *)((*(wld_current_player__p01 *)&wld_current_player))+(0x62))) -= damage) <= 0) {
@@ -2405,9 +2376,6 @@ void far _loadds damage_current_player(int damage)
     }
 }
 
-/*
- * Run the in the library encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2420,6 +2388,7 @@ void far _loadds damage_current_player(int damage)
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* Respond to library commands such as a catalog request. */
 int far _loadds visit_in_the_library()
 {
     if ((*(sameas__p01 *)sameas)(margv[0],(*(text_catalog_1c0d__p01 *)&text_catalog_1c0d))) {
@@ -2454,9 +2423,6 @@ int far _loadds visit_in_the_library()
     return 1;
 }
 
-/*
- * Run the inside the boars tusk inn encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2469,6 +2435,7 @@ int far _loadds visit_in_the_library()
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* Show the tavern menu and handle food and drink orders. */
 int far _loadds visit_inside_the_boars_02_28d9()
 {
     if ((*(sameas__p01 *)sameas)(margv[0],(*(text_men_1c2e__p01 *)&text_men_1c2e))) {
@@ -2525,9 +2492,6 @@ int far _loadds visit_inside_the_boars_02_28d9()
     return 1;
 }
 
-/*
- * Run the in the pub encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2540,6 +2504,7 @@ int far _loadds visit_inside_the_boars_02_28d9()
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* List the available drinks and process the player's purchase. */
 int far _loadds visit_in_the_pub()
 {
     if ((*(sameas__p01 *)sameas)(margv[0],(*(text_men_1c2e__p01 *)&text_men_1c2e))) {
@@ -2586,9 +2551,6 @@ int far _loadds visit_in_the_pub()
     return 1;
 }
 
-/*
- * Run the in the bank of alcabeth encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2601,6 +2563,7 @@ int far _loadds visit_in_the_pub()
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* Process deposits and withdrawals against the player's gold balance. */
 int far _loadds visit_in_the_bank_of_alcabeth()
 {
     if ((*(sameas__p01 *)sameas)(margv[0],(*(text_depo_1c67__p01 *)&text_depo_1c67)) && (*(sameas__p01 *)sameas)(margv[2],(*(text_gold_1c6f__p01 *)&text_gold_1c6f))) {
@@ -2659,9 +2622,6 @@ int far _loadds visit_in_the_bank_of_alcabeth()
     return 1;
 }
 
-/*
- * Run the in the spell shoppe encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2674,6 +2634,7 @@ int far _loadds visit_in_the_bank_of_alcabeth()
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* Route purchases in the spell shoppe through the shared shop handler. */
 int far _loadds visit_in_the_spell_shoppe(void)
 {
     int result;
@@ -2681,9 +2642,6 @@ int far _loadds visit_in_the_spell_shoppe(void)
     return result;
 }
 
-/*
- * Run the in the general store encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2696,6 +2654,7 @@ int far _loadds visit_in_the_spell_shoppe(void)
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* Route purchases in the general store through the shared shop handler. */
 int far _loadds visit_in_the_general_store(void)
 {
     int result;
@@ -2703,9 +2662,6 @@ int far _loadds visit_in_the_general_store(void)
     return result;
 }
 
-/*
- * Run the in the armory encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2718,6 +2674,7 @@ int far _loadds visit_in_the_general_store(void)
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* Route purchases in the armory through the shared shop handler. */
 int far _loadds visit_in_the_armory(void)
 {
     int result;
@@ -2725,9 +2682,6 @@ int far _loadds visit_in_the_armory(void)
     return result;
 }
 
-/*
- * Run the in the weaponry encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -2740,6 +2694,7 @@ int far _loadds visit_in_the_armory(void)
 #pragma option -O
 #pragma option -Og -Ob
 #pragma option -O
+/* Route purchases in the weaponry through the shared shop handler. */
 int far _loadds visit_in_the_weaponry(void)
 {
     int result;
@@ -2747,12 +2702,10 @@ int far _loadds visit_in_the_weaponry(void)
     return result;
 }
 
-/*
- * Handle shop transaction.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -Od -O1 -Z- -Oc -Og
+/* Process a purchase or sale using the selected shop's inventory. */
 int far _loadds handle_shop_transaction(int choice)
 {
  void far *object;
@@ -2828,12 +2781,10 @@ int far _loadds handle_shop_transaction(int choice)
  return 1;
 }
 
-/*
- * Run the in the city teleport shop encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Show the sign or route the player to the named destination. */
 int far _loadds visit_in_the_city_tele_02_3709(void)
 {
  register int item, found;
@@ -2863,12 +2814,10 @@ int far _loadds visit_in_the_city_tele_02_3709(void)
  return 1;
 }
 
-/*
- * Run the at some old ruins encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle a recall request at the ruins. */
 int far _loadds visit_at_some_old_ruins(void)
 {
  if((*(sameas__p02b *)sameas)(margv[0],((char far *)MK_FP(_DS,(*(text_recall_1d07__p02b *)&text_recall_1d07))))) {
@@ -2879,13 +2828,11 @@ int far _loadds visit_at_some_old_ruins(void)
  return 1;
 }
 
-/*
- * Run the in the northern rangers hall encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Apply character creation choice 1 for this location. */
 int far _loadds visit_in_the_northern_02_3a85(void)
 {
     int result;
@@ -2893,13 +2840,11 @@ int far _loadds visit_in_the_northern_02_3a85(void)
     return result;
 }
 
-/*
- * Run the in the northern thieves hall encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Apply character creation choice 2 for this location. */
 int far _loadds visit_in_the_northern_02_3aa0(void)
 {
     int result;
@@ -2907,13 +2852,11 @@ int far _loadds visit_in_the_northern_02_3aa0(void)
     return result;
 }
 
-/*
- * Run the in the eastern mages hall encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Apply character creation choice 3 for this location. */
 int far _loadds visit_in_the_eastern_m_02_3abb(void)
 {
     int result;
@@ -2921,13 +2864,11 @@ int far _loadds visit_in_the_eastern_m_02_3abb(void)
     return result;
 }
 
-/*
- * Run the in the western warriors hall encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Apply character creation choice 4 for this location. */
 int far _loadds visit_in_the_western_w_02_3ad6(void)
 {
     int result;
@@ -2935,13 +2876,11 @@ int far _loadds visit_in_the_western_w_02_3ad6(void)
     return result;
 }
 
-/*
- * Run the in the southern clerical temple encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Apply character creation choice 5 for this location. */
 int far _loadds visit_in_the_southern_02_3af1(void)
 {
     int result;
@@ -2949,13 +2888,11 @@ int far _loadds visit_in_the_southern_02_3af1(void)
     return result;
 }
 
-/*
- * Run the in the eastern druidic hall encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Apply character creation choice 6 for this location. */
 int far _loadds visit_in_the_eastern_d_02_3b0c(void)
 {
     int result;
@@ -2963,13 +2900,11 @@ int far _loadds visit_in_the_eastern_d_02_3b0c(void)
     return result;
 }
 
-/*
- * Handle character creation.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Apply the character creation choice for this location. */
 int far _loadds handle_character_creation(int choice)
 {
  /* The original leaves this local unset unless a threshold passes. */
@@ -3058,13 +2993,11 @@ int far _loadds handle_character_creation(int choice)
  return 1;
 }
 
-/*
- * Roll dice.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Roll the requested dice and return their sum. */
 int far _loadds roll_dice(int sides, int count)
 {
  int roll, seed;
@@ -3082,13 +3015,11 @@ int far _loadds roll_dice(int sides, int count)
  return total;
 }
 
-/*
- * Can afford price.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Make change between gold and silver when checking a price. */
 int far _loadds can_afford_price(int gold, int silver)
 {
  int changed=0;
@@ -3103,13 +3034,11 @@ int far _loadds can_afford_price(int gold, int silver)
  return 0;
 }
 
-/*
- * Spend player money.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Deduct the payment from the character's coin balances. */
 void far _loadds spend_player_money(int gold, int silver)
 {
  int shortage;
@@ -3125,13 +3054,11 @@ void far _loadds spend_player_money(int gold, int silver)
  (*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->silver=(*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->silver-silver;
 }
 
-/*
- * Award player money.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Credit the character's gold and silver balances. */
 void far _loadds award_player_money(int gold, int silver)
 {
  if(gold+(*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->gold>9999) (*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->gold=9999;
@@ -3140,25 +3067,21 @@ void far _loadds award_player_money(int gold, int silver)
  else (*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->silver=(*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->silver+silver;
 }
 
-/*
- * Restore player health.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Add healing to the character's current hit points. */
 void far _loadds restore_player_health(int amount)
 {
  (*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->hp=(amount+(*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->hp>(*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->maxhp)?(*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->maxhp:(*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player))->hp+amount;
 }
 
-/*
- * Check purchase level.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Resolve item and gold rewards and report what the player found. */
 int far _loadds check_purchase_level(int gold,int item)
 {
  if(gold==0 && item==0) {(*(prfmsg__p02b *)prfmsg)(0x5e4);}
@@ -3179,14 +3102,12 @@ int far _loadds check_purchase_level(int gold,int item)
  (*(outprf__p02b *)outprf)(usrnum); return 0;
 }
 
-/*
- * Run the on an island encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
+/* Show the island sign when the player examines it. */
 int far _loadds visit_on_an_island(void)
 {
  if((*(is_interaction_verb__p02b *)is_interaction_verb)()) {
@@ -3198,15 +3119,13 @@ int far _loadds visit_on_an_island(void)
  return 1;
 }
 
-/*
- * Run the by cliff encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
 #pragma option -k
+/* Pass the upper cliff's messages and destination to the shared handler. */
 int far _loadds visit_by_cliff(void)
 {
     int result;
@@ -3214,15 +3133,13 @@ int far _loadds visit_by_cliff(void)
     return result;
 }
 
-/*
- * Run the at the bottom of cliff encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
 #pragma option -k
+/* Use the lower cliff's messages and destination for the return trip. */
 int far _loadds visit_at_the_bottom_of_cliff(void)
 {
     int result;
@@ -3230,18 +3147,16 @@ int far _loadds visit_at_the_bottom_of_cliff(void)
     return result;
 }
 
-/*
- * Match shop request.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
 #pragma option -k
+/* Match shop request. */
 int far _loadds match_shop_request(int first,int second,int third)
 {
- void far *item;
+ void far *item;  /* Item being processed */
  if((*(sameas__p02b *)sameas)(margv[0],((char far *)MK_FP(_DS,(*(text_use_1d4d__p02b *)&text_use_1d4d)))) && (*(sameas__p02b *)sameas)(margv[1],((char far *)MK_FP(_DS,(*(text_hemp_rope_1d51__p02b *)&text_hemp_rope_1d51))))) {
   if((item=(*(find_inventory_item__p02b *)find_inventory_item)((*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player)),margv[1]))!=0) {
    (*(remove_inventory_item__p02b *)remove_inventory_item)((*(p02b_RECORD02 far * near *)&(*(wld_current_player__p02b *)&wld_current_player)),item);
@@ -3255,9 +3170,6 @@ int far _loadds match_shop_request(int first,int second,int third)
  return 1;
 }
 
-/*
- * Run the by an altar encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -3265,6 +3177,7 @@ int far _loadds match_shop_request(int first,int second,int third)
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
+/* Describe altar 1 and check the stone offered by the player. */
 int far _loadds visit_by_an_altar_489f(void)
 {
  if(margc>1) {
@@ -3285,9 +3198,6 @@ int far _loadds visit_by_an_altar_489f(void)
  return 1;
 }
 
-/*
- * Run the by an altar encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -3295,6 +3205,7 @@ int far _loadds visit_by_an_altar_489f(void)
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
+/* Describe altar 2 and check the stone offered by the player. */
 int far _loadds visit_by_an_altar_49ba(void)
 {
  if(margc>1) {
@@ -3315,9 +3226,6 @@ int far _loadds visit_by_an_altar_49ba(void)
  return 1;
 }
 
-/*
- * Run the by an altar encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -3325,6 +3233,7 @@ int far _loadds visit_by_an_altar_49ba(void)
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
+/* Describe altar 3 and check the stone offered by the player. */
 int far _loadds visit_by_an_altar_4ad2(void)
 {
  if(margc>1) {
@@ -3345,12 +3254,10 @@ int far _loadds visit_by_an_altar_4ad2(void)
  return 1;
 }
 
-/*
- * Run the by an altar encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Describe altar 4 and check the stone offered by the player. */
 int far _loadds visit_by_an_altar(void)
 {
     if (margc > 1) {
@@ -3381,12 +3288,10 @@ int far _loadds visit_by_an_altar(void)
     return 1;
 }
 
-/*
- * Run the by an altar encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Describe altar 5 and check the stone offered by the player. */
 int far _loadds visit_by_an_altar_4d02(void)
 {
     if (margc > 1) {
@@ -3417,12 +3322,10 @@ int far _loadds visit_by_an_altar_4d02(void)
     return 1;
 }
 
-/*
- * Run the by an altar encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Describe altar 6 and check the stone offered by the player. */
 int far _loadds visit_by_an_altar_4e1a(void)
 {
     if (margc > 1) {
@@ -3453,12 +3356,10 @@ int far _loadds visit_by_an_altar_4e1a(void)
     return 1;
 }
 
-/*
- * Run the in park encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle entry into the well in the park. */
 int far _loadds visit_in_park(void)
 {
     (*(strip_command_articles__p03 *)strip_command_articles)();
@@ -3471,12 +3372,10 @@ int far _loadds visit_in_park(void)
     return 1;
 }
 
-/*
- * Run the in the casino encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Play the slot machine and settle the wager in gold. */
 int far _loadds visit_in_the_casino(void)
 {
     int first, third, won;
@@ -3505,12 +3404,10 @@ int far _loadds visit_in_the_casino(void)
     return 1;
 }
 
-/*
- * Run the in corridor encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Present the door riddle and check the player's answer. */
 int far _loadds visit_in_corridor(void)
 {
     (*(strip_command_articles__p03 *)strip_command_articles)();
@@ -3529,12 +3426,10 @@ int far _loadds visit_in_corridor(void)
     return 1;
 }
 
-/*
- * Run the at dead end encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Respond when the player tries to take the broadsword. */
 int far _loadds visit_at_dead_end(void)
 {
     (*(strip_command_articles__p03 *)strip_command_articles)();
@@ -3548,12 +3443,10 @@ int far _loadds visit_at_dead_end(void)
     return 1;
 }
 
-/*
- * Run the on ship encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Process a ticket purchase aboard the ship. */
 int far _loadds visit_on_ship(void)
 {
     (*(strip_command_articles__p03 *)strip_command_articles)();
@@ -3572,12 +3465,10 @@ int far _loadds visit_on_ship(void)
     return 1;
 }
 
-/*
- * Run the by small altar encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle prayer and inspection of the ring altar. */
 int far _loadds visit_by_small_altar(void)
 {
     if (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_pray_1dae__p03 *)&text_pray_1dae)))))) {
@@ -3594,12 +3485,10 @@ int far _loadds visit_by_small_altar(void)
     return 1;
 }
 
-/*
- * Run the by portcullis encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Open the portcullis when the player pulls the lever. */
 int far _loadds visit_by_portcullis(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_pull_1db8__p03 *)&text_pull_1db8))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_lever_1dbd__p03 *)&text_lever_1dbd)))))) {
@@ -3612,12 +3501,10 @@ int far _loadds visit_by_portcullis(void)
     return 1;
 }
 
-/*
- * Run the in courtyard encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle the courtyard lever that opens the portcullis. */
 int far _loadds visit_in_courtyard(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_pull_1db8__p03 *)&text_pull_1db8))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_lever_1dbd__p03 *)&text_lever_1dbd)))))) {
@@ -3630,12 +3517,10 @@ int far _loadds visit_in_courtyard(void)
     return 1;
 }
 
-/*
- * Run the in octagonal room encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Describe the picture or let the player enter the passage. */
 int far _loadds visit_in_octagonal_room(void)
 {
     (*(strip_command_articles__p03 *)strip_command_articles)(); (*(strip_command_prep_02_e60d_p03 *)strip_command_prepositions)();
@@ -3655,12 +3540,10 @@ int far _loadds visit_in_octagonal_room(void)
     return 1;
 }
 
-/*
- * Run the on rock outcropping encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Check the offering placed on the altar's prongs. */
 int far _loadds visit_on_rock_outcropping(void)
 {
     (*(strip_command_articles__p03 *)strip_command_articles)(); (*(strip_command_prep_02_e60d_p03 *)strip_command_prepositions)();
@@ -3685,12 +3568,10 @@ int far _loadds visit_on_rock_outcropping(void)
     return 1;
 }
 
-/*
- * Run the in strange room encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Resolve the player's attempt to offer a scroll. */
 int far _loadds visit_in_strange_room(void)
 {
     if (margc > 1) {
@@ -3714,12 +3595,10 @@ int far _loadds visit_in_strange_room(void)
     return 1;
 }
 
-/*
- * Run the by fountain encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Apply the effect of drinking from the fountain. */
 int far _loadds visit_by_fountain(void)
 {
     if (margc > 1) {
@@ -3742,12 +3621,10 @@ int far _loadds visit_by_fountain(void)
     return 1;
 }
 
-/*
- * Run the in misty forest encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Respond to the player's examination of the stone head. */
 int far _loadds visit_in_misty_forest(void)
 {
     if (margc > 1) {
@@ -3765,12 +3642,10 @@ int far _loadds visit_in_misty_forest(void)
     return 1;
 }
 
-/*
- * Run the in tunnel encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle the wall mechanism operated by the tunnel handle. */
 int far _loadds visit_in_tunnel(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_pull_1db8__p03 *)&text_pull_1db8))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_handle_1e16__p03 *)&text_handle_1e16)))))) {
@@ -3783,12 +3658,10 @@ int far _loadds visit_in_tunnel(void)
     return 1;
 }
 
-/*
- * Run the near large tree encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Process a request to climb the tree. */
 int far _loadds visit_near_large_tree(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_climb_1e1d__p03 *)&text_climb_1e1d))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_tree_1d8e__p03 *)&text_tree_1d8e)))))) {
@@ -3799,12 +3672,10 @@ int far _loadds visit_near_large_tree(void)
     return 1;
 }
 
-/*
- * Run the in passageway encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Process a request to climb the ladder. */
 int far _loadds visit_in_passageway(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_climb_1e1d__p03 *)&text_climb_1e1d))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_ladder_1e23__p03 *)&text_ladder_1e23)))))) {
@@ -3815,12 +3686,10 @@ int far _loadds visit_in_passageway(void)
     return 1;
 }
 
-/*
- * Run the in mansion encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Allow the player to examine or take the torch. */
 int far _loadds visit_in_mansion(void)
 {
     if (margc > 1) {
@@ -3836,12 +3705,10 @@ int far _loadds visit_in_mansion(void)
     return 1;
 }
 
-/*
- * Run the in mansion encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle a pull on the mansion's chain. */
 int far _loadds visit_in_mansion_5f5c(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_pull_1db8__p03 *)&text_pull_1db8))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_chain_1e30__p03 *)&text_chain_1e30)))))) {
@@ -3854,12 +3721,10 @@ int far _loadds visit_in_mansion_5f5c(void)
     return 1;
 }
 
-/*
- * Run the in dark room encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Describe the table when the player examines it. */
 int far _loadds visit_in_dark_room(void)
 {
     if (margc > 1) {
@@ -3874,12 +3739,10 @@ int far _loadds visit_in_dark_room(void)
     return 1;
 }
 
-/*
- * Run the on porch encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle the movable stone on the porch. */
 int far _loadds visit_on_porch(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_push_1e3c__p03 *)&text_push_1e3c))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_stone_1d67__p03 *)&text_stone_1d67)))))) {
@@ -3892,13 +3755,11 @@ int far _loadds visit_on_porch(void)
     return 1;
 }
 
-/*
- * Run the in small library encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Respond when the player pulls the book from the shelf. */
 int far _loadds visit_in_small_library(void)
 {
  if(margc==2 && sameas(margv[0],((char far *)((void _seg *)_DS + (void near *)((*(text_pull_1db8__p04 *)&text_pull_1db8))))) && sameto(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_book_1e41__p04 *)&text_book_1e41)))))) {
@@ -3910,26 +3771,22 @@ int far _loadds visit_in_small_library(void)
  return 1;
 }
 
-/*
- * Handle the save command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Acknowledge the save command without writing a record here. */
 int far _loadds command_save(void)
 {
  prfmsg(OKSAVED); outprf(usrnum);
  return 0;
 }
 
-/*
- * Handle the forage command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Check class and cooldown before adding food to the pack. */
 int far _loadds command_forage(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==1) {
@@ -3942,13 +3799,11 @@ int far _loadds command_forage(void)
  return 0;
 }
 
-/*
- * Handle the halastrom command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Check class, level and cooldown before casting halastrom. */
 int far _loadds command_halastrom(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==5) {
@@ -3961,13 +3816,11 @@ int far _loadds command_halastrom(void)
  return 0;
 }
 
-/*
- * Handle the raetem command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Check class, level and cooldown before casting raetem. */
 int far _loadds command_raetem(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==3) {
@@ -3980,13 +3833,11 @@ int far _loadds command_raetem(void)
  return 0;
 }
 
-/*
- * Handle the kadasim command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Check class, level and cooldown before casting kadasim. */
 int far _loadds command_kadasim(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==3) {
@@ -3999,13 +3850,11 @@ int far _loadds command_kadasim(void)
  return 0;
 }
 
-/*
- * Handle the taverse command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Check class, level and cooldown before casting taverse. */
 int far _loadds command_taverse(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==6) {
@@ -4018,13 +3867,11 @@ int far _loadds command_taverse(void)
  return 0;
 }
 
-/*
- * Handle the dienve command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Apply the healing spell selected by "dienve". */
 int far _loadds command_dienve(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==6) {
@@ -4037,13 +3884,11 @@ int far _loadds command_dienve(void)
  return 0;
 }
 
-/*
- * Handle the dothyel command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Apply the healing spell selected by "dothyel". */
 int far _loadds command_dothyel(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==5) {
@@ -4056,13 +3901,11 @@ int far _loadds command_dothyel(void)
  return 0;
 }
 
-/*
- * Cast healing spell.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Cast healing spell. */
 int far _loadds cast_healing_spell(register int amount)
 {
  int cap1,cap2;
@@ -4096,13 +3939,11 @@ int far _loadds cast_healing_spell(register int amount)
  return 0;
 }
 
-/*
- * Handle the besod command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "besod". */
 int far _loadds command_besod(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==3) {
@@ -4119,13 +3960,11 @@ int far _loadds command_besod(void)
  return 0;
 }
 
-/*
- * Handle the uthvas command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "uthvas". */
 int far _loadds command_uthvas(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==5) {
@@ -4139,13 +3978,11 @@ int far _loadds command_uthvas(void)
  return 0;
 }
 
-/*
- * Handle the nathrak command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "nathrak". */
 int far _loadds command_nathrak(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==3) {
@@ -4162,13 +3999,11 @@ int far _loadds command_nathrak(void)
  return 0;
 }
 
-/*
- * Handle the wubwah command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "wubwah". */
 int far _loadds command_wubwah(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==6) {
@@ -4182,13 +4017,11 @@ int far _loadds command_wubwah(void)
  return 0;
 }
 
-/*
- * Handle the septu command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "septu". */
 int far _loadds command_septu(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==6) {
@@ -4202,13 +4035,11 @@ int far _loadds command_septu(void)
  return 0;
 }
 
-/*
- * Handle the thoram command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "thoram". */
 int far _loadds command_thoram(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==5) {
@@ -4222,13 +4053,11 @@ int far _loadds command_thoram(void)
  return 0;
 }
 
-/*
- * Handle the kasha command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "kasha". */
 int far _loadds command_kasha(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==3) {
@@ -4246,13 +4075,11 @@ int far _loadds command_kasha(void)
  return 0;
 }
 
-/*
- * Handle the panosal command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "panosal". */
 int far _loadds command_panosal(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==3) {
@@ -4265,13 +4092,11 @@ int far _loadds command_panosal(void)
  return 0;
 }
 
-/*
- * Handle the eat command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "eat". */
 int far _loadds command_eat(void)
 {
  if(sameas(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_rati_1e90__p04 *)&text_rati_1e90))))) || sameas(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_iron_ration_1e97__p04 *)&text_iron_ration_1e97)))))) {
@@ -4285,13 +4110,11 @@ int far _loadds command_eat(void)
  return 0;
 }
 
-/*
- * Handle the drink command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "drink". */
 int far _loadds command_drink(void)
 {
  if(sameas(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_gold_potion_1ea3__p04 *)&text_gold_potion_1ea3)))))) {
@@ -4305,13 +4128,11 @@ int far _loadds command_drink(void)
  return 0;
 }
 
-/*
- * Handle the sotol command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the player command "sotol". */
 int far _loadds command_sotol(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==3) {
@@ -4325,13 +4146,11 @@ int far _loadds command_sotol(void)
  return 0;
 }
 
-/*
- * Handle the rest command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Announce "rest" to the room and send the actor a separate reply. */
 int far _loadds command_rest(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
@@ -4342,13 +4161,11 @@ int far _loadds command_rest(void)
  return 0;
 }
 
-/*
- * Handle the commit command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -O1 -Z-
+/* Handle the character's death and relocation on "commit suicide". */
 int far _loadds command_commit(void)
 {
  if(sameas(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_suicide_1eaf__p04 *)&text_suicide_1eaf)))))) {
@@ -4360,12 +4177,10 @@ int far _loadds command_commit(void)
  return 0;
 }
 
-/*
- * Handle the applaud command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "applaud" to the room and send the actor a separate reply. */
 int far _loadds command_applaud(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4cb, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x5a);
@@ -4375,12 +4190,10 @@ int far _loadds command_applaud(void)
     return 0;
 }
 
-/*
- * Handle the giggle command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "giggle" to the room and send the actor a separate reply. */
 int far _loadds command_giggle(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4cd, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4390,12 +4203,10 @@ int far _loadds command_giggle(void)
     return 0;
 }
 
-/*
- * Handle the jump command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "jump" to the room and send the actor a separate reply. */
 int far _loadds command_jump(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4cf, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4405,12 +4216,10 @@ int far _loadds command_jump(void)
     return 0;
 }
 
-/*
- * Handle the laugh command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "laugh" to the room and send the actor a separate reply. */
 int far _loadds command_laugh(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4d1, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4420,12 +4229,10 @@ int far _loadds command_laugh(void)
     return 0;
 }
 
-/*
- * Handle the shrug command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "shrug" to the room and send the actor a separate reply. */
 int far _loadds command_shrug(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4d3, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x5a);
@@ -4435,12 +4242,10 @@ int far _loadds command_shrug(void)
     return 0;
 }
 
-/*
- * Handle the lie command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "lie" to the room and send the actor a separate reply. */
 int far _loadds command_lie(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4d5, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4450,12 +4255,10 @@ int far _loadds command_lie(void)
     return 0;
 }
 
-/*
- * Handle the choke command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "choke" to the room and send the actor a separate reply. */
 int far _loadds command_choke(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4d7, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4465,12 +4268,10 @@ int far _loadds command_choke(void)
     return 0;
 }
 
-/*
- * Handle the sit command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "sit" to the room and send the actor a separate reply. */
 int far _loadds command_sit(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4d9, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4480,12 +4281,10 @@ int far _loadds command_sit(void)
     return 0;
 }
 
-/*
- * Handle the grovel command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "grovel" to the room and send the actor a separate reply. */
 int far _loadds command_grovel(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4db, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x5a);
@@ -4495,12 +4294,10 @@ int far _loadds command_grovel(void)
     return 0;
 }
 
-/*
- * Handle the sneer command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "sneer" to the room and send the actor a separate reply. */
 int far _loadds command_sneer(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4dd, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4510,12 +4307,10 @@ int far _loadds command_sneer(void)
     return 0;
 }
 
-/*
- * Handle the cackle command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "cackle" to the room and send the actor a separate reply. */
 int far _loadds command_cackle(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4df, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4525,12 +4320,10 @@ int far _loadds command_cackle(void)
     return 0;
 }
 
-/*
- * Handle the curse command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "curse" to the room and send the actor a separate reply. */
 int far _loadds command_curse(void)
 {
     if (margc == 1) {
@@ -4544,12 +4337,10 @@ int far _loadds command_curse(void)
     return 0;
 }
 
-/*
- * Handle the chortle command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "chortle" to the room and send the actor a separate reply. */
 int far _loadds command_chortle(void)
 {
     if (margc == 1) {
@@ -4563,12 +4354,10 @@ int far _loadds command_chortle(void)
     return 0;
 }
 
-/*
- * Handle the beg command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "beg" to the room and send the actor a separate reply. */
 int far _loadds command_beg(void)
 {
     if (margc == 1) {
@@ -4582,12 +4371,10 @@ int far _loadds command_beg(void)
     return 0;
 }
 
-/*
- * Handle the cheer command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "cheer" to the room and send the actor a separate reply. */
 int far _loadds command_cheer(void)
 {
     if (margc == 1) {
@@ -4601,12 +4388,10 @@ int far _loadds command_cheer(void)
     return 0;
 }
 
-/*
- * Handle the blush command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "blush" to the room and send the actor a separate reply. */
 int far _loadds command_blush(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4e9, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4616,12 +4401,10 @@ int far _loadds command_blush(void)
     return 0;
 }
 
-/*
- * Handle the gasp command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "gasp" to the room and send the actor a separate reply. */
 int far _loadds command_gasp(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4eb, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4631,12 +4414,10 @@ int far _loadds command_gasp(void)
     return 0;
 }
 
-/*
- * Handle the cower command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "cower" to the room and send the actor a separate reply. */
 int far _loadds command_cower(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4ed, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4646,12 +4427,10 @@ int far _loadds command_cower(void)
     return 0;
 }
 
-/*
- * Handle the bow command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "bow" to the room and send the actor a separate reply. */
 int far _loadds command_bow(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4ef, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4661,12 +4440,10 @@ int far _loadds command_bow(void)
     return 0;
 }
 
-/*
- * Handle the smirk command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "smirk" to the room and send the actor a separate reply. */
 int far _loadds command_smirk(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4f1, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x5a);
@@ -4676,12 +4453,10 @@ int far _loadds command_smirk(void)
     return 0;
 }
 
-/*
- * Handle the chivalry command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "chivalry" to the room and send the actor a separate reply. */
 int far _loadds command_chivalry(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4f3, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4691,12 +4466,10 @@ int far _loadds command_chivalry(void)
     return 0;
 }
 
-/*
- * Handle the boo command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "boo" to the room and send the actor a separate reply. */
 int far _loadds command_boo(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4f5, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4706,12 +4479,10 @@ int far _loadds command_boo(void)
     return 0;
 }
 
-/*
- * Handle the hiss command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "hiss" to the room and send the actor a separate reply. */
 int far _loadds command_hiss(void)
 {
     (*(prfmsg__p05 *)prfmsg)(0x4f7, (*(char far * near *)&(*(wld_current_player__p05 *)&wld_current_player)) + 0x32);
@@ -4721,12 +4492,10 @@ int far _loadds command_hiss(void)
     return 0;
 }
 
-/*
- * Handle the frown command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "frown" to the room and send the actor a separate reply. */
 int far _loadds command_frown(void)
 {
     prfmsg(WLDFRN1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4736,12 +4505,10 @@ int far _loadds command_frown(void)
     return 0;
 }
 
-/*
- * Handle the snarl command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "snarl" to the room and send the actor a separate reply. */
 int far _loadds command_snarl(void)
 {
     if (margc == 1) {
@@ -4755,12 +4522,10 @@ int far _loadds command_snarl(void)
     return 0;
 }
 
-/*
- * Handle the pout command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "pout" to the room and send the actor a separate reply. */
 int far _loadds command_pout(void)
 {
     if (margc == 1) {
@@ -4774,12 +4539,10 @@ int far _loadds command_pout(void)
     return 0;
 }
 
-/*
- * Handle the growl command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "growl" to the room and send the actor a separate reply. */
 int far _loadds command_growl(void)
 {
     prfmsg(WLDGRW1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4789,12 +4552,10 @@ int far _loadds command_growl(void)
     return 0;
 }
 
-/*
- * Handle the grunt command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "grunt" to the room and send the actor a separate reply. */
 int far _loadds command_grunt(void)
 {
     prfmsg(WLDGRU1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4804,12 +4565,10 @@ int far _loadds command_grunt(void)
     return 0;
 }
 
-/*
- * Handle the smile command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "smile" to the room and send the actor a separate reply. */
 int far _loadds command_smile(void)
 {
     prfmsg(WLDSML1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4819,12 +4578,10 @@ int far _loadds command_smile(void)
     return 0;
 }
 
-/*
- * Handle the grin command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "grin" to the room and send the actor a separate reply. */
 int far _loadds command_grin(void)
 {
     prfmsg(WLDGRN1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x5a);
@@ -4834,12 +4591,10 @@ int far _loadds command_grin(void)
     return 0;
 }
 
-/*
- * Handle the dance command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "dance" to the room and send the actor a separate reply. */
 int far _loadds command_dance(void)
 {
     prfmsg(WLDDAN1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4849,12 +4604,10 @@ int far _loadds command_dance(void)
     return 0;
 }
 
-/*
- * Handle the sigh command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "sigh" to the room and send the actor a separate reply. */
 int far _loadds command_sigh(void)
 {
     prfmsg(WLDSIH1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4864,12 +4617,10 @@ int far _loadds command_sigh(void)
     return 0;
 }
 
-/*
- * Handle the sing command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "sing" to the room and send the actor a separate reply. */
 int far _loadds command_sing(void)
 {
     prfmsg(WLDSIN1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4879,12 +4630,10 @@ int far _loadds command_sing(void)
     return 0;
 }
 
-/*
- * Handle the sneeze command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "sneeze" to the room and send the actor a separate reply. */
 int far _loadds command_sneeze(void)
 {
     prfmsg(WLDSNZ1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4894,12 +4643,10 @@ int far _loadds command_sneeze(void)
     return 0;
 }
 
-/*
- * Handle the fuss command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "fuss" to the room and send the actor a separate reply. */
 int far _loadds command_fuss(void)
 {
     prfmsg(WLDWHM1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4909,12 +4656,10 @@ int far _loadds command_fuss(void)
     return 0;
 }
 
-/*
- * Handle the smoke command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "smoke" to the room and send the actor a separate reply. */
 int far _loadds command_smoke(void)
 {
     prfmsg(WLDSMO1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x5a);
@@ -4924,12 +4669,10 @@ int far _loadds command_smoke(void)
     return 0;
 }
 
-/*
- * Handle the spit command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "spit" to the room and send the actor a separate reply. */
 int far _loadds command_spit(void)
 {
     prfmsg(WLDSPI1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4939,12 +4682,10 @@ int far _loadds command_spit(void)
     return 0;
 }
 
-/*
- * Handle the snicker command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "snicker" to the room and send the actor a separate reply. */
 int far _loadds command_snicker(void)
 {
     prfmsg(WLDSNK1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x5a);
@@ -4954,12 +4695,10 @@ int far _loadds command_snicker(void)
     return 0;
 }
 
-/*
- * Handle the groan command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "groan" to the room and send the actor a separate reply. */
 int far _loadds command_groan(void)
 {
     prfmsg(WLDGON1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -4969,12 +4708,10 @@ int far _loadds command_groan(void)
     return 0;
 }
 
-/*
- * Handle the moan command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "moan" to the room and send the actor a separate reply. */
 int far _loadds command_moan(void)
 {
     if (margc == 1) {
@@ -4988,12 +4725,10 @@ int far _loadds command_moan(void)
     return 0;
 }
 
-/*
- * Handle the belch command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "belch" to the room and send the actor a separate reply. */
 int far _loadds command_belch(void)
 {
     prfmsg(WLDBUR1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -5003,12 +4738,10 @@ int far _loadds command_belch(void)
     return 0;
 }
 
-/*
- * Handle the fart command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "fart" to the room and send the actor a separate reply. */
 int far _loadds command_fart(void)
 {
     prfmsg(WLDFAR1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -5018,12 +4751,10 @@ int far _loadds command_fart(void)
     return 0;
 }
 
-/*
- * Handle the yawn command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "yawn" to the room and send the actor a separate reply. */
 int far _loadds command_yawn(void)
 {
     prfmsg(WLDYAW1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -5033,12 +4764,10 @@ int far _loadds command_yawn(void)
     return 0;
 }
 
-/*
- * Handle the redeyes command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "redeyes" to the room and send the actor a separate reply. */
 int far _loadds command_redeyes(void)
 {
     prfmsg(WLDRED1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -5048,12 +4777,10 @@ int far _loadds command_redeyes(void)
     return 0;
 }
 
-/*
- * Handle the nod command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "nod" to the room and send the actor a separate reply. */
 int far _loadds command_nod(void)
 {
     prfmsg(WLDNOD1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
@@ -5063,12 +4790,10 @@ int far _loadds command_nod(void)
     return 0;
 }
 
-/*
- * Handle the bet command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "bet" to the room and send the actor a separate reply. */
 int far _loadds command_bet(void)
 {
     prfmsg(WLDGAM1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
@@ -5078,12 +4803,10 @@ int far _loadds command_bet(void)
     return 0;
 }
 
-/*
- * Handle the buy command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "buy" to the room and send the actor a separate reply. */
 int far _loadds command_buy(void)
 {
     prfmsg(WLDTRD1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
@@ -5093,12 +4816,10 @@ int far _loadds command_buy(void)
     return 0;
 }
 
-/*
- * Handle the commune command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "commune" to the room and send the actor a separate reply. */
 int far _loadds command_commune(void)
 {
     prfmsg(WLDPRA1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
@@ -5108,12 +4829,10 @@ int far _loadds command_commune(void)
     return 0;
 }
 
-/*
- * Handle the act command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "act" to the room and send the actor a separate reply. */
 int far _loadds command_act(void)
 {
     prfmsg(WLDANY1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
@@ -5123,12 +4842,10 @@ int far _loadds command_act(void)
     return 0;
 }
 
-/*
- * Handle the barf command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "barf" to the room and send the actor a separate reply. */
 int far _loadds command_barf(void)
 {
     prfmsg(WLDSIC1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
@@ -5138,12 +4855,10 @@ int far _loadds command_barf(void)
     return 0;
 }
 
-/*
- * Handle the stomp command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "stomp" to the room and send the actor a separate reply. */
 int far _loadds command_stomp(void)
 {
     prfmsg(WLDSTM1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
@@ -5153,12 +4868,10 @@ int far _loadds command_stomp(void)
     return 0;
 }
 
-/*
- * Handle the bawl command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "bawl" to the room and send the actor a separate reply. */
 int far _loadds command_bawl(void)
 {
     if (margc == 1) {
@@ -5172,12 +4885,10 @@ int far _loadds command_bawl(void)
     return 0;
 }
 
-/*
- * Handle the cough command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "cough" to the room and send the actor a separate reply. */
 int far _loadds command_cough(void)
 {
     prfmsg(WLDCOU1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
@@ -5187,12 +4898,10 @@ int far _loadds command_cough(void)
     return 0;
 }
 
-/*
- * Handle the chuckle command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "chuckle" to the room and send the actor a separate reply. */
 int far _loadds command_chuckle(void)
 {
     prfmsg(WLDCHU1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
@@ -5202,12 +4911,10 @@ int far _loadds command_chuckle(void)
     return 0;
 }
 
-/*
- * Handle the whistle command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "whistle" to the room and send the actor a separate reply. */
 int far _loadds command_whistle(void)
 {
     prfmsg(WLDWIS1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
@@ -5217,12 +4924,10 @@ int far _loadds command_whistle(void)
     return 0;
 }
 
-/*
- * Handle the hum command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "hum" to the room and send the actor a separate reply. */
 int far _loadds command_hum(void)
 {
     prfmsg(WLDHUM1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
@@ -5232,12 +4937,10 @@ int far _loadds command_hum(void)
     return 0;
 }
 
-/*
- * Handle the blink command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "blink" to the room and send the actor a separate reply. */
 int far _loadds command_blink(void)
 {
     prfmsg(WLDBLK1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
@@ -5247,12 +4950,10 @@ int far _loadds command_blink(void)
     return 0;
 }
 
-/*
- * Handle the sniff command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "sniff" to the room and send the actor a separate reply. */
 int far _loadds command_sniff(void)
 {
     if (margc == 1) {
@@ -5266,12 +4967,10 @@ int far _loadds command_sniff(void)
     return 0;
 }
 
-/*
- * Handle the snore command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "snore" to the room and send the actor a separate reply. */
 int far _loadds command_snore(void)
 {
     prfmsg(WLDSNO1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
@@ -5281,12 +4980,10 @@ int far _loadds command_snore(void)
     return 0;
 }
 
-/*
- * Handle the list command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle the player command "list". */
 int far _loadds command_list(void)
 {
     if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x101)))==5) prfmsg(CLRCSPL);
@@ -5298,12 +4995,10 @@ int far _loadds command_list(void)
     return 0;
 }
 
-/*
- * Handle the help command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle the player command "help". */
 int far _loadds command_help(void)
 {
     if (margc < 2) { prfmsg(HELP); outprf(usrnum); }
@@ -5408,12 +5103,10 @@ int far _loadds command_help(void)
     return 0;
 }
 
-/*
- * Handle the brief command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle the player command "brief". */
 int far _loadds command_brief(void)
 {
     (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x56))) |= 1;
@@ -5422,12 +5115,10 @@ int far _loadds command_brief(void)
     return 0;
 }
 
-/*
- * Handle the full command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle the player command "full". */
 int far _loadds command_full(void)
 {
     (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x56))) &= ~1;
@@ -5436,12 +5127,10 @@ int far _loadds command_full(void)
     return 0;
 }
 
-/*
- * Handle the exp command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle the player command "exp". */
 int far _loadds command_exp(void)
 {
     prfmsg(EXPER, spr(((char far *)MK_FP(_DS,(*(text_empty_1f59__p07 *)&text_empty_1f59))), (*(long far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0xbe)))));
@@ -5449,12 +5138,10 @@ int far _loadds command_exp(void)
     return 0;
 }
 
-/*
- * Handle the gold command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "gold" to the room and send the actor a separate reply. */
 int far _loadds command_gold(void)
 {
     prfmsg(GOLD1, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x7e))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x80))));
@@ -5464,12 +5151,10 @@ int far _loadds command_gold(void)
     return 0;
 }
 
-/*
- * Handle the hits command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Announce "hits" to the room and send the actor a separate reply. */
 int far _loadds command_hits(void)
 {
     prfmsg(HITS, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x62))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x64))));
@@ -5479,12 +5164,10 @@ int far _loadds command_hits(void)
     return 0;
 }
 
-/*
- * Handle the statistics command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Handle the player command "statistics". */
 int far _loadds command_statistics(void)
 {
     prfmsg(RACE, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xc2, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xcb, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xe8);
@@ -5507,13 +5190,11 @@ int far _loadds command_statistics(void)
     return 0;
 }
 
-/*
- * Handle the heavens command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "heavens". */
 int far _loadds command_heavens(void)
 {
     struct time t;
@@ -5537,9 +5218,6 @@ int far _loadds command_heavens(void)
     return 0;
 }
 
-/*
- * Handle the ready command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -5548,6 +5226,7 @@ int far _loadds command_heavens(void)
 #pragma option -Ob
 #pragma option -Z-
 #pragma option -Og -Oe
+/* Handle the player command "ready". */
 int far _loadds command_ready(void)
 {
     p08_P08_COMMAND far *cmd;
@@ -5576,13 +5255,11 @@ int far _loadds command_ready(void)
     return 0;
 }
 
-/*
- * Handle the disarm command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "disarm". */
 int far _loadds command_disarm(void)
 {
     if (sameas((*(p08_current__p08 *)&wld_current_player)->at113, ((char far *)MK_FP(_DS,(*(text_hand_1b0b__p08 *)&text_hand_1b0b))))) {
@@ -5597,9 +5274,6 @@ int far _loadds command_disarm(void)
     return 0;
 }
 
-/*
- * Handle the wear command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -5608,6 +5282,7 @@ int far _loadds command_disarm(void)
 #pragma option -Ob
 #pragma option -Z-
 #pragma option -Og -Oe
+/* Handle the player command "wear". */
 int far _loadds command_wear(void)
 {
     p08_P08_COMMAND far *cmd;
@@ -5636,13 +5311,11 @@ int far _loadds command_wear(void)
     return 0;
 }
 
-/*
- * Handle the remove command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "remove". */
 int far _loadds command_remove(void)
 {
     if (sameas((*(p08_current__p08 *)&wld_current_player)->at127,((char far *)MK_FP(_DS,(*(text_clothes_1b11__p08 *)&text_clothes_1b11))))) {
@@ -5657,9 +5330,6 @@ int far _loadds command_remove(void)
     return 0;
 }
 
-/*
- * Handle the conjure command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -5671,6 +5341,7 @@ int far _loadds command_remove(void)
 #pragma option -O
 #pragma option -Ob
 #pragma option -Z-
+/* Handle the player command "conjure". */
 int far _loadds command_conjure(void)
 {
     int i;
@@ -5689,13 +5360,11 @@ int far _loadds command_conjure(void)
     outprf(usrnum);return 0;
 }
 
-/*
- * Handle the destroy command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Announce "destroy" to the room and send the actor a separate reply. */
 void far _loadds command_destroy(void)
 {
     if((*(find_location_monster__p08 *)find_location_monster)((*(p08_current__p08 *)&wld_current_player)->at5e,margv[1])) {
@@ -5705,13 +5374,11 @@ void far _loadds command_destroy(void)
     } else {prfmsg(TMINH);outprf(usrnum);}
 }
 
-/*
- * Handle the make command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "make". */
 int far _loadds command_make(void)
 {
     int value,valid;
@@ -5726,13 +5393,11 @@ int far _loadds command_make(void)
     return 0;
 }
 
-/*
- * Handle the god command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "god". */
 int far _loadds command_god(void)
 {
     (*(shift_command_left__p08 *)shift_command_left)();
@@ -5741,39 +5406,33 @@ int far _loadds command_god(void)
     (*(broadcast_online_players__p08 *)broadcast_online_players)(); return 0;
 }
 
-/*
- * Handle the quake command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "quake". */
 int far _loadds command_quake(void)
 {
     prfmsg(QUAKE); outprf(usrnum);
     prfmsg(EARTHQ); (*(broadcast_online_players__p08 *)broadcast_online_players)(); return 0;
 }
 
-/*
- * Handle the broadcast command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "broadcast". */
 int far _loadds command_broadcast(void)
 {
     (*(shift_command_left__p08 *)shift_command_left)(); prfmsg(BCAST1); outprf(usrnum);
     prfmsg(BCAST2, margv[1]); (*(broadcast_online_players__p08 *)broadcast_online_players)(); return 0;
 }
 
-/*
- * Handle the fairy command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "fairy". */
 int far _loadds command_fairy(void)
 {
     if(((*(p08_other__p08 *)&wld_target_player)=(*(find_online_player__p08 *)find_online_player)(margv[1]))!=0) {
@@ -5783,13 +5442,11 @@ int far _loadds command_fairy(void)
     outprf(usrnum);return 0;
 }
 
-/*
- * Handle the bless command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "bless". */
 int far _loadds command_bless(void)
 {
     if(((*(p08_other__p08 *)&wld_target_player)=(*(find_online_player__p08 *)find_online_player)(margv[1]))!=0) {
@@ -5800,13 +5457,11 @@ int far _loadds command_bless(void)
     return 0;
 }
 
-/*
- * Handle the vision command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "vision". */
 int far _loadds command_vision(void)
 {
     if(((*(p08_other__p08 *)&wld_target_player)=(*(find_online_player__p08 *)find_online_player)(margv[1]))!=0) {
@@ -5816,22 +5471,18 @@ int far _loadds command_vision(void)
     outprf(usrnum);return 0;
 }
 
-/*
- * Allow default action.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Allow default action. */
 int far _loadds allow_default_action(void) { return 1; }
 
-/*
- * Is interaction verb.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Test whether the verb describes an interaction. */
 int far _loadds is_interaction_verb(void)
 {
     if(sameas(margv[0],((char far *)MK_FP(_DS,(*(text_look_1db3__p08 *)&text_look_1db3)))) ||
@@ -5841,9 +5492,6 @@ int far _loadds is_interaction_verb(void)
     else return 0;
 }
 
-/*
- * Handle player interaction.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -5855,6 +5503,7 @@ int far _loadds is_interaction_verb(void)
 #pragma option -O
 #pragma option -Ob
 #pragma option -Z-
+/* Handle player interaction. */
 int far _loadds handle_player_interaction(void)
 {
     if(sameas(margv[0],((char far *)MK_FP(_DS,(*(text_think_1fb1__p08 *)&text_think_1fb1)))) &&
@@ -5892,13 +5541,11 @@ int far _loadds handle_player_interaction(void)
     return 1;
 }
 
-/*
- * Handle the rub command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "rub". */
 int far _loadds command_rub(void)
 {
     p08_P08_COMMAND far *cmd;
@@ -5915,13 +5562,11 @@ int far _loadds command_rub(void)
     return 0;
 }
 
-/*
- * Handle the concentrate command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "concentrate". */
 int far _loadds command_concentrate(void)
 {
     p08_P08_COMMAND far *cmd;
@@ -5937,13 +5582,11 @@ int far _loadds command_concentrate(void)
     return 0;
 }
 
-/*
- * Handle the aim command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "aim". */
 int far _loadds command_aim(void)
 {
     p08_P08_COMMAND far *cmd;
@@ -5960,13 +5603,11 @@ int far _loadds command_aim(void)
     return 0;
 }
 
-/*
- * Run the ruby ring encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Use the ruby ring and report the change in visibility. */
 int far _loadds visit_ruby_ring(void)
 {
     if((*(p08_current__p08 *)&wld_current_player)->at68>0) {
@@ -5982,13 +5623,11 @@ int far _loadds visit_ruby_ring(void)
     return 0;
 }
 
-/*
- * Handle the hide command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "hide". */
 int far _loadds command_hide(void)
 {
     if((*(p08_current__p08 *)&wld_current_player)->at101==2 || (*(p08_current__p08 *)&wld_current_player)->at101==6) {
@@ -6004,13 +5643,11 @@ int far _loadds command_hide(void)
     return 0;
 }
 
-/*
- * Handle the unhide command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Ob
+/* Handle the player command "unhide". */
 int far _loadds command_unhide(void)
 {
     if ((*(p08_current__p08 *)&wld_current_player)->at68 > 0) {
@@ -6020,48 +5657,40 @@ int far _loadds command_unhide(void)
     outprf(usrnum); return 0;
 }
 
-/*
- * Activate amulet first effect.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Activate amulet first effect. */
 int far _loadds activate_amulet_first_effect(void) {
  if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(LIG1); outprf(usrnum); prfmsg(LIG2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else { prfmsg(UGTALP); outprf(usrnum); prfmsg(OGTALP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c=60; (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x80L; } return 0;
 }
 
-/*
- * Handle the uneektu command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Announce "uneektu" to the room and send the actor a separate reply. */
 int far _loadds command_uneektu(void) {
  if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value101==3) { prfmsg(BALLS1); outprf(usrnum); prfmsg(BALLS2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else { prfmsg(CNTCAST); outprf(usrnum); } return 0;
 }
 
-/*
- * Run the golden ring encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Apply the effect of the golden ring. */
 int far _loadds visit_golden_ring(void) {
  prfmsg(COLRIN); outprf(usrnum); prfmsg(COLRINO,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); return 0;
 }
 
-/*
- * Run the orb encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Resolve the teleport triggered by the orb. */
 int far _loadds visit_orb(void) {
  prfmsg(ORBTLPT); outprf(usrnum);
  (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(ORB1));
@@ -6069,25 +5698,21 @@ int far _loadds visit_orb(void) {
  return 0;
 }
 
-/*
- * Activate amulet second effect.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Activate amulet second effect. */
 int far _loadds activate_amulet_second_effect(void) {
  if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(ICE1); outprf(usrnum); prfmsg(ICE2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else { prfmsg(UGTALP); outprf(usrnum); prfmsg(OGTALP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c=60; (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x40L; } return 0;
 }
 
-/*
- * Run the necklace encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Resolve the teleport triggered by the necklace. */
 int far _loadds visit_necklace(void) {
  prfmsg(PRYTLPT); outprf(usrnum);
  (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(NTEL1));
@@ -6095,14 +5720,12 @@ int far _loadds visit_necklace(void) {
  return 0;
 }
 
-/*
- * Activate wand effect.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
 #pragma option -Od -O1 -Z- -Oc -Og -Ob -2
+/* Activate wand effect. */
 int far _loadds activate_wand_effect(void) {
  if(margc<3) { prfmsg(WAND1); outprf(usrnum); prfmsg(WAND2,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)))+(0x5a))); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else if(((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player))=(*(find_visible_player__p09 *)find_visible_player)(margv_t1[2]))!=0) {
@@ -6119,13 +5742,11 @@ int far _loadds activate_wand_effect(void) {
  return 0;
 }
 
-/*
- * Activate locket effect.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Activate locket effect. */
 int far _loadds activate_locket_effect(void) {
  prfmsg(LCKTLPT); outprf(usrnum);
  (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(LOCK1));
@@ -6133,13 +5754,11 @@ int far _loadds activate_locket_effect(void) {
  return 0;
 }
 
-/*
- * Run the darken encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Apply the effect of the darken. */
 int far _loadds visit_darken(void) {
  prfmsg(TELESTF); outprf(usrnum);
  (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(STAFF1));
@@ -6147,13 +5766,11 @@ int far _loadds visit_darken(void) {
  return 0;
 }
 
-/*
- * Activate medallion effect.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Activate medallion effect. */
 int far _loadds activate_medallion_effect(void) {
  if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(MEDAL1); outprf(usrnum); prfmsg(MEDAL2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else { prfmsg(UGTMDP); outprf(usrnum); prfmsg(OGTMDP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
@@ -6163,13 +5780,11 @@ int far _loadds activate_medallion_effect(void) {
  } return 0;
 }
 
-/*
- * Activate darken effect.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Activate darken effect. */
 int far _loadds activate_darken_effect(void) {
  if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(THKSTF1); outprf(usrnum); prfmsg(THKSTF2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else { prfmsg(UGTSTP); outprf(usrnum); prfmsg(OGTSTP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
@@ -6184,13 +5799,11 @@ int far _loadds activate_darken_effect(void) {
  } return 0;
 }
 
-/*
- * Activate pendant effect.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Activate pendant effect. */
 int far _loadds activate_pendant_effect(void) {
  if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(PEND1); outprf(usrnum); prfmsg(PEND2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else { prfmsg(PENSEY); outprf(usrnum); prfmsg(PENSEO,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
@@ -6199,13 +5812,11 @@ int far _loadds activate_pendant_effect(void) {
  } return 0;
 }
 
-/*
- * Run the charm encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Apply the effect of the charm. */
 int far _loadds visit_charm(void) {
  if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(CHARM1); outprf(usrnum); prfmsg(CHARM2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else { prfmsg(UGTCHP); outprf(usrnum); prfmsg(OGTCHP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
@@ -6215,13 +5826,11 @@ int far _loadds visit_charm(void) {
  } return 0;
 }
 
-/*
- * Run the darkenrod encounter.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Apply the effect of the darkenrod. */
 int far _loadds visit_darkenrod(void) {
  prfmsg(TELEROD); outprf(usrnum);
  (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(RODRUB1));
@@ -6229,13 +5838,11 @@ int far _loadds visit_darkenrod(void) {
  return 0;
 }
 
-/*
- * Activate darkenrod effect.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Activate darkenrod effect. */
 int far _loadds activate_darkenrod_effect(void) {
  if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(THKROD1); outprf(usrnum); prfmsg(THKROD2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else { prfmsg(UGTRDP); outprf(usrnum); prfmsg(OGTRDP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
@@ -6245,14 +5852,12 @@ int far _loadds activate_darkenrod_effect(void) {
  } return 0;
 }
 
-/*
- * Advance world tick.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
 #pragma option -Od -O1 -Z- -Oc -Og -Ob -2
+/* Advance the game clock and process timed player effects. */
 void far _loadds advance_world_tick(void) {
  int i, room, damage;
  setmbk(*(void far * near *)&(*(wld_message_catalog__p09 *)&wld_message_catalog));
@@ -6336,31 +5941,25 @@ void far _loadds advance_world_tick(void) {
  rtkick(10,advance_world_tick);
 }
 
-/*
- * Adjust player tick health.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Set the delay before the player can act again. */
 void far _loadds adjust_player_tick_health(int value) { (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value66=value; }
 
-/*
- * Announce player tick event.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Notify the room that the player cannot cast yet. */
 void far _loadds announce_player_tick_event(void) { prfmsg(NOCAST,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(NOPOWR); outprf(usrnum); }
 
-/*
- * Handle the direction command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Relay the spoken phrase to the room and nearby listeners. */
 int far _loadds command_direction(void) {
  if(margc==1) { prfmsg(UNSURE,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x497); }
  else if(pfnlvl>=2) { prfmsg(SHADES,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x498); }
@@ -6368,13 +5967,11 @@ int far _loadds command_direction(void) {
  return 0;
 }
 
-/*
- * Handle the whisper command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Send a private phrase to a visible player in the room. */
 int far _loadds command_whisper(void) {
  if(margc<3) { prfmsg(LKSTRA,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(WHISPER); outprf(usrnum); }
  else if(pfnlvl>=2) { prfmsg(BNASTY,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x49a); }
@@ -6385,13 +5982,11 @@ int far _loadds command_whisper(void) {
  return 0;
 }
 
-/*
- * Handle the bellow command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Capitalize the shouted phrase and relay it to nearby rooms. */
 int far _loadds command_bellow(void) {
  unsigned char far *p;
  if(margc==1) { prfmsg(SINGLD,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,margv_t1[0]); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(SINGNR,margv_t1[0]); (*(reset_location_vis_02_d26a_p09 *)reset_location_visit_search)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x49b); }
@@ -6401,13 +5996,11 @@ int far _loadds command_bellow(void) {
  } return 0;
 }
 
-/*
- * Handle the amble command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
+/* Handle the player command "amble". */
 int far _loadds command_amble(void) {
  if(margc<2) { (*(send_catalog_message__p09 *)send_catalog_message)(0x49d); prfmsg(DAYDRM,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else if(sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_empty_1b5d__p09 *)&text_empty_1b5d)))) || sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_north_1fea__p09 *)&text_north_1fea))))) (*(command_empty_bea9__p09 *)command_empty_bea9)();
@@ -6420,14 +6013,12 @@ int far _loadds command_amble(void) {
  return 0;
 }
 
-/*
- * Handle the ass command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Handle the player command "ass". */
 int far _loadds command_ass(void)
 {
     (*(send_catalog_message__p10 *)send_catalog_message)(1183);
@@ -6436,45 +6027,39 @@ int far _loadds command_ass(void)
     return 0;
 }
 
-/*
- * Handle the charm command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Send the actor and observer messages for "charm". */
 int far _loadds command_charm(void)
 {
     perform_social_action((*(w10_s2008__p10 *)&text_is_looking_wishful_2008),(*(w10_s2024__p10 *)&text_sure_the_is_enjoy_03_2024),(*(w10_s2048__p10 *)&text_sure_your_is_enjo_03_2048),(*(w10_s206d__p10 *)&text_now_isn_that_cute_206d),(*(w10_s2087__p10 *)&text_is_longing_for_fr_03_2087));
     return 0;
 }
 
-/*
- * Handle the abuse command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Send the actor and observer messages for "abuse". */
 int far _loadds command_abuse(void)
 {
     perform_social_action((*(w10_s20a8__p10 *)&text_has_nasty_look_20a8),(*(w10_s20c2__p10 *)&text_why_what_did_the_03_20c2),(*(w10_s20e6__p10 *)&text_little_weird_no_20e6),(*(w10_s20fe__p10 *)&text_now_why_would_you_03_20fe),(*(w10_s2125__p10 *)&text_is_savagely_looki_03_2125));
     return 0;
 }
 
-/*
- * Perform social action.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Select the responses for the actor, target and other observers. */
 int far _loadds perform_social_action(char far *a,char far *b,char far *c,char far *d,char far *e)
 {
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     (*(strip_command_articles__p10 *)strip_command_articles)();
     (*(strip_command_prep_02_e60d_p10 *)strip_command_prepositions)();
     if (margc == 1) {
@@ -6529,14 +6114,12 @@ int far _loadds perform_social_action(char far *a,char far *b,char far *c,char f
     return 0;
 }
 
-/*
- * Handle the give command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Handle the player command "give". */
 int far _loadds command_give(void)
 {
     (*(strip_command_articles__p10 *)strip_command_articles)();
@@ -6552,17 +6135,15 @@ int far _loadds command_give(void)
     return 0;
 }
 
-/*
- * Give inventory item.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Transfer a carried item to the named recipient if allowed. */
 int far _loadds give_inventory_item(char far *person,char far *thing)
 {
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     char far * far *other;
     int i;
     int allowed;
@@ -6635,14 +6216,12 @@ int far _loadds give_inventory_item(char far *person,char far *thing)
     return 0;
 }
 
-/*
- * Handle the get command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Handle the player command "get". */
 int far _loadds command_get(void)
 {
     (*(strip_command_articles__p10 *)strip_command_articles)();
@@ -6670,17 +6249,15 @@ int far _loadds command_get(void)
     return 0;
 }
 
-/*
- * Take player item.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Try to take an item from a visible character. */
 int far _loadds take_player_item(char far *person,char far *thing)
 {
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     if (((*(w10_target__p10 *)&wld_target_player) = (*(find_visible_player__p10 *)find_visible_player)(person)) == 0) {
         (*(prfmsg__p10 *)prfmsg)(1096,(*(capitalize_command_text__p10 *)capitalize_command_text)(person));
         (*(outprf__p10 *)outprf)(usrnum);
@@ -6740,17 +6317,15 @@ int far _loadds take_player_item(char far *person,char far *thing)
     return 0;
 }
 
-/*
- * Take location item.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Try to move a matching item from the room into the pack. */
 int far _loadds take_location_item(char far *s)
 {
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     if ((item = (*(find_location_item__p10 *)find_location_item)((*(w10_current__p10 *)&wld_current_player)->room,s)) == 0) {
         (*(send_catalog_message__p10 *)send_catalog_message)(1195);
         (*(prfmsg__p10 *)prfmsg)(0x47b,(*(w10_current__p10 *)&wld_current_player)->name);
@@ -6767,14 +6342,12 @@ int far _loadds take_location_item(char far *s)
     return 0;
 }
 
-/*
- * Handle the empty command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Try to move the player north through the corresponding exit. */
 int far _loadds command_empty_bea9(void)
 {
     if ((*(w10_current__p10 *)&wld_current_player)->room->slot[0] > 0x7fffU) {
@@ -6793,14 +6366,12 @@ int far _loadds command_empty_bea9(void)
     return 0;
 }
 
-/*
- * Handle the empty command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Try to move the player south through the corresponding exit. */
 int far _loadds command_empty_bf89(void)
 {
     if ((*(w10_current__p10 *)&wld_current_player)->room->slot[1] > 0x7fffU) {
@@ -6819,14 +6390,12 @@ int far _loadds command_empty_bf89(void)
     return 0;
 }
 
-/*
- * Handle the empty command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Try to move the player east through the corresponding exit. */
 int far _loadds command_empty_c069(void)
 {
     if ((*(w10_current__p10 *)&wld_current_player)->room->slot[2] > 0x7fffU) {
@@ -6845,14 +6414,12 @@ int far _loadds command_empty_c069(void)
     return 0;
 }
 
-/*
- * Handle the empty command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Try to move the player west through the corresponding exit. */
 int far _loadds command_empty_c149(void)
 {
     if ((*(w10_current__p10 *)&wld_current_player)->room->slot[3] > 0x7fffU) {
@@ -6871,14 +6438,12 @@ int far _loadds command_empty_c149(void)
     return 0;
 }
 
-/*
- * Handle the empty command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Try to move the player up through the corresponding exit. */
 int far _loadds command_empty_c229(void)
 {
     if ((*(w10_current__p10 *)&wld_current_player)->room->slot[4] > 0x7fffU) {
@@ -6897,14 +6462,12 @@ int far _loadds command_empty_c229(void)
     return 0;
 }
 
-/*
- * Handle the empty command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Try to move the player down through the corresponding exit. */
 int far _loadds command_empty(void)
 {
     if ((*(w10_current__p10 *)&wld_current_player)->room->slot[5] > 0x7fffU) {
@@ -6923,18 +6486,16 @@ int far _loadds command_empty(void)
     return 0;
 }
 
-/*
- * Handle the examine command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Handle the player command "examine". */
 int far _loadds command_examine(void)
 {
     register int hp,slot,i;
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     p10_W10Creature far *creature;
     char text[20];
     (*(strip_command_articles__p10 *)strip_command_articles)();
@@ -7017,14 +6578,12 @@ int far _loadds command_examine(void)
     return 0;
 }
 
-/*
- * Handle the push command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Handle the player command "push". */
 int far _loadds command_push(void)
 {
     (*(strip_command_prep_02_e60d_p10 *)strip_command_prepositions)();
@@ -7057,14 +6616,12 @@ int far _loadds command_push(void)
     return 0;
 }
 
-/*
- * Transport target player.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Move the selected character to the destination room. */
 int far _loadds transport_target_player(char far *a,char far *b,p10_W10Item far *item,unsigned v)
 {
     if (item == &(*(w10_items__p10 *)&rooms_in_forest_c1fe)[255] || v > 30000U) return 0;
@@ -7077,17 +6634,15 @@ int far _loadds transport_target_player(char far *a,char far *b,p10_W10Item far 
     return 1;
 }
 
-/*
- * Handle the drop command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Handle the player command "drop". */
 int far _loadds command_drop(void)
 {
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     int i;
     int allowed;
     (*(strip_command_articles__p10 *)strip_command_articles)();
@@ -7138,14 +6693,12 @@ int far _loadds command_drop(void)
     return 0;
 }
 
-/*
- * Handle the wink command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Handle the player command "wink". */
 int far _loadds command_wink(void)
 {
     (*(strip_command_prep_02_e60d_p10 *)strip_command_prepositions)();
@@ -7169,14 +6722,12 @@ int far _loadds command_wink(void)
     return 0;
 }
 
-/*
- * Handle the glare command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Handle the player command "glare". */
 int far _loadds command_glare(void)
 {
     (*(strip_command_prep_02_e60d_p10 *)strip_command_prepositions)();
@@ -7199,14 +6750,12 @@ int far _loadds command_glare(void)
     return 0;
 }
 
-/*
- * Broadcast current location.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe
 #pragma option -Og
+/* Flush the message to everyone in the room except the actor. */
 void far _loadds broadcast_current_location(void)
 {
     p10_W10Actor far *p;
@@ -7216,12 +6765,10 @@ void far _loadds broadcast_current_location(void)
     (*(clrprf__p10 *)clrprf)();
 }
 
-/*
- * Broadcast location mask.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Send to other occupants whose flags match the audience mask. */
 void far _loadds broadcast_location_mask(p11_R far *r, long mask) {
  p11_R far *p;
  for (p=r->location->head; p; p=p->next)
@@ -7229,12 +6776,10 @@ void far _loadds broadcast_location_mask(p11_R far *r, long mask) {
  clrprf();
 }
 
-/*
- * Broadcast except player.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Exclude both the actor and the named player from the room message. */
 void far _loadds broadcast_except_player(p11_R far *r) {
  p11_R far *p;
  for(p=(*(current_record__p11 *)&wld_current_player)->location->head;p;p=p->next)
@@ -7242,46 +6787,38 @@ void far _loadds broadcast_except_player(p11_R far *r) {
  clrprf();
 }
 
-/*
- * Broadcast location.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Send the output buffer to every occupant and clear it. */
 void far _loadds broadcast_location(p11_L far *l) {
  p11_R far *p;
  for(p=l->head;p;p=p->next) outprf(p->terminal);
  clrprf();
 }
 
-/*
- * Broadcast online players.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Send the output buffer to every active player and clear it. */
 void far _loadds broadcast_online_players(void) {
  int i; p11_R far *p;
  for(i=0,p=(*(record_base__p11 *)&wld_online_players);i<nterms;i++,p++) if(p->flags&2) outprf(p->terminal);
  clrprf();
 }
 
-/*
- * Reset location visit search.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Start a nearby broadcast with the actor's room already visited. */
 void far _loadds reset_location_visit_search(void) {
  (*(seen_count__p11 *)&wld_world_tick_counter)=1; (*(seen_records__p11 *)&wld_location_storage_1a81)[0]=(*(current_record__p11 *)&wld_current_player)->location; close_location_exits((*(current_record__p11 *)&wld_current_player)->location);
 }
 
-/*
- * Open current location exits.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Extend the broadcast search through adjacent rooms. */
 void far _loadds open_current_location_exits(void) {
  close_location_exits(&(*(locations__p11 *)&rooms_in_forest_c1fe)[(*(current_record__p11 *)&wld_current_player)->location->exits[0]]);
  close_location_exits(&(*(locations__p11 *)&rooms_in_forest_c1fe)[(*(current_record__p11 *)&wld_current_player)->location->exits[1]]);
@@ -7289,12 +6826,10 @@ void far _loadds open_current_location_exits(void) {
  close_location_exits(&(*(locations__p11 *)&rooms_in_forest_c1fe)[(*(current_record__p11 *)&wld_current_player)->location->exits[3]]);
 }
 
-/*
- * Close location exits.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Visit the exits of a room unless it is the unused room slot. */
 void far _loadds close_location_exits(p11_L far *l) {
  if(l!=&(*(locations__p11 *)&rooms_in_forest_c1fe)[255]) {
   find_visited_location(&(*(locations__p11 *)&rooms_in_forest_c1fe)[l->exits[0]],l->exits[0]);
@@ -7304,13 +6839,11 @@ void far _loadds close_location_exits(p11_L far *l) {
  }
 }
 
-/*
- * Find visited location.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
+/* Record a valid unseen room and broadcast to it once. */
 int far _loadds find_visited_location(p11_L far *l,unsigned n) {
  int i; p11_L far * far *p;
  if(l!=&(*(locations__p11 *)&rooms_in_forest_c1fe)[255] && n<=30000) {
@@ -7321,14 +6854,12 @@ int far _loadds find_visited_location(p11_L far *l,unsigned n) {
  return 0;
 }
 
-/*
- * Player visibility mask.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* Translate character flags into the mask observers must match. */
 long far _loadds player_visibility_mask(long flags) {
  long mask;
  if(flags&0x800L) mask=0L;
@@ -7338,14 +6869,12 @@ long far _loadds player_visibility_mask(long flags) {
  return mask;
 }
 
-/*
- * Remove player from location.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* Unlink the character from the room and announce the departure. */
 void far _loadds remove_player_from_location(p11_R far *r, char far *s) {
  p11_R far * far *p;
  prf((*(str_0x220c__p11 *)&text_has_just_220c),r->name,s);
@@ -7354,14 +6883,12 @@ void far _loadds remove_player_from_location(p11_R far *r, char far *s) {
  *p=r->next;
 }
 
-/*
- * Move player to location.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* Link the character into the destination and announce arrival. */
 void far _loadds move_player_to_location(p11_R far *r,p11_L far *l,char far *s) {
  int i,j;
  r->next=l->head;l->head=r;r->location=l;
@@ -7383,14 +6910,12 @@ void far _loadds move_player_to_location(p11_R far *r,p11_L far *l,char far *s) 
  outprf(r->terminal);
 }
 
-/*
- * Display location exits.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* List the available directions out of the current room. */
 void far _loadds display_location_exits(void) {
  prfmsg(EXITS);
  if((*(current_record__p11 *)&wld_current_player)->location->exits[0]!=255) prf((*(str_0x2221__p11 *)&text_empty_2221));
@@ -7402,14 +6927,12 @@ void far _loadds display_location_exits(void) {
  prf((*(str_0x2022__p11 *)&text_empty_2022));
 }
 
-/*
- * Display location players.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* List other characters visible to the observer. */
 void far _loadds display_location_players(p11_R far *r) {
  unsigned char far *p; char text[16]; int i,n;
  if(r->mask&8L) {
@@ -7428,40 +6951,34 @@ void far _loadds display_location_players(p11_R far *r) {
  }
 }
 
-/*
- * Get item name.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* Look up the item by index and prepend its indefinite article. */
 char far * far _loadds get_item_name(int n) {
  return format_indefinite_item_name(&(*(item_names__p11 *)&wld_item_catalog)[n]);
 }
 
-/*
- * Handle the empty command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* Show the items the player is carrying. */
 int far _loadds command_empty_da68(void) {
  prfmsg(INVPRT1);display_inventory((*(current_record__p11 *)&wld_current_player));outprf(usrnum);
  if((*(current_record__p11 *)&wld_current_player)->flags&2) { prfmsg(INVPRT2,(char far *)(*(current_record__p11 *)&wld_current_player)+0x32,(char far *)(*(current_record__p11 *)&wld_current_player)+0x5a);broadcast_location_mask((*(current_record__p11 *)&wld_current_player),16L); }
  return 0;
 }
 
-/*
- * Display inventory.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* List the items carried by the selected character. */
 void far _loadds display_inventory(p11_R far *r) {
  p11_L far * far *p; int n,last; int i;
  p=r->inventory;
@@ -7474,27 +6991,23 @@ void far _loadds display_inventory(p11_R far *r) {
  }
 }
 
-/*
- * Format indefinite item name.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* Format an item name with its indefinite article. */
 char far * far _loadds format_indefinite_item_name(void far *v) {
  if((*(unsigned far *)((char far *)((p11_L far *)v)+0x12))&16) strcpy((*(str_0x3d__p11 *)&wld_indefinite_item_na_03_003d),(*(str_0x225c__p11 *)&text_an_225c)); else strcpy((*(str_0x3d__p11 *)&wld_indefinite_item_na_03_003d),(*(str_0x2260__p11 *)&text_empty_2260));
  strcat((*(str_0x3d__p11 *)&wld_indefinite_item_na_03_003d),((p11_L far *)v)->name); return (*(str_0x3d__p11 *)&wld_indefinite_item_na_03_003d);
 }
 
-/*
- * Format indefinite text.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* Choose "a" or "an" from the first letter and build the phrase. */
 char far * far _loadds format_indefinite_text(char far *s) {
  switch(tolower(*(unsigned char far *)s)) {
  case 'a': case 'e': case 'i': case 'o': case 'u': strcpy((*(str_0x5b__p11 *)&wld_indefinite_text_buffer),(*(str_0x225c__p11 *)&text_an_225c));break;
@@ -7503,14 +7016,12 @@ char far * far _loadds format_indefinite_text(char far *s) {
  strcat((*(str_0x5b__p11 *)&wld_indefinite_text_buffer),s);return (*(str_0x5b__p11 *)&wld_indefinite_text_buffer);
 }
 
-/*
- * Display location items.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
+/* List the items lying in the character's room. */
 void far _loadds display_location_items(p11_R far *r) {
  int n,i;
  if(r->mask&16L) {
@@ -7525,15 +7036,13 @@ void far _loadds display_location_items(p11_R far *r) {
  }
 }
 
-/*
- * Display location monsters.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
 #pragma option -Ob
+/* List the monsters in the character's room. */
 void far _loadds display_location_monsters(p11_R far *r) {
  unsigned char far *p; int i,n;
  p=r->location->skills;n=r->location->skill_count;
@@ -7545,9 +7054,6 @@ void far _loadds display_location_monsters(p11_R far *r) {
  }
 }
 
-/*
- * Get monster name.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -7555,13 +7061,11 @@ void far _loadds display_location_monsters(p11_R far *r) {
 #pragma option -O-bel
 #pragma option -Ob
 #pragma option -O-b
+/* Look up the display name for a monster type. */
 char far * far _loadds get_monster_name(int n) {
  return format_possessive_item_name(&(*(skill_names__p11 *)&wld_monster_catalog_header)[n]);
 }
 
-/*
- * Format possessive item name.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -7569,13 +7073,11 @@ char far * far _loadds get_monster_name(int n) {
 #pragma option -O-bel
 #pragma option -Ob
 #pragma option -O-b
+/* Build the possessive form of an item name. */
 char far * far _loadds format_possessive_item_name(void far *v) {
  strcpy((*(str_0x83__p11 *)&wld_possessive_item_na_03_0083),(*(str_0x2260__p11 *)&text_empty_2260));strcat((*(str_0x83__p11 *)&wld_possessive_item_na_03_0083),((p11_L far *)v)->name);return (*(str_0x83__p11 *)&wld_possessive_item_na_03_0083);
 }
 
-/*
- * Count visible players.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -7583,6 +7085,7 @@ char far * far _loadds format_possessive_item_name(void far *v) {
 #pragma option -O-bel
 #pragma option -Ob
 #pragma option -O-b
+/* Count occupants visible to the selected character. */
 int far _loadds count_visible_players(p11_R far *r) {
  p11_R far *p; int n;
  p=r->location->head;
@@ -7590,18 +7093,14 @@ int far _loadds count_visible_players(p11_R far *r) {
  return n;
 }
 
-/*
- * Reset player iteration.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
+/* Start scanning at the head of the room's occupant list. */
 void far _loadds reset_player_iteration(p12_R far *r) { (*(p12_R far * near *)&(*(wld_player_iterati_03_1a7d_p12 *)&wld_player_iteration_cursor))=r->location->head; }
 
-/*
- * Next visible player.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
+/* Advance to the next visible player. */
 p12_R far * far _loadds next_visible_player(p12_R far *r) {
  p12_R far *p;
  while((*(p12_R far * near *)&(*(wld_player_iterati_03_1a7d_p12 *)&wld_player_iteration_cursor))) {
@@ -7611,40 +7110,32 @@ p12_R far * far _loadds next_visible_player(p12_R far *r) {
  return 0;
 }
 
-/*
- * Count location players.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
+/* Count characters linked to the room. */
 int far _loadds count_location_players(p12_L far *l) {
  p12_R far *p; int n;
  p=l->head; for(n=0;p;n++) p=p->next;
  return n;
 }
 
-/*
- * Shift command left.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Restore spaces between words after the command verb. */
 void far _loadds shift_command_left(void) { int i; for(i=1;i<margc-1;i++) *margn[i]=' '; }
 
-/*
- * Shift command right.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
+/* Restore spaces in the trailing phrase starting at argument three. */
 void far _loadds shift_command_right(void) { int i; for(i=3;i<margc-1;i++) *margn[i]=' '; }
 
-/*
- * Find inventory item.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Take the matching item out of the pack and fill its slot from the end. */
 p12_L far * far _loadds find_inventory_item(p12_R far *r,char far *s) {
  register int i,n; p12_L far * far *p; p12_L far *found; int last;
  i=0; p=r->inventory;
@@ -7655,13 +7146,11 @@ p12_L far * far _loadds find_inventory_item(p12_R far *r,char far *s) {
  return 0;
 }
 
-/*
- * Find location item.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Take a matching room item and close the gap with the last entry. */
 p12_Item far * far _loadds find_location_item(p12_L far *l,char far *s) {
  register int i,n; unsigned char far *p; p12_Item far *found;
  i=0; p=l->items;
@@ -7672,13 +7161,11 @@ p12_Item far * far _loadds find_location_item(p12_L far *l,char far *s) {
  return 0;
 }
 
-/*
- * Find and remove location monster.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Remove a named monster and compact the two parallel slot arrays. */
 p12_Skill far * far _loadds find_and_remove_locati_02_e167(p12_L far *l,char far *s) {
  register int i,n; unsigned char far *p; p12_Skill far *found; int last;
  i=0; p=l->skills;
@@ -7690,50 +7177,42 @@ p12_Skill far * far _loadds find_and_remove_locati_02_e167(p12_L far *l,char far
  return 0;
 }
 
-/*
- * Remove inventory item.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Append an item to the pack unless all twelve slots are occupied. */
 int far _loadds remove_inventory_item(p12_R far *r,p12_L far *l) {
  if(r->count>=12) return 0;
  r->inventory[r->count++]=l; return 1;
 }
 
-/*
- * Remove location item.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Append the catalog index to the room's twelve item slots. */
 int far _loadds remove_location_item(p12_L far *l,p12_Item far *p) {
  if(l->count>=12) return 0;
  l->items[l->count++]=p-(*(item_names__p12 *)&wld_item_catalog); return 1;
 }
 
-/*
- * Remove location monster.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Append a monster ID and its associated value if a slot is free. */
 int far _loadds remove_location_monster(p12_L far *l,int id,int value) {
  if(l->skill_count>=6) return 0;
  l->skills[l->skill_count++]=id;
  (*(p12_R far * near *)&(*(wld_current_player__p12 *)&wld_current_player))->location->exits[(*(p12_R far * near *)&(*(wld_current_player__p12 *)&wld_current_player))->location->skill_count-1]=value; return 1;
 }
 
-/*
- * Select target player.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Look in the pack and then the room, putting the matched item back. */
 void far * far _loadds select_target_player(char far *s) {
  void far *p;
  if((p=find_inventory_item((*(p12_R far * near *)&(*(wld_current_player__p12 *)&wld_current_player)),s))==0) {
@@ -7743,13 +7222,11 @@ void far * far _loadds select_target_player(char far *s) {
  return p;
 }
 
-/*
- * Find visible player.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Match a name against visible occupants of the current room. */
 p12_R far * far _loadds find_visible_player(char far *s) {
  p12_R far *p;
  for(p=(*(p12_R far * near *)&(*(wld_current_player__p12 *)&wld_current_player))->location->head;p;p=p->next)
@@ -7757,13 +7234,11 @@ p12_R far * far _loadds find_visible_player(char far *s) {
  return 0;
 }
 
-/*
- * Find location monster.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Look up a named monster without removing it from the room. */
 p12_Skill far * far _loadds find_location_monster(p12_L far *l,char far *s) {
  register int i,n; unsigned char far *p; p12_Skill far *found;
  i=0; p=l->skills;
@@ -7772,27 +7247,23 @@ p12_Skill far * far _loadds find_location_monster(p12_L far *l,char far *s) {
  return 0;
 }
 
-/*
- * Find online player.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
+/* Find an active player by exact name across all terminals. */
 p12_R far * far _loadds find_online_player(char far *s) {
  int i=0; p12_R far *p=(*(p12_R far * near *)&(*(wld_online_players__p12 *)&wld_online_players));
  for(;i<nterms;i++,p++) if((p->flags&2) && sameas(s,(char far *)p)) return p;
  return 0;
 }
 
-/*
- * Strip command articles.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
+/* Remove articles and compact the parsed argument list. */
 void far _loadds strip_command_articles(void) {
  int i;
  for(i=0;i<margc-1;i++) if(sameas(margv[i],(*(str_0x2263__p12 *)&text_the_2263)) || sameas(margv[i],(*(str_0x1b24__p12 *)&text_empty_1b24)) || sameas(margv[i],(*(str_0x1b5c__p12 *)&text_empty_1b5c))) {
@@ -7802,14 +7273,12 @@ void far _loadds strip_command_articles(void) {
  }
 }
 
-/*
- * Strip command prepositions.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
+/* Remove prepositions and compact the parsed argument list. */
 void far _loadds strip_command_prepositions(void) {
  int i;
  for(i=0;i<margc-1;i++) if(sameas(margv[i],(*(str_0x1b01__p12 *)&text_at_1b01)) || sameas(margv[i],(*(str_0x1d10__p12 *)&text_in_1d10)) || sameas(margv[i],(*(str_0x2174__p12 *)&text_to_2174)) || sameas(margv[i],(*(str_0x1e94__p12 *)&text_on_1e94)) || sameas(margv[i],(*(str_0x1ca5__p12 *)&text_of_1ca5)) || sameas(margv[i],(*(str_0x2267__p12 *)&text_under_2267)) || sameas(margv[i],(*(str_0x226d__p12 *)&text_inside_226d))) {
@@ -7819,15 +7288,13 @@ void far _loadds strip_command_prepositions(void) {
  }
 }
 
-/*
- * Capitalize command text.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
 #pragma option -k
+/* Prepare the command text for display with an initial capital. */
 char far * far _loadds capitalize_command_text(char far *s) {
  char far *p;
  *(*(str_0xa1__p12 *)&text_empty_00a1)=toupper((unsigned char)*s); p=(*(str_0xa2__p12 *)&wld_command_scratch_buffer);
@@ -7835,26 +7302,22 @@ char far * far _loadds capitalize_command_text(char far *s) {
  *p=0; return (*(str_0xa1__p12 *)&text_empty_00a1);
 }
 
-/*
- * Send catalog message.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
 #pragma option -k
+/* Send the selected catalog entry to the current caller. */
 void far _loadds send_catalog_message(int n) { btuxmt(usrnum,getmsg(n)); }
 
-/*
- * Lookup command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
 #pragma option -k
+/* Find the command table entry for the player's verb. */
 p12_Command far * far _loadds lookup_command(char far *s,p12_Command far *table,int n) {
  volatile int c; p12_Command far *lo=table,*mid,*hi=table+(n-1);
  while((unsigned)lo<=(unsigned)hi) {
@@ -7866,15 +7329,13 @@ p12_Command far * far _loadds lookup_command(char far *s,p12_Command far *table,
  return 0;
 }
 
-/*
- * Dispatch player command.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
 #pragma option -k
+/* Call the handler selected by the command table. */
 void far _loadds dispatch_player_command(void) {
  p12_Command far *cmd; char far *p;
  if(margc==0) {
@@ -7902,9 +7363,6 @@ void far _loadds dispatch_player_command(void) {
  outprf(usrnum); prfmsg(LOOKCN,(*(p12_R far * near *)&(*(wld_current_player__p12 *)&wld_current_player))->name+0x14); broadcast_current_location();
 }
 
-/*
- * Advance command random state.
- */
 #pragma option -Od -O -Z- -k
 #pragma pack()
 #pragma option -k-
@@ -7912,6 +7370,7 @@ void far _loadds dispatch_player_command(void) {
 #pragma option -k-
 #pragma option -k
 #pragma option -k-
+/* Advance the 16-bit state using the linear congruential recurrence. */
 void far _loadds advance_command_random_state(void) {
  (*(unsigned near *)&(*(wld_command_dispat_03_0df3_p12 *)&wld_command_dispatch_count))=(unsigned)((*(unsigned near *)&(*(wld_command_dispat_03_0df3_p12 *)&wld_command_dispatch_count))*0xf5abL+0x367);
 }

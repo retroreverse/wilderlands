@@ -18,10 +18,10 @@ extern WLD_RECORD_OPAQUE far *wld_03_1ae1; /* ALCMEM return, 2:006e..0072 */
 int far wld_02_32d0(int choice);
 int far wld_02_3b27(int choice);
 int far wld_02_4791(int first, int second, int third);
-extern int far margc;
+extern int far margc;  /* Number of parsed command words */
 extern int far pfnlvl;
-extern char * far margv[];
-extern int far usrnum;
+extern char * far margv[];  /* Parsed command words */
+extern int far usrnum;  /* Current host channel */
 #pragma option -k-
 /* Address-based partial record views, supported by the instruction offsets. */
 #pragma option -a-
@@ -30,23 +30,30 @@ void far wld_02_d09e(void);
 void far wld_02_d492(P09_RECORD far *,char far *);
 void far wld_02_d52a(P09_RECORD far *,char far *,char far *);
 extern P09_RECORD far * near abs_03_1add;
+/* Activate amulet first effect. */
 int far _loadds wld_02_98c3(void) {
  if((*(P09_RECORD far * near *)&abs_03_1add)->value6c>0) { prfmsg(LIG1); outprf(usrnum); prfmsg(LIG2,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); }
  else { prfmsg(UGTALP); outprf(usrnum); prfmsg(OGTALP,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); (*(P09_RECORD far * near *)&abs_03_1add)->value6c=60; (*(P09_RECORD far * near *)&abs_03_1add)->flags|=0x80L; } return 0;
 }
+/* Announce "uneektu" to the room and send the actor a separate reply. */
 int far _loadds wld_02_995d(void) {
  if((*(P09_RECORD far * near *)&abs_03_1add)->value101==3) { prfmsg(BALLS1); outprf(usrnum); prfmsg(BALLS2,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); }
  else { prfmsg(CNTCAST); outprf(usrnum); } return 0;
 }
+/* Apply the effect of the golden ring. */
 int far _loadds wld_02_99c2(void) {
  prfmsg(COLRIN); outprf(usrnum); prfmsg(COLRINO,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); return 0;
 }
+/* Activate amulet second effect. */
 int far _loadds wld_02_9a5f(void) {
  if((*(P09_RECORD far * near *)&abs_03_1add)->value6c>0) { prfmsg(ICE1); outprf(usrnum); prfmsg(ICE2,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); }
  else { prfmsg(UGTALP); outprf(usrnum); prfmsg(OGTALP,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); (*(P09_RECORD far * near *)&abs_03_1add)->value6c=60; (*(P09_RECORD far * near *)&abs_03_1add)->flags|=0x40L; } return 0;
 }
+/* Set the delay before the player can act again. */
 void far _loadds wld_02_a9b6(int value) { (*(P09_RECORD far * near *)&abs_03_1add)->value66=value; }
+/* Notify the room that the player cannot cast yet. */
 void far _loadds wld_02_a9cd(void) { prfmsg(NOCAST,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); prfmsg(NOPOWR); outprf(usrnum); }
+/* Activate medallion effect. */
 int far _loadds wld_02_9e15(void) {
  if((*(P09_RECORD far * near *)&abs_03_1add)->value6c>0) { prfmsg(MEDAL1); outprf(usrnum); prfmsg(MEDAL2,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); }
  else { prfmsg(UGTMDP); outprf(usrnum); prfmsg(OGTMDP,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e();
@@ -55,6 +62,7 @@ int far _loadds wld_02_9e15(void) {
  (*(P09_RECORD far * near *)&abs_03_1add)->flags|=0x20L;
  } return 0;
 }
+/* Activate darken effect. */
 int far _loadds wld_02_9ebf(void) {
  if((*(P09_RECORD far * near *)&abs_03_1add)->value6c>0) { prfmsg(THKSTF1); outprf(usrnum); prfmsg(THKSTF2,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); }
  else { prfmsg(UGTSTP); outprf(usrnum); prfmsg(OGTSTP,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e();
@@ -68,6 +76,7 @@ int far _loadds wld_02_9ebf(void) {
  (*(P09_RECORD far * near *)&abs_03_1add)->flags|=0x40000L;
  } return 0;
 }
+/* Activate pendant effect. */
 int far _loadds wld_02_9fbc(void) {
  if((*(P09_RECORD far * near *)&abs_03_1add)->value6c>0) { prfmsg(PEND1); outprf(usrnum); prfmsg(PEND2,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); }
  else { prfmsg(PENSEY); outprf(usrnum); prfmsg(PENSEO,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e();
@@ -75,6 +84,7 @@ int far _loadds wld_02_9fbc(void) {
  (*(P09_RECORD far * near *)&abs_03_1add)->flags|=0x2L;
  } return 0;
 }
+/* Apply the effect of the charm. */
 int far _loadds wld_02_a055(void) {
  if((*(P09_RECORD far * near *)&abs_03_1add)->value6c>0) { prfmsg(CHARM1); outprf(usrnum); prfmsg(CHARM2,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); }
  else { prfmsg(UGTCHP); outprf(usrnum); prfmsg(OGTCHP,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e();
@@ -83,6 +93,7 @@ int far _loadds wld_02_a055(void) {
  (*(P09_RECORD far * near *)&abs_03_1add)->flags|=0x80000L;
  } return 0;
 }
+/* Activate darkenrod effect. */
 int far _loadds wld_02_a15d(void) {
  if((*(P09_RECORD far * near *)&abs_03_1add)->value6c>0) { prfmsg(THKROD1); outprf(usrnum); prfmsg(THKROD2,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); }
  else { prfmsg(UGTRDP); outprf(usrnum); prfmsg(OGTRDP,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e();
@@ -92,30 +103,35 @@ int far _loadds wld_02_a15d(void) {
  } return 0;
 }
 extern char far p09_segment4;
+/* Resolve the teleport triggered by the orb. */
 int far _loadds wld_02_9a00(void) {
  prfmsg(ORBTLPT); outprf(usrnum);
  wld_02_d492((*(P09_RECORD far * near *)&abs_03_1add),getmsg(ORB1));
  wld_02_d52a((*(P09_RECORD far * near *)&abs_03_1add),((char far *)((void _seg *)&p09_segment4 + (void near *)(0x516))),getmsg(ORB2));
  return 0;
 }
+/* Resolve the teleport triggered by the necklace. */
 int far _loadds wld_02_9af8(void) {
  prfmsg(PRYTLPT); outprf(usrnum);
  wld_02_d492((*(P09_RECORD far * near *)&abs_03_1add),getmsg(NTEL1));
  wld_02_d52a((*(P09_RECORD far * near *)&abs_03_1add),((char far *)((void _seg *)&p09_segment4 + (void near *)(0x2e8))),getmsg(NTEL2));
  return 0;
 }
+/* Activate locket effect. */
 int far _loadds wld_02_9d57(void) {
  prfmsg(LCKTLPT); outprf(usrnum);
  wld_02_d492((*(P09_RECORD far * near *)&abs_03_1add),getmsg(LOCK1));
  wld_02_d52a((*(P09_RECORD far * near *)&abs_03_1add),((char far *)((void _seg *)&p09_segment4 + (void near *)(0x2d4a))),getmsg(LOCK2));
  return 0;
 }
+/* Apply the effect of the darken. */
 int far _loadds wld_02_9db6(void) {
  prfmsg(TELESTF); outprf(usrnum);
  wld_02_d492((*(P09_RECORD far * near *)&abs_03_1add),getmsg(STAFF1));
  wld_02_d52a((*(P09_RECORD far * near *)&abs_03_1add),((char far *)((void _seg *)&p09_segment4 + (void near *)(0x21e8))),getmsg(STAFF2));
  return 0;
 }
+/* Apply the effect of the darkenrod. */
 int far _loadds wld_02_a0fe(void) {
  prfmsg(TELEROD); outprf(usrnum);
  wld_02_d492((*(P09_RECORD far * near *)&abs_03_1add),getmsg(RODRUB1));
@@ -125,6 +141,7 @@ int far _loadds wld_02_a0fe(void) {
 void far wld_02_dfc1(void);
 void far wld_02_d26a(void);
 void far wld_02_e807(int);
+/* Relay the spoken phrase to the room and nearby listeners. */
 int far _loadds wld_02_aa09(void) {
  if(margc==1) { prfmsg(UNSURE,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); wld_02_e807(0x497); }
  else if(pfnlvl>=2) { prfmsg(SHADES,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); wld_02_e807(0x498); }
@@ -136,6 +153,7 @@ void far wld_02_dff0(void);
 void far wld_02_d16a(P09_RECORD far *);
 char far * far wld_02_e7ae(char far *);
 extern P09_RECORD far * near abs_03_1ad9;
+/* Send a private phrase to a visible player in the room. */
 int far _loadds wld_02_aac2(void) {
  if(margc<3) { prfmsg(LKSTRA,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); prfmsg(WHISPER); outprf(usrnum); }
  else if(pfnlvl>=2) { prfmsg(BNASTY,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); wld_02_e807(0x49a); }
@@ -145,6 +163,7 @@ int far _loadds wld_02_aac2(void) {
  } else { prfmsg(LKEXAS,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); prfmsg(SNOTHR,wld_02_e7ae(margv[2])); outprf(usrnum); }
  return 0;
 }
+/* Capitalize the shouted phrase and relay it to nearby rooms. */
 int far _loadds wld_02_ac38(void) {
  unsigned char far *p;
  if(margc==1) { prfmsg(SINGLD,(*(P09_RECORD far * near *)&abs_03_1add)->name,margv[0]); wld_02_d09e(); prfmsg(SINGNR,margv[0]); wld_02_d26a(); wld_02_e807(0x49b); }
@@ -159,18 +178,19 @@ void far wld_02_c069(void);
 void far wld_02_c149(void);
 void far wld_02_c229(void);
 void far wld_02_c309(void);
-extern char near abs_03_1b5d[];
-extern char near abs_03_1fea[];
-extern char near abs_03_1b0f[];
-extern char near abs_03_1ff0[];
-extern char near abs_03_1b41[];
-extern char near abs_03_1ff6[];
-extern char near abs_03_1b47[];
-extern char near abs_03_1ffb[];
-extern char near abs_03_1c31[];
-extern char near abs_03_2000[];
-extern char near abs_03_1bb9[];
-extern char near abs_03_2003[];
+extern char near abs_03_1b5d[];  /* Data segment 3 at +0x1B5D */
+extern char near abs_03_1fea[];  /* Data segment 3 at +0x1FEA */
+extern char near abs_03_1b0f[];  /* Data segment 3 at +0x1B0F */
+extern char near abs_03_1ff0[];  /* Data segment 3 at +0x1FF0 */
+extern char near abs_03_1b41[];  /* Data segment 3 at +0x1B41 */
+extern char near abs_03_1ff6[];  /* Data segment 3 at +0x1FF6 */
+extern char near abs_03_1b47[];  /* Data segment 3 at +0x1B47 */
+extern char near abs_03_1ffb[];  /* Data segment 3 at +0x1FFB */
+extern char near abs_03_1c31[];  /* Data segment 3 at +0x1C31 */
+extern char near abs_03_2000[];  /* Data segment 3 at +0x2000 */
+extern char near abs_03_1bb9[];  /* Data segment 3 at +0x1BB9 */
+extern char near abs_03_2003[];  /* Data segment 3 at +0x2003 */
+/* Handle the player command "amble". */
 int far _loadds wld_02_ad7d(void) {
  if(margc<2) { wld_02_e807(0x49d); prfmsg(DAYDRM,(*(P09_RECORD far * near *)&abs_03_1add)->name); wld_02_d09e(); }
  else if(sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1b5d))) || sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1fea)))) wld_02_bea9();
@@ -185,6 +205,7 @@ int far _loadds wld_02_ad7d(void) {
 /* Caller-local pure C helper copies retain BCC same-unit far calls.
  * Their mapped targets are outside this shard and are not counted below. */
 int far wld_02_eb03(void);
+/* Roll the requested dice and return their sum. */
 int far _loadds wld_02_4411(int sides,int count)
 {
     int seed,die,i,total;
@@ -196,6 +217,7 @@ int far _loadds wld_02_4411(int sides,int count)
     return total;
 }
 void far wld_02_4581(int,int);
+/* Apply combat damage to the selected opponent. */
 void far _loadds wld_02_25f1(int damage) {
  if(((*(int far *)((char far *)((*(P09_RECORD far * near *)&abs_03_1ad9))+(0x62)))-=damage)<=0) {
   prfmsg(DIED);outprf((*(int far *)((char far *)((*(P09_RECORD far * near *)&abs_03_1ad9))+(0x54))));clrprf();
@@ -211,6 +233,7 @@ void far _loadds wld_02_25f1(int damage) {
 /* Form the far base before adding the field offset so BCC can reuse
  * the near offset in repeated variadic arguments. */
 #pragma option -Od -O1 -Z- -Oc -Og -Ob -2
+/* Activate wand effect. */
 int far _loadds wld_02_9b57(void) {
  if(margc<3) { prfmsg(WAND1); outprf(usrnum); prfmsg(WAND2,((char far *)MK_FP(FP_SEG((*(P09_RECORD far * near *)&abs_03_1add)),FP_OFF((*(P09_RECORD far * near *)&abs_03_1add)))+0x32),((char far *)((*(P09_RECORD far * near *)&abs_03_1add))+(0x5a))); wld_02_d09e(); }
  else if(((*(P09_RECORD far * near *)&abs_03_1ad9)=wld_02_e398(margv[2]))!=0) {
@@ -242,14 +265,15 @@ void far wld_02_d1d6(P09_ROOM far *);
 void far wld_02_d21b(void);
 extern int far p09_nterms;
 extern P09_RECORD far * volatile near p09_current;
-extern void far * near abs_03_1ac7;
-extern int near abs_03_1acf;
-extern int near abs_03_1ad1;
-extern int near abs_03_1ad3;
-extern int near abs_03_1ad5;
+extern void far * near abs_03_1ac7;  /* Data segment 3 at +0x1AC7 */
+extern int near abs_03_1acf;  /* Data segment 3 at +0x1ACF */
+extern int near abs_03_1ad1;  /* Data segment 3 at +0x1AD1 */
+extern int near abs_03_1ad3;  /* Data segment 3 at +0x1AD3 */
+extern int near abs_03_1ad5;  /* Data segment 3 at +0x1AD5 */
 extern P09_RECORD far * near abs_03_1ae1;
 extern WLD_RECORD_OPAQUE far * near abs_03_1add_b;
-extern char near abs_03_1ba6[];
+extern char near abs_03_1ba6[];  /* Data segment 3 at +0x1BA6 */
+/* Advance the game clock and process timed player effects. */
 void far _loadds wld_02_a207(void) {
  int i, room, damage;
  setmbk(*(void far * near *)&abs_03_1ac7);

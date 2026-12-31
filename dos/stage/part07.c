@@ -21,15 +21,16 @@ extern WLD_RECORD_OPAQUE far *wld_03_1ae1; /* ALCMEM return, 2:006e..0072 */
 int far wld_02_32d0(int choice);
 int far wld_02_3b27(int choice);
 int far wld_02_4791(int first, int second, int third);
-extern int far usrnum;
-extern int far margc;
-extern char far * far margv[];
-extern struct user far * far usrptr;
+extern int far usrnum;  /* Current host channel */
+extern int far margc;  /* Number of parsed command words */
+extern char far * far margv[];  /* Parsed command words */
+extern struct user far * far usrptr;  /* Host state for the current user */
 void far wld_02_d09e(void);
 void far wld_02_ac38(void);
 void far wld_02_aa09(void);
 /* 2:7a79..7ab6 */
-extern unsigned char far * near abs_03_1add;
+extern unsigned char far * near abs_03_1add;  /* Data segment 3 at +0x1ADD */
+/* Announce "bet" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7a79(void)
 {
     prfmsg(WLDGAM1, (*(unsigned char far * near *)&abs_03_1add)+0x32);
@@ -39,6 +40,7 @@ int far _loadds wld_02_7a79(void)
     return 0;
 }
 /* 2:7ab7..7af4 */
+/* Announce "buy" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7ab7(void)
 {
     prfmsg(WLDTRD1, (*(unsigned char far * near *)&abs_03_1add)+0x32);
@@ -48,6 +50,7 @@ int far _loadds wld_02_7ab7(void)
     return 0;
 }
 /* 2:7af5..7b32 */
+/* Announce "commune" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7af5(void)
 {
     prfmsg(WLDPRA1, (*(unsigned char far * near *)&abs_03_1add)+0x32);
@@ -57,6 +60,7 @@ int far _loadds wld_02_7af5(void)
     return 0;
 }
 /* 2:7b33..7b70 */
+/* Announce "act" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7b33(void)
 {
     prfmsg(WLDANY1, (*(unsigned char far * near *)&abs_03_1add)+0x32);
@@ -66,6 +70,7 @@ int far _loadds wld_02_7b33(void)
     return 0;
 }
 /* 2:7b71..7bae */
+/* Announce "barf" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7b71(void)
 {
     prfmsg(WLDSIC1, (*(unsigned char far * near *)&abs_03_1add)+0x32);
@@ -75,6 +80,7 @@ int far _loadds wld_02_7b71(void)
     return 0;
 }
 /* 2:7baf..7bec */
+/* Announce "stomp" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7baf(void)
 {
     prfmsg(WLDSTM1, (*(unsigned char far * near *)&abs_03_1add)+0x32);
@@ -84,6 +90,7 @@ int far _loadds wld_02_7baf(void)
     return 0;
 }
 /* 2:7bed..7c3e */
+/* Announce "bawl" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7bed(void)
 {
     if (margc == 1) {
@@ -97,6 +104,7 @@ int far _loadds wld_02_7bed(void)
     return 0;
 }
 /* 2:7c3f..7c7c */
+/* Announce "cough" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7c3f(void)
 {
     prfmsg(WLDCOU1, (*(unsigned char far * near *)&abs_03_1add)+0x32);
@@ -106,6 +114,7 @@ int far _loadds wld_02_7c3f(void)
     return 0;
 }
 /* 2:7c7d..7cc5 */
+/* Announce "chuckle" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7c7d(void)
 {
     prfmsg(WLDCHU1, (*(unsigned char far * near *)&abs_03_1add)+0x32, (*(unsigned char far * near *)&abs_03_1add)+0x5a);
@@ -115,6 +124,7 @@ int far _loadds wld_02_7c7d(void)
     return 0;
 }
 /* 2:7cc6..7d03 */
+/* Announce "whistle" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7cc6(void)
 {
     prfmsg(WLDWIS1, (*(unsigned char far * near *)&abs_03_1add)+0x32);
@@ -124,6 +134,7 @@ int far _loadds wld_02_7cc6(void)
     return 0;
 }
 /* 2:7d04..7d41 */
+/* Announce "hum" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7d04(void)
 {
     prfmsg(WLDHUM1, (*(unsigned char far * near *)&abs_03_1add)+0x32);
@@ -133,6 +144,7 @@ int far _loadds wld_02_7d04(void)
     return 0;
 }
 /* 2:7d42..7d8a */
+/* Announce "blink" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7d42(void)
 {
     prfmsg(WLDBLK1, (*(unsigned char far * near *)&abs_03_1add)+0x32, (*(unsigned char far * near *)&abs_03_1add)+0x5a);
@@ -142,6 +154,7 @@ int far _loadds wld_02_7d42(void)
     return 0;
 }
 /* 2:7d8b..7ddc */
+/* Announce "sniff" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7d8b(void)
 {
     if (margc == 1) {
@@ -155,6 +168,7 @@ int far _loadds wld_02_7d8b(void)
     return 0;
 }
 /* 2:7ddd..7e1a */
+/* Announce "snore" to the room and send the actor a separate reply. */
 int far _loadds wld_02_7ddd(void)
 {
     prfmsg(WLDSNO1, (*(unsigned char far * near *)&abs_03_1add)+0x32);
@@ -164,6 +178,7 @@ int far _loadds wld_02_7ddd(void)
     return 0;
 }
 /* 2:7e1b..7e81 */
+/* Handle the player command "list". */
 int far _loadds wld_02_7e1b(void)
 {
     if ((*(int far *)((*(unsigned char far * near *)&abs_03_1add)+(0x101)))==5) prfmsg(CLRCSPL);
@@ -175,30 +190,31 @@ int far _loadds wld_02_7e1b(void)
     return 0;
 }
 /* 2:7e82..8235 */
-extern char near abs_03_1eb7[];
-extern char near abs_03_1ebe[];
-extern char near abs_03_1ec3[];
-extern char near abs_03_1eca[];
-extern char near abs_03_1ed2[];
-extern char near abs_03_1ed9[];
-extern char near abs_03_1ee2[];
-extern char near abs_03_1ee8[];
-extern char near abs_03_1eee[];
-extern char near abs_03_1ef3[];
-extern char near abs_03_1efb[];
-extern char near abs_03_1d0e[];
-extern char near abs_03_1f00[];
-extern char near abs_03_1f08[];
-extern char near abs_03_1f0d[];
-extern char near abs_03_1f16[];
-extern char near abs_03_1f1d[];
-extern char near abs_03_1f24[];
-extern char near abs_03_1f2a[];
-extern char near abs_03_1f31[];
-extern char near abs_03_1f3a[];
-extern char near abs_03_1f40[];
-extern char near abs_03_1f49[];
-extern char near abs_03_1f51[];
+extern char near abs_03_1eb7[];  /* Data segment 3 at +0x1EB7 */
+extern char near abs_03_1ebe[];  /* Data segment 3 at +0x1EBE */
+extern char near abs_03_1ec3[];  /* Data segment 3 at +0x1EC3 */
+extern char near abs_03_1eca[];  /* Data segment 3 at +0x1ECA */
+extern char near abs_03_1ed2[];  /* Data segment 3 at +0x1ED2 */
+extern char near abs_03_1ed9[];  /* Data segment 3 at +0x1ED9 */
+extern char near abs_03_1ee2[];  /* Data segment 3 at +0x1EE2 */
+extern char near abs_03_1ee8[];  /* Data segment 3 at +0x1EE8 */
+extern char near abs_03_1eee[];  /* Data segment 3 at +0x1EEE */
+extern char near abs_03_1ef3[];  /* Data segment 3 at +0x1EF3 */
+extern char near abs_03_1efb[];  /* Data segment 3 at +0x1EFB */
+extern char near abs_03_1d0e[];  /* Data segment 3 at +0x1D0E */
+extern char near abs_03_1f00[];  /* Data segment 3 at +0x1F00 */
+extern char near abs_03_1f08[];  /* Data segment 3 at +0x1F08 */
+extern char near abs_03_1f0d[];  /* Data segment 3 at +0x1F0D */
+extern char near abs_03_1f16[];  /* Data segment 3 at +0x1F16 */
+extern char near abs_03_1f1d[];  /* Data segment 3 at +0x1F1D */
+extern char near abs_03_1f24[];  /* Data segment 3 at +0x1F24 */
+extern char near abs_03_1f2a[];  /* Data segment 3 at +0x1F2A */
+extern char near abs_03_1f31[];  /* Data segment 3 at +0x1F31 */
+extern char near abs_03_1f3a[];  /* Data segment 3 at +0x1F3A */
+extern char near abs_03_1f40[];  /* Data segment 3 at +0x1F40 */
+extern char near abs_03_1f49[];  /* Data segment 3 at +0x1F49 */
+extern char near abs_03_1f51[];  /* Data segment 3 at +0x1F51 */
+/* Handle the player command "help". */
 int far _loadds wld_02_7e82(void)
 {
     if (margc < 2) { prfmsg(HELP); outprf(usrnum); }
@@ -303,6 +319,7 @@ int far _loadds wld_02_7e82(void)
     return 0;
 }
 /* 2:8236..8261 */
+/* Handle the player command "brief". */
 int far _loadds wld_02_8236(void)
 {
     (*(int far *)((*(unsigned char far * near *)&abs_03_1add)+(0x56))) |= 1;
@@ -311,6 +328,7 @@ int far _loadds wld_02_8236(void)
     return 0;
 }
 /* 2:8262..828d */
+/* Handle the player command "full". */
 int far _loadds wld_02_8262(void)
 {
     (*(int far *)((*(unsigned char far * near *)&abs_03_1add)+(0x56))) &= ~1;
@@ -319,7 +337,8 @@ int far _loadds wld_02_8262(void)
     return 0;
 }
 /* 2:828e..82ce */
-extern char near abs_03_1f59[];
+extern char near abs_03_1f59[];  /* Data segment 3 at +0x1F59 */
+/* Handle the player command "exp". */
 int far _loadds wld_02_828e(void)
 {
     prfmsg(EXPER, spr(((char far *)MK_FP(_DS,abs_03_1f59)), (*(long far *)((*(unsigned char far * near *)&abs_03_1add)+(0xbe)))));
@@ -327,6 +346,7 @@ int far _loadds wld_02_828e(void)
     return 0;
 }
 /* 2:82cf..832a */
+/* Announce "gold" to the room and send the actor a separate reply. */
 int far _loadds wld_02_82cf(void)
 {
     prfmsg(GOLD1, (*(int far *)((*(unsigned char far * near *)&abs_03_1add)+(0x7e))), (*(int far *)((*(unsigned char far * near *)&abs_03_1add)+(0x80))));
@@ -336,6 +356,7 @@ int far _loadds wld_02_82cf(void)
     return 0;
 }
 /* 2:832b..8385 */
+/* Announce "hits" to the room and send the actor a separate reply. */
 int far _loadds wld_02_832b(void)
 {
     prfmsg(HITS, (*(int far *)((*(unsigned char far * near *)&abs_03_1add)+(0x62))), (*(int far *)((*(unsigned char far * near *)&abs_03_1add)+(0x64))));
@@ -345,11 +366,12 @@ int far _loadds wld_02_832b(void)
     return 0;
 }
 /* 2:8386..8567 */
-extern char near abs_03_1f5d[];
-extern char near abs_03_1f64[];
-extern char near abs_03_1f6b[];
-extern char near abs_03_1f73[];
-extern char near abs_03_1f83[];
+extern char near abs_03_1f5d[];  /* Data segment 3 at +0x1F5D */
+extern char near abs_03_1f64[];  /* Data segment 3 at +0x1F64 */
+extern char near abs_03_1f6b[];  /* Data segment 3 at +0x1F6B */
+extern char near abs_03_1f73[];  /* Data segment 3 at +0x1F73 */
+extern char near abs_03_1f83[];  /* Data segment 3 at +0x1F83 */
+/* Handle the player command "statistics". */
 int far _loadds wld_02_8386(void)
 {
     prfmsg(RACE, (*(unsigned char far * near *)&abs_03_1add)+0xc2, (*(unsigned char far * near *)&abs_03_1add)+0xcb, (*(unsigned char far * near *)&abs_03_1add)+0xe8);

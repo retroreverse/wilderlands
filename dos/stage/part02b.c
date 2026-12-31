@@ -20,9 +20,9 @@ extern int far wld_02_eb03(void);
 extern void far srand(unsigned seed);
 extern int far rand(void);
 int far wld_02_4411(int,int);
-extern char far * far margv[];
-extern int far margc;
-extern int far usrnum;
+extern char far * far margv[];  /* Parsed command words */
+extern int far margc;  /* Number of parsed command words */
+extern int far usrnum;  /* Current host channel */
 extern int far sameas(char far *,char far *);
 extern void far prfmsg(int,...);
 extern void far outprf(int);
@@ -78,22 +78,23 @@ void far wld_02_4581(int gold, int silver);
 void far wld_02_45f1(int amount);
 int far wld_02_4630(int gold,int item);
 #pragma option -k-
-extern char near abs_03_1c9a[];
-extern char near abs_03_1c9f[];
-extern char near abs_03_1ca5[];
-extern char near abs_03_1ca8[];
-extern char near abs_03_1cae[];
-extern char near abs_03_1cb6[];
-extern char near abs_03_1cbb[];
-extern char near abs_03_1cc4[];
-extern char near abs_03_1ccb[];
-extern char near abs_03_1cd3[];
-extern char near abs_03_1cdc[];
-extern char near abs_03_1ce6[];
-extern char near abs_03_1cee[];
-extern char near abs_03_1cf7[];
-extern char near abs_03_1cfd[];
+extern char near abs_03_1c9a[];  /* Data segment 3 at +0x1C9A */
+extern char near abs_03_1c9f[];  /* Data segment 3 at +0x1C9F */
+extern char near abs_03_1ca5[];  /* Data segment 3 at +0x1CA5 */
+extern char near abs_03_1ca8[];  /* Data segment 3 at +0x1CA8 */
+extern char near abs_03_1cae[];  /* Data segment 3 at +0x1CAE */
+extern char near abs_03_1cb6[];  /* Data segment 3 at +0x1CB6 */
+extern char near abs_03_1cbb[];  /* Data segment 3 at +0x1CBB */
+extern char near abs_03_1cc4[];  /* Data segment 3 at +0x1CC4 */
+extern char near abs_03_1ccb[];  /* Data segment 3 at +0x1CCB */
+extern char near abs_03_1cd3[];  /* Data segment 3 at +0x1CD3 */
+extern char near abs_03_1cdc[];  /* Data segment 3 at +0x1CDC */
+extern char near abs_03_1ce6[];  /* Data segment 3 at +0x1CE6 */
+extern char near abs_03_1cee[];  /* Data segment 3 at +0x1CEE */
+extern char near abs_03_1cf7[];  /* Data segment 3 at +0x1CF7 */
+extern char near abs_03_1cfd[];  /* Data segment 3 at +0x1CFD */
 extern RECORD02 far * near abs_03_1add;
+/* Show the sign or route the player to the named destination. */
 int far _loadds wld_02_3709(void)
 {
  register int item, found;
@@ -123,7 +124,8 @@ int far _loadds wld_02_3709(void)
  return 1;
 }
 #pragma option -k-
-extern char near abs_03_1d07[];
+extern char near abs_03_1d07[];  /* Data segment 3 at +0x1D07 */
+/* Handle a recall request at the ruins. */
 int far _loadds wld_02_3a1b(void)
 {
  if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1d07)))) {
@@ -134,6 +136,7 @@ int far _loadds wld_02_3a1b(void)
  return 1;
 }
 #pragma option -k
+/* Apply character creation choice 1 for this location. */
 int far _loadds wld_02_3a85(void)
 {
     int result;
@@ -141,6 +144,7 @@ int far _loadds wld_02_3a85(void)
     return result;
 }
 #pragma option -k
+/* Apply character creation choice 2 for this location. */
 int far _loadds wld_02_3aa0(void)
 {
     int result;
@@ -148,6 +152,7 @@ int far _loadds wld_02_3aa0(void)
     return result;
 }
 #pragma option -k
+/* Apply character creation choice 3 for this location. */
 int far _loadds wld_02_3abb(void)
 {
     int result;
@@ -155,6 +160,7 @@ int far _loadds wld_02_3abb(void)
     return result;
 }
 #pragma option -k
+/* Apply character creation choice 4 for this location. */
 int far _loadds wld_02_3ad6(void)
 {
     int result;
@@ -162,6 +168,7 @@ int far _loadds wld_02_3ad6(void)
     return result;
 }
 #pragma option -k
+/* Apply character creation choice 5 for this location. */
 int far _loadds wld_02_3af1(void)
 {
     int result;
@@ -169,6 +176,7 @@ int far _loadds wld_02_3af1(void)
     return result;
 }
 #pragma option -k
+/* Apply character creation choice 6 for this location. */
 int far _loadds wld_02_3b0c(void)
 {
     int result;
@@ -176,16 +184,17 @@ int far _loadds wld_02_3b0c(void)
     return result;
 }
 #pragma option -k
-extern char near abs_03_1d0e[];
-extern char near abs_03_1d13[];
-extern char near abs_03_1d19[];
-extern char near abs_03_1d20[];
-extern char near abs_03_1d26[];
-extern char near abs_03_1d2f[];
-extern char near abs_03_1d37[];
-extern char near abs_03_1d3e[];
-extern char near abs_03_1d44[];
-extern char near abs_03_1d4a[];
+extern char near abs_03_1d0e[];  /* Data segment 3 at +0x1D0E */
+extern char near abs_03_1d13[];  /* Data segment 3 at +0x1D13 */
+extern char near abs_03_1d19[];  /* Data segment 3 at +0x1D19 */
+extern char near abs_03_1d20[];  /* Data segment 3 at +0x1D20 */
+extern char near abs_03_1d26[];  /* Data segment 3 at +0x1D26 */
+extern char near abs_03_1d2f[];  /* Data segment 3 at +0x1D2F */
+extern char near abs_03_1d37[];  /* Data segment 3 at +0x1D37 */
+extern char near abs_03_1d3e[];  /* Data segment 3 at +0x1D3E */
+extern char near abs_03_1d44[];  /* Data segment 3 at +0x1D44 */
+extern char near abs_03_1d4a[];  /* Data segment 3 at +0x1D4A */
+/* Apply the character creation choice for this location. */
 int far _loadds wld_02_3b27(int choice)
 {
  /* The original leaves this local unset unless a threshold passes. */
@@ -274,6 +283,7 @@ int far _loadds wld_02_3b27(int choice)
  return 1;
 }
 #pragma option -k
+/* Roll the requested dice and return their sum. */
 int far _loadds wld_02_4411(int sides, int count)
 {
  int roll, seed;
@@ -291,6 +301,7 @@ int far _loadds wld_02_4411(int sides, int count)
  return total;
 }
 #pragma option -k
+/* Make change between gold and silver when checking a price. */
 int far _loadds wld_02_445e(int gold, int silver)
 {
  int changed=0;
@@ -305,6 +316,7 @@ int far _loadds wld_02_445e(int gold, int silver)
  return 0;
 }
 #pragma option -k
+/* Deduct the payment from the character's coin balances. */
 void far _loadds wld_02_44dc(int gold, int silver)
 {
  int shortage;
@@ -320,6 +332,7 @@ void far _loadds wld_02_44dc(int gold, int silver)
  (*(RECORD02 far * near *)&abs_03_1add)->silver=(*(RECORD02 far * near *)&abs_03_1add)->silver-silver;
 }
 #pragma option -k
+/* Credit the character's gold and silver balances. */
 void far _loadds wld_02_4581(int gold, int silver)
 {
  if(gold+(*(RECORD02 far * near *)&abs_03_1add)->gold>9999) (*(RECORD02 far * near *)&abs_03_1add)->gold=9999;
@@ -328,11 +341,13 @@ void far _loadds wld_02_4581(int gold, int silver)
  else (*(RECORD02 far * near *)&abs_03_1add)->silver=(*(RECORD02 far * near *)&abs_03_1add)->silver+silver;
 }
 #pragma option -k
+/* Add healing to the character's current hit points. */
 void far _loadds wld_02_45f1(int amount)
 {
  (*(RECORD02 far * near *)&abs_03_1add)->hp=(amount+(*(RECORD02 far * near *)&abs_03_1add)->hp>(*(RECORD02 far * near *)&abs_03_1add)->maxhp)?(*(RECORD02 far * near *)&abs_03_1add)->maxhp:(*(RECORD02 far * near *)&abs_03_1add)->hp+amount;
 }
 #pragma option -k
+/* Resolve item and gold rewards and report what the player found. */
 int far _loadds wld_02_4630(int gold,int item)
 {
  if(gold==0 && item==0) {prfmsg(NOTHING);}
@@ -353,6 +368,7 @@ int far _loadds wld_02_4630(int gold,int item)
  outprf(usrnum); return 0;
 }
 #pragma option -k-
+/* Show the island sign when the player examines it. */
 int far _loadds wld_02_46ef(void)
 {
  if(wld_02_904b()) {
@@ -364,6 +380,7 @@ int far _loadds wld_02_46ef(void)
  return 1;
 }
 #pragma option -k
+/* Pass the upper cliff's messages and destination to the shared handler. */
 int far _loadds wld_02_4749(void)
 {
     int result;
@@ -371,6 +388,7 @@ int far _loadds wld_02_4749(void)
     return result;
 }
 #pragma option -k
+/* Use the lower cliff's messages and destination for the return trip. */
 int far _loadds wld_02_476d(void)
 {
     int result;
@@ -378,11 +396,12 @@ int far _loadds wld_02_476d(void)
     return result;
 }
 #pragma option -k
-extern char near abs_03_1d4d[];
-extern char near abs_03_1d51[];
+extern char near abs_03_1d4d[];  /* Data segment 3 at +0x1D4D */
+extern char near abs_03_1d51[];  /* Data segment 3 at +0x1D51 */
+/* Match shop request. */
 int far _loadds wld_02_4791(int first,int second,int third)
 {
- void far *item;
+ void far *item;  /* Item being processed */
  if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1d4d))) && sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1d51)))) {
   if((item=wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1]))!=0) {
    wld_02_e231((*(RECORD02 far * near *)&abs_03_1add),item);
@@ -396,9 +415,10 @@ int far _loadds wld_02_4791(int first,int second,int third)
  return 1;
 }
 #pragma option -k-
-extern char near abs_03_1d5b[];
-extern char near abs_03_1d61[];
-extern char near abs_03_1d67[];
+extern char near abs_03_1d5b[];  /* Data segment 3 at +0x1D5B */
+extern char near abs_03_1d61[];  /* Data segment 3 at +0x1D61 */
+extern char near abs_03_1d67[];  /* Data segment 3 at +0x1D67 */
+/* Describe altar 1 and check the stone offered by the player. */
 int far _loadds wld_02_489f(void)
 {
  if(margc>1) {
@@ -419,6 +439,7 @@ int far _loadds wld_02_489f(void)
  return 1;
 }
 #pragma option -k-
+/* Describe altar 2 and check the stone offered by the player. */
 int far _loadds wld_02_49ba(void)
 {
  if(margc>1) {
@@ -439,6 +460,7 @@ int far _loadds wld_02_49ba(void)
  return 1;
 }
 #pragma option -k-
+/* Describe altar 3 and check the stone offered by the player. */
 int far _loadds wld_02_4ad2(void)
 {
  if(margc>1) {

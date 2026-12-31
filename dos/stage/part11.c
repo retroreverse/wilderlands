@@ -75,6 +75,7 @@ char far * far wld_02_de23(int);
 int far wld_02_eb03(void);
 void far wld_02_d492(R far *,char far *);
 void far wld_02_d52a(R far *,L far *,char far *);
+/* Roll the requested dice and return their sum. */
 int far _loadds wld_02_4411(int sides,int count) {
  int seed,die,i,total;
  total=0;
@@ -84,6 +85,7 @@ int far _loadds wld_02_4411(int sides,int count) {
  while(i<count) { die=rand()%sides+1;total+=die;i++; }
  return total;
 }
+/* Apply incoming damage to the acting character. */
 void far _loadds wld_02_2710(int damage) {
  if(((*(int far *)((char far *)(current_record)+(98)))-=damage)<=0) {
   prfmsg(DIED);outprf(shard_usrnum);
@@ -94,37 +96,44 @@ void far _loadds wld_02_2710(int damage) {
   wld_02_d52a(current_record,&locations[23],getmsg(BORNAG));
  }
 }
+/* Send to other occupants whose flags match the audience mask. */
 void far _loadds wld_02_d0fa(R far *r, long mask) {
  R far *p;
  for (p=r->location->head; p; p=p->next)
   if(p!=r && (p->mask & mask)) outprf(p->terminal);
  clrprf();
 }
+/* Exclude both the actor and the named player from the room message. */
 void far _loadds wld_02_d16a(R far *r) {
  R far *p;
  for(p=current_record->location->head;p;p=p->next)
   if(p!=current_record && p!=r) outprf(p->terminal);
  clrprf();
 }
+/* Send the output buffer to every occupant and clear it. */
 void far _loadds wld_02_d1d6(L far *l) {
  R far *p;
  for(p=l->head;p;p=p->next) outprf(p->terminal);
  clrprf();
 }
+/* Send the output buffer to every active player and clear it. */
 void far _loadds wld_02_d21b(void) {
  int i; R far *p;
  for(i=0,p=record_base;i<shard_nterms;i++,p++) if(p->flags&2) outprf(p->terminal);
  clrprf();
 }
+/* Start a nearby broadcast with the actor's room already visited. */
 void far _loadds wld_02_d26a(void) {
  seen_count=1; seen_records[0]=current_record->location; wld_02_d31f(current_record->location);
 }
+/* Extend the broadcast search through adjacent rooms. */
 void far _loadds wld_02_d29f(void) {
  wld_02_d31f(&locations[current_record->location->exits[0]]);
  wld_02_d31f(&locations[current_record->location->exits[1]]);
  wld_02_d31f(&locations[current_record->location->exits[2]]);
  wld_02_d31f(&locations[current_record->location->exits[3]]);
 }
+/* Visit the exits of a room unless it is the unused room slot. */
 void far _loadds wld_02_d31f(L far *l) {
  if(l!=&locations[255]) {
   wld_02_d3bc(&locations[l->exits[0]],l->exits[0]);
@@ -135,6 +144,7 @@ void far _loadds wld_02_d31f(L far *l) {
 }
 /* Local register allocation, loop and dead-code optimization. */
 #pragma option -Oe -Ol -Ob
+/* Record a valid unseen room and broadcast to it once. */
 int far _loadds wld_02_d3bc(L far *l,unsigned n) {
  int i; L far * far *p;
  if(l!=&locations[255] && n<=30000) {
@@ -145,6 +155,7 @@ int far _loadds wld_02_d3bc(L far *l,unsigned n) {
  return 0;
 }
 #pragma option -O-bel
+/* Translate character flags into the mask observers must match. */
 long far _loadds wld_02_d430(long flags) {
  long mask;
  if(flags&0x800L) mask=0L;
@@ -153,6 +164,7 @@ long far _loadds wld_02_d430(long flags) {
  else mask=16L;
  return mask;
 }
+/* Unlink the character from the room and announce the departure. */
 void far _loadds wld_02_d492(R far *r, char far *s) {
  R far * far *p;
  prf(str_0x220c,r->name,s);
@@ -160,6 +172,7 @@ void far _loadds wld_02_d492(R far *r, char far *s) {
  for(p=&r->location->head;*p!=r;p=&(*p)->next) ;
  *p=r->next;
 }
+/* Link the character into the destination and announce arrival. */
 void far _loadds wld_02_d52a(R far *r,L far *l,char far *s) {
  int i,j;
  r->next=l->head;l->head=r;r->location=l;
@@ -180,6 +193,7 @@ void far _loadds wld_02_d52a(R far *r,L far *l,char far *s) {
   prfmsg(skills[current_record->location->skills[0]].msg);
  outprf(r->terminal);
 }
+/* List the available directions out of the current room. */
 void far _loadds wld_02_d81c(void) {
  prfmsg(EXITS);
  if(current_record->location->exits[0]!=255) prf(str_0x2221);
@@ -190,6 +204,7 @@ void far _loadds wld_02_d81c(void) {
  if(current_record->location->exits[5]!=255) prf(str_0x2230);
  prf(str_0x2022);
 }
+/* List other characters visible to the observer. */
 void far _loadds wld_02_d8e1(R far *r) {
  unsigned char far *p; char text[16]; int i,n;
  if(r->mask&8L) {
@@ -207,14 +222,17 @@ void far _loadds wld_02_d8e1(R far *r) {
   }
  }
 }
+/* Look up the item by index and prepend its indefinite article. */
 char far * far _loadds wld_02_da47(int n) {
  return wld_02_dbd0(&item_names[n]);
 }
+/* Show the items the player is carrying. */
 int far _loadds wld_02_da68(void) {
  prfmsg(INVPRT1);wld_02_dadb(current_record);outprf(shard_usrnum);
  if(current_record->flags&2) { prfmsg(INVPRT2,(char far *)current_record+0x32,(char far *)current_record+0x5a);wld_02_d0fa(current_record,16L); }
  return 0;
 }
+/* List the items carried by the selected character. */
 void far _loadds wld_02_dadb(R far *r) {
  L far * far *p; int n,last; int i;
  p=r->inventory;
@@ -226,10 +244,12 @@ void far _loadds wld_02_dadb(R far *r) {
   prfmsg(INVUTL6,wld_02_dbd0(p[last]));break;
  }
 }
+/* Format an item name with its indefinite article. */
 char far * far _loadds wld_02_dbd0(void far *v) {
  if((*(unsigned far *)((char far *)((L far *)v)+0x12))&16) strcpy(str_0x3d,str_0x225c); else strcpy(str_0x3d,str_0x2260);
  strcat(str_0x3d,((L far *)v)->name); return str_0x3d;
 }
+/* Choose "a" or "an" from the first letter and build the phrase. */
 char far * far _loadds wld_02_dc18(char far *s) {
  switch(tolower(*(unsigned char far *)s)) {
  case 'a': case 'e': case 'i': case 'o': case 'u': strcpy(str_0x5b,str_0x225c);break;
@@ -237,6 +257,7 @@ char far * far _loadds wld_02_dc18(char far *s) {
  }
  strcat(str_0x5b,s);return str_0x5b;
 }
+/* List the items lying in the character's room. */
 void far _loadds wld_02_dc91(R far *r) {
  int n,i;
  if(r->mask&16L) {
@@ -252,6 +273,7 @@ void far _loadds wld_02_dc91(R far *r) {
 }
 /* Fold the switch dispatch directly into its two live cases. */
 #pragma option -Ob
+/* List the monsters in the character's room. */
 void far _loadds wld_02_dd82(R far *r) {
  unsigned char far *p; int i,n;
  p=r->location->skills;n=r->location->skill_count;
@@ -263,12 +285,15 @@ void far _loadds wld_02_dd82(R far *r) {
  }
 }
 #pragma option -O-b
+/* Look up the display name for a monster type. */
 char far * far _loadds wld_02_de23(int n) {
  return wld_02_de44(&skill_names[n]);
 }
+/* Build the possessive form of an item name. */
 char far * far _loadds wld_02_de44(void far *v) {
  strcpy(str_0x83,str_0x2260);strcat(str_0x83,((L far *)v)->name);return str_0x83;
 }
+/* Count occupants visible to the selected character. */
 int far _loadds wld_02_de7b(R far *r) {
  R far *p; int n;
  p=r->location->head;

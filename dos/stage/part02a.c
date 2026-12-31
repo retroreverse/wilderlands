@@ -20,9 +20,9 @@ extern int far wld_02_eb03(void);
 extern void far srand(unsigned seed);
 extern int far rand(void);
 int far wld_02_4411(int,int);
-extern char far * far margv[];
-extern int far margc;
-extern int far usrnum;
+extern char far * far margv[];  /* Parsed command words */
+extern int far margc;  /* Number of parsed command words */
+extern int far usrnum;  /* Current host channel */
 extern int far sameas(char far *,char far *);
 extern void far prfmsg(int,...);
 extern void far outprf(int);
@@ -78,10 +78,11 @@ void far wld_02_4581(int gold, int silver);
 void far wld_02_45f1(int amount);
 int far wld_02_4630(int gold,int item);
 #pragma option -Od -O1 -Z- -Oc -Og
-extern char near abs_03_1c33[];
+extern char near abs_03_1c33[];  /* Data segment 3 at +0x1C33 */
 extern RECORD02 far * near abs_03_1add;
-extern char near abs_03_1c8f[];
-extern char near abs_03_1c94[];
+extern char near abs_03_1c8f[];  /* Data segment 3 at +0x1C8F */
+extern char near abs_03_1c94[];  /* Data segment 3 at +0x1C94 */
+/* Process a purchase or sale using the selected shop's inventory. */
 int far _loadds wld_02_32d0(int choice)
 {
  void far *object;

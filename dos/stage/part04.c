@@ -23,8 +23,8 @@ extern WLD_RECORD_OPAQUE far *wld_03_1ae1; /* ALCMEM return, 2:006e..0072 */
 int far wld_02_32d0(int choice);
 int far wld_02_3b27(int choice);
 int far wld_02_4791(int first, int second, int third);
-extern int far imp_margc;
-extern int far imp_usrnum;
+extern int far imp_margc;  /* Host argument count */
+extern int far imp_usrnum;  /* Current user index supplied by the host */
 extern char far * far imp_margv[];
 extern struct user far * far imp_usrptr;
 typedef struct location04 { char pad[10]; unsigned flags; } LOCATION04;
@@ -58,42 +58,42 @@ int far wld_02_6521(int);
  * definitions let BCC emit its four-byte same-segment far calls naturally.
  */
 typedef struct {
-    char bytes0000[36];
+    char bytes0000[36];  /* Record bytes at +0x0000 */
     int type;
-    unsigned char slots[6];
-    int hp[6];
-    char bytes0038[6];
+    unsigned char slots[6];  /* Occupied slot numbers */
+    int hp[6];  /* Hit points */
+    char bytes0038[6];  /* Record bytes at +0x0038 */
 } WLD_LOCATION;
 typedef struct { char bytes[30]; } WLD_ITEM;
 typedef struct {
-    char s0000[30];
-    char s001e[20];
-    char s0032[34];
+    char s0000[30];  /* Record bytes at +0x0000 */
+    char s001e[20];  /* Record bytes at +0x001E */
+    char s0032[34];  /* Record bytes at +0x0032 */
     int channel, flags, sex;
-    char s005a[4];
-    WLD_LOCATION far *location;
-    char bytes0062[14];
+    char s005a[4];  /* Record bytes at +0x005A */
+    WLD_LOCATION far *location;  /* Room being processed */
+    char bytes0062[14];  /* Record bytes at +0x0062 */
     int count;
-    char bytes0072[24];
-    WLD_ITEM far *items[12];
+    char bytes0072[24];  /* Record bytes at +0x0072 */
+    WLD_ITEM far *items[12];  /* Items held in these slots */
     long flags00ba, experience;
-    char bytes00c2[9];
+    char bytes00c2[9];  /* Record bytes at +0x00C2 */
     char s00cb[15], s00da[15];
-    char bytes00e9[14];
+    char bytes00e9[14];  /* Record bytes at +0x00E9 */
     int attack, defense, v00fb, v00fd, v00ff;
-    char bytes0101[18];
+    char bytes0101[18];  /* Record bytes at +0x0101 */
     char s0113[20], s0127[20];
 } WLD_RECORD;
 typedef struct {
     char far *name;
-    char bytes0004[4];
-    int level;
-    char bytes000a[6];
-    char far *weapon;
+    char bytes0004[4];  /* Record bytes at +0x0004 */
+    int level;  /* Character level */
+    char bytes000a[6];  /* Record bytes at +0x000A */
+    char far *weapon;  /* Weapon used in combat */
     int attack, armor;
-    char bytes0018[2];
+    char bytes0018[2];  /* Record bytes at +0x0018 */
     int gold, silver;
-    char bytes001e[2];
+    char bytes001e[2];  /* Record bytes at +0x001E */
     int id;
 } WLD_MONSTER;
 WLD_MONSTER far * far wld_02_e41e(WLD_LOCATION far *,char far *);
@@ -106,17 +106,18 @@ void far clrprf(void);
 int far wld_02_eb03(void);
 void far srand(unsigned);
 int far rand(void);
-extern WLD_RECORD far * near abs_03_1add;
-extern char near abs_03_1bbb[];
-extern WLD_RECORD far * near abs_03_1ad9;
+extern WLD_RECORD far * near abs_03_1add;  /* Data segment 3 at +0x1ADD */
+extern char near abs_03_1bbb[];  /* Data segment 3 at +0x1BBB */
+extern WLD_RECORD far * near abs_03_1ad9;  /* Data segment 3 at +0x1AD9 */
+/* Resolve the attack and report its effect on the target. */
 void far _loadds wld_02_20bd(int input, char far *weapon)
 {
-    int slot;
-    WLD_MONSTER far *monster;
-    void far *item;
+    int slot;  /* Index into the slot table */
+    WLD_MONSTER far *monster;  /* Monster being processed */
+    void far *item;  /* Item being processed */
     int i;
-    register int enabled;
-    register int damage;
+    register int enabled;  /* Whether this option is active */
+    register int damage;  /* Damage applied by the attack */
     damage = input;
     enabled = 1;
     if ((*(int far *)((char far *)((*(WLD_RECORD far * near *)&abs_03_1add))+(0x68)))>0) {
@@ -206,6 +207,7 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
         }
     }
 }
+/* Roll the requested dice and return their sum. */
 int far _loadds wld_02_4411(int sides, int count)
 {
  int roll, seed;
@@ -223,12 +225,14 @@ int far _loadds wld_02_4411(int sides, int count)
  return total;
 }
 extern RECORD04 far * near abs_03_1add_b;
+/* Add healing to the character's current hit points. */
 void far _loadds wld_02_45f1(int amount)
 {
  (*(int far *)((char far *)((*(RECORD04 far * near *)&abs_03_1add_b))+(0x62)))=(amount+(*(int far *)((char far *)((*(RECORD04 far * near *)&abs_03_1add_b))+(0x62)))>(*(RECORD04 far * near *)&abs_03_1add_b)->maxhp)?(*(RECORD04 far * near *)&abs_03_1add_b)->maxhp:(*(int far *)((char far *)((*(RECORD04 far * near *)&abs_03_1add_b))+(0x62)))+amount;
 }
-extern char near abs_03_1db8[];
-extern char near abs_03_1e41[];
+extern char near abs_03_1db8[];  /* Data segment 3 at +0x1DB8 */
+extern char near abs_03_1e41[];  /* Data segment 3 at +0x1E41 */
+/* Respond when the player pulls the book from the shelf. */
 int far _loadds wld_02_6127(void)
 {
  if(imp_margc==2 && sameas(imp_margv[0],((char far *)((void _seg *)_DS + (void near *)(abs_03_1db8)))) && sameto(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1e41))))) {
@@ -239,11 +243,13 @@ int far _loadds wld_02_6127(void)
  }
  return 1;
 }
+/* Acknowledge the save command without writing a record here. */
 int far _loadds wld_02_61d9(void)
 {
  prfmsg(OKSAVED); outprf(imp_usrnum);
  return 0;
 }
+/* Check class and cooldown before adding food to the pack. */
 int far _loadds wld_02_61fc(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==1) {
@@ -255,7 +261,8 @@ int far _loadds wld_02_61fc(void)
  } else { prfmsg(NOTABL); outprf(imp_usrnum); }
  return 0;
 }
-extern char near abs_03_1e46[];
+extern char near abs_03_1e46[];  /* Data segment 3 at +0x1E46 */
+/* Check class, level and cooldown before casting halastrom. */
 int far _loadds wld_02_628f(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==5) {
@@ -267,7 +274,8 @@ int far _loadds wld_02_628f(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
-extern char near abs_03_1e52[];
+extern char near abs_03_1e52[];  /* Data segment 3 at +0x1E52 */
+/* Check class, level and cooldown before casting raetem. */
 int far _loadds wld_02_62f8(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==3) {
@@ -279,7 +287,8 @@ int far _loadds wld_02_62f8(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
-extern char near abs_03_1e5b[];
+extern char near abs_03_1e5b[];  /* Data segment 3 at +0x1E5B */
+/* Check class, level and cooldown before casting kadasim. */
 int far _loadds wld_02_6361(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==3) {
@@ -291,7 +300,8 @@ int far _loadds wld_02_6361(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
-extern char near abs_03_1e68[];
+extern char near abs_03_1e68[];  /* Data segment 3 at +0x1E68 */
+/* Check class, level and cooldown before casting taverse. */
 int far _loadds wld_02_63ca(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==6) {
@@ -303,6 +313,7 @@ int far _loadds wld_02_63ca(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
+/* Apply the healing spell selected by "dienve". */
 int far _loadds wld_02_6433(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==6) {
@@ -314,6 +325,7 @@ int far _loadds wld_02_6433(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
+/* Apply the healing spell selected by "dothyel". */
 int far _loadds wld_02_64aa(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==5) {
@@ -326,6 +338,7 @@ int far _loadds wld_02_64aa(void)
  return 0;
 }
 extern RECORD04 far * near abs_03_1ad9_b;
+/* Cast healing spell. */
 int far _loadds wld_02_6521(register int amount)
 {
  int cap1,cap2;
@@ -358,8 +371,9 @@ int far _loadds wld_02_6521(register int amount)
  }
  return 0;
 }
-extern char near abs_03_1e78[];
-extern char near abs_03_1c63[];
+extern char near abs_03_1e78[];  /* Data segment 3 at +0x1E78 */
+extern char near abs_03_1c63[];  /* Data segment 3 at +0x1C63 */
+/* Handle the player command "besod". */
 int far _loadds wld_02_6663(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==3) {
@@ -375,6 +389,7 @@ int far _loadds wld_02_6663(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
+/* Handle the player command "uthvas". */
 int far _loadds wld_02_6744(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==5) {
@@ -387,6 +402,7 @@ int far _loadds wld_02_6744(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
+/* Handle the player command "nathrak". */
 int far _loadds wld_02_67be(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==3) {
@@ -402,6 +418,7 @@ int far _loadds wld_02_67be(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
+/* Handle the player command "wubwah". */
 int far _loadds wld_02_6898(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==6) {
@@ -414,6 +431,7 @@ int far _loadds wld_02_6898(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
+/* Handle the player command "septu". */
 int far _loadds wld_02_6911(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==6) {
@@ -426,6 +444,7 @@ int far _loadds wld_02_6911(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
+/* Handle the player command "thoram". */
 int far _loadds wld_02_698a(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==5) {
@@ -438,6 +457,7 @@ int far _loadds wld_02_698a(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
+/* Handle the player command "kasha". */
 int far _loadds wld_02_6a03(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==3) {
@@ -454,6 +474,7 @@ int far _loadds wld_02_6a03(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
+/* Handle the player command "panosal". */
 int far _loadds wld_02_6aa7(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==3) {
@@ -465,8 +486,9 @@ int far _loadds wld_02_6aa7(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
-extern char near abs_03_1e90[];
-extern char near abs_03_1e97[];
+extern char near abs_03_1e90[];  /* Data segment 3 at +0x1E90 */
+extern char near abs_03_1e97[];  /* Data segment 3 at +0x1E97 */
+/* Handle the player command "eat". */
 int far _loadds wld_02_6b11(void)
 {
  if(sameas(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1e90)))) || sameas(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1e97))))) {
@@ -479,7 +501,8 @@ int far _loadds wld_02_6b11(void)
  } else { prfmsg(EATWHAT); outprf(imp_usrnum); }
  return 0;
 }
-extern char near abs_03_1ea3[];
+extern char near abs_03_1ea3[];  /* Data segment 3 at +0x1EA3 */
+/* Handle the player command "drink". */
 int far _loadds wld_02_6c21(void)
 {
  if(sameas(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1ea3))))) {
@@ -492,6 +515,7 @@ int far _loadds wld_02_6c21(void)
  } else { prfmsg(DRNKWHT); outprf(imp_usrnum); }
  return 0;
 }
+/* Handle the player command "sotol". */
 int far _loadds wld_02_6cf4(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==3) {
@@ -504,6 +528,7 @@ int far _loadds wld_02_6cf4(void)
  } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
+/* Announce "rest" to the room and send the actor a separate reply. */
 int far _loadds wld_02_6d78(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
@@ -513,7 +538,8 @@ int far _loadds wld_02_6d78(void)
  } else { prfmsg(NOREST); outprf(imp_usrnum); }
  return 0;
 }
-extern char near abs_03_1eaf[];
+extern char near abs_03_1eaf[];  /* Data segment 3 at +0x1EAF */
+/* Handle the character's death and relocation on "commit suicide". */
 int far _loadds wld_02_6dea(void)
 {
  if(sameas(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1eaf))))) {

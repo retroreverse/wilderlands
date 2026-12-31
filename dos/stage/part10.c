@@ -10,11 +10,11 @@
 #pragma option -Oe
 #pragma option -Og
 typedef struct { char pad[8]; int substt; } W10User;
-extern int far margc;
-extern int far usrnum;
-extern char far * far margv[];
-extern char far * far margn[];
-extern W10User far * far usrptr;
+extern int far margc;  /* Number of parsed command words */
+extern int far usrnum;  /* Current host channel */
+extern char far * far margv[];  /* Parsed command words */
+extern char far * far margn[];  /* Boundaries between parsed command words */
+extern W10User far * far usrptr;  /* Host state for the current user */
 extern void far prfmsg(int,...);
 extern void far outprf(int);
 extern void far clrprf(void);
@@ -95,6 +95,7 @@ extern void far wld_02_d8e1(W10Actor far *);
 extern void far wld_02_dd82(W10Actor far *);
 extern void far wld_02_dc91(W10Actor far *);
 extern void far wld_02_d81c(void);
+/* Handle the player command "ass". */
 int far _loadds wld_02_af74(void)
 {
     wld_02_e807(1183);
@@ -102,19 +103,22 @@ int far _loadds wld_02_af74(void)
     wld_02_d09e();
     return 0;
 }
+/* Send the actor and observer messages for "charm". */
 int far _loadds wld_02_afa2(void)
 {
     wld_02_afee(w10_s2008,w10_s2024,w10_s2048,w10_s206d,w10_s2087);
     return 0;
 }
+/* Send the actor and observer messages for "abuse". */
 int far _loadds wld_02_afc8(void)
 {
     wld_02_afee(w10_s20a8,w10_s20c2,w10_s20e6,w10_s20fe,w10_s2125);
     return 0;
 }
+/* Select the responses for the actor, target and other observers. */
 int far _loadds wld_02_afee(char far *a,char far *b,char far *c,char far *d,char far *e)
 {
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     wld_02_e505();
     wld_02_e60d();
     if (margc == 1) {
@@ -168,6 +172,7 @@ int far _loadds wld_02_afee(char far *a,char far *b,char far *c,char far *d,char
     outprf(usrnum);
     return 0;
 }
+/* Handle the player command "give". */
 int far _loadds wld_02_b44a(void)
 {
     wld_02_e505();
@@ -182,9 +187,10 @@ int far _loadds wld_02_b44a(void)
     }
     return 0;
 }
+/* Transfer a carried item to the named recipient if allowed. */
 int far _loadds wld_02_b4fe(char far *person,char far *thing)
 {
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     char far * far *other;
     int i;
     int allowed;
@@ -256,6 +262,7 @@ int far _loadds wld_02_b4fe(char far *person,char far *thing)
     wld_02_e807(1189);
     return 0;
 }
+/* Handle the player command "get". */
 int far _loadds wld_02_b950(void)
 {
     wld_02_e505();
@@ -282,9 +289,10 @@ int far _loadds wld_02_b950(void)
     outprf(usrnum);
     return 0;
 }
+/* Try to take an item from a visible character. */
 int far _loadds wld_02_ba86(char far *person,char far *thing)
 {
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     if ((w10_target = wld_02_e398(person)) == 0) {
         prfmsg(SNOTHR,wld_02_e7ae(person));
         outprf(usrnum);
@@ -343,9 +351,10 @@ int far _loadds wld_02_ba86(char far *person,char far *thing)
     wld_02_e807(1194);
     return 0;
 }
+/* Try to move a matching item from the room into the pack. */
 int far _loadds wld_02_bdc7(char far *s)
 {
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     if ((item = wld_02_e0c1(w10_current->room,s)) == 0) {
         wld_02_e807(1195);
         prfmsg(BYHELP,w10_current->name);
@@ -361,6 +370,7 @@ int far _loadds wld_02_bdc7(char far *s)
     wld_02_d09e();
     return 0;
 }
+/* Try to move the player north through the corresponding exit. */
 int far _loadds wld_02_bea9(void)
 {
     if (w10_current->room->slot[0] > 32767U) {
@@ -378,6 +388,7 @@ int far _loadds wld_02_bea9(void)
     }
     return 0;
 }
+/* Try to move the player south through the corresponding exit. */
 int far _loadds wld_02_bf89(void)
 {
     if (w10_current->room->slot[1] > 32767U) {
@@ -395,6 +406,7 @@ int far _loadds wld_02_bf89(void)
     }
     return 0;
 }
+/* Try to move the player east through the corresponding exit. */
 int far _loadds wld_02_c069(void)
 {
     if (w10_current->room->slot[2] > 32767U) {
@@ -412,6 +424,7 @@ int far _loadds wld_02_c069(void)
     }
     return 0;
 }
+/* Try to move the player west through the corresponding exit. */
 int far _loadds wld_02_c149(void)
 {
     if (w10_current->room->slot[3] > 32767U) {
@@ -429,6 +442,7 @@ int far _loadds wld_02_c149(void)
     }
     return 0;
 }
+/* Try to move the player up through the corresponding exit. */
 int far _loadds wld_02_c229(void)
 {
     if (w10_current->room->slot[4] > 32767U) {
@@ -446,6 +460,7 @@ int far _loadds wld_02_c229(void)
     }
     return 0;
 }
+/* Try to move the player down through the corresponding exit. */
 int far _loadds wld_02_c309(void)
 {
     if (w10_current->room->slot[5] > 32767U) {
@@ -463,10 +478,11 @@ int far _loadds wld_02_c309(void)
     }
     return 0;
 }
+/* Handle the player command "examine". */
 int far _loadds wld_02_c3e9(void)
 {
     register int hp,slot,i;
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     W10Creature far *creature;
     char text[20];
     wld_02_e505();
@@ -548,6 +564,7 @@ int far _loadds wld_02_c3e9(void)
     wld_02_d09e();
     return 0;
 }
+/* Handle the player command "push". */
 int far _loadds wld_02_c990(void)
 {
     wld_02_e60d();
@@ -579,6 +596,7 @@ int far _loadds wld_02_c990(void)
     }
     return 0;
 }
+/* Move the selected character to the destination room. */
 int far _loadds wld_02_cbd2(char far *a,char far *b,W10Item far *item,unsigned v)
 {
     if (item == &w10_items[255] || v > 30000U) return 0;
@@ -590,9 +608,10 @@ int far _loadds wld_02_cbd2(char far *a,char far *b,W10Item far *item,unsigned v
     wld_02_d52a(w10_target,item,spr(w10_s21f8,a));
     return 1;
 }
+/* Handle the player command "drop". */
 int far _loadds wld_02_cc99(void)
 {
-    char far * far *item;
+    char far * far *item;  /* Item being processed */
     int i;
     int allowed;
     wld_02_e505();
@@ -642,6 +661,7 @@ int far _loadds wld_02_cc99(void)
     wld_02_d09e();
     return 0;
 }
+/* Handle the player command "wink". */
 int far _loadds wld_02_cecc(void)
 {
     wld_02_e60d();
@@ -664,6 +684,7 @@ int far _loadds wld_02_cecc(void)
     }
     return 0;
 }
+/* Handle the player command "glare". */
 int far _loadds wld_02_cfbd(void)
 {
     wld_02_e60d();
@@ -685,6 +706,7 @@ int far _loadds wld_02_cfbd(void)
     }
     return 0;
 }
+/* Flush the message to everyone in the room except the actor. */
 void far _loadds wld_02_d09e(void)
 {
     W10Actor far *p;

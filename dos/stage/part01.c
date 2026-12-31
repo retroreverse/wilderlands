@@ -10,9 +10,9 @@
  * build/part01/verify.py. This translation unit requires mapped external data
  * and other shards when linking a complete module.
  */
-extern void far *wld_03_1ac7;
-extern void far *wld_03_1acb;
-extern int far usrnum;
+extern void far *wld_03_1ac7;  /* Data segment 3 at +0x1AC7 */
+extern void far *wld_03_1acb;  /* Data segment 3 at +0x1ACB */
+extern int far usrnum;  /* Current host channel */
 void far setbtv(void far *);
 void far clsmsg(void far *);
 void far clsbtv(void far *);
@@ -25,36 +25,36 @@ int far wld_02_32d0(int);
 typedef struct {
     char far *name;
     int message;
-    char bytes0006[30];
+    char bytes0006[30];  /* Record bytes at +0x0006 */
     int type;
-    unsigned char slots[6];
-    int hp[6];
-    char bytes0038[2];
-    char password[4];
+    unsigned char slots[6];  /* Occupied slot numbers */
+    int hp[6];  /* Hit points */
+    char bytes0038[2];  /* Record bytes at +0x0038 */
+    char password[4];  /* Password field */
 } WLD_LOCATION;
 typedef struct { char bytes[30]; } WLD_ITEM;
 typedef struct {
-    char s0000[30];
-    char s001e[20];
-    char s0032[34];
+    char s0000[30];  /* Record bytes at +0x0000 */
+    char s001e[20];  /* Record bytes at +0x001E */
+    char s0032[34];  /* Record bytes at +0x0032 */
     int channel, flags, sex;
-    char s005a[4];
-    WLD_LOCATION far *location;
-    char bytes0062[14];
+    char s005a[4];  /* Record bytes at +0x005A */
+    WLD_LOCATION far *location;  /* Room being processed */
+    char bytes0062[14];  /* Record bytes at +0x0062 */
     int count;
-    char bytes0072[24];
-    WLD_ITEM far *items[12];
+    char bytes0072[24];  /* Record bytes at +0x0072 */
+    WLD_ITEM far *items[12];  /* Items held in these slots */
     long flags00ba, experience;
-    char bytes00c2[9];
+    char bytes00c2[9];  /* Record bytes at +0x00C2 */
     char s00cb[15], s00da[15];
-    char bytes00e9[14];
+    char bytes00e9[14];  /* Record bytes at +0x00E9 */
     int attack, defense, v00fb, v00fd, v00ff;
-    char bytes0101[18];
+    char bytes0101[18];  /* Record bytes at +0x0101 */
     char s0113[20], s0127[20];
 } WLD_RECORD;
 typedef char wld_record_size_check[sizeof(WLD_RECORD)==0x13b ? 1 : -1];
-extern WLD_RECORD far *wld_03_1ae1;
-extern int far nterms;
+extern WLD_RECORD far *wld_03_1ae1;  /* Data segment 3 at +0x1AE1 */
+extern int far nterms;  /* Number of host channels */
 extern int wld_03_1ad7, wld_03_1ad5, wld_03_1ad3;
 extern int wld_03_1ad1, wld_03_1acf;
 extern char near wld_03_0000[], wld_03_1ae5[], wld_03_1aed[], wld_03_1af8[];
@@ -81,10 +81,10 @@ void far wld_02_d492(WLD_RECORD far *, char far *);
 void far wld_02_d52a(WLD_RECORD far *, void far *, char far *);
 int far wld_02_1876();
 extern WLD_LOCATION far wld_04_0000[];
-extern WLD_ITEM far wld_03_14dd[];
+extern WLD_ITEM far wld_03_14dd[];  /* Data segment 3 at +0x14DD */
 extern char near wld_03_1bc5[], wld_03_1bce[], wld_03_1bd7[], wld_03_1bde[];
 extern char near wld_03_1be5[], wld_03_1bed[], wld_03_1bf5[], wld_03_1c01[];
-extern char far * far margv[];
+extern char far * far margv[];  /* Parsed command words */
 void far clrprf();
 void far wld_02_4581(int,int);
 int far wld_02_4411(int,int);
@@ -92,20 +92,20 @@ extern char far wld_04_0592[];
 extern char near wld_03_1c0d[], wld_03_1c15[], wld_03_1c1a[];
 extern char near wld_03_1c1f[], wld_03_1c24[], wld_03_1c29[];
 void far wld_02_d09e();
-extern char near wld_03_1c2e[];
-extern char near wld_03_1c33[];
-extern char near wld_03_1c37[];
-extern char near wld_03_1c3c[];
-extern char near wld_03_1c40[];
-extern char near wld_03_1c46[];
-extern char near wld_03_1c4c[];
-extern char near wld_03_1c52[];
-extern char near wld_03_1c57[];
-extern char near wld_03_1c67[];
-extern char near wld_03_1c6f[];
-extern char near wld_03_1c74[];
-extern char near wld_03_1c7e[];
-extern char near wld_03_1c86[];
+extern char near wld_03_1c2e[];  /* Data segment 3 at +0x1C2E */
+extern char near wld_03_1c33[];  /* Data segment 3 at +0x1C33 */
+extern char near wld_03_1c37[];  /* Data segment 3 at +0x1C37 */
+extern char near wld_03_1c3c[];  /* Data segment 3 at +0x1C3C */
+extern char near wld_03_1c40[];  /* Data segment 3 at +0x1C40 */
+extern char near wld_03_1c46[];  /* Data segment 3 at +0x1C46 */
+extern char near wld_03_1c4c[];  /* Data segment 3 at +0x1C4C */
+extern char near wld_03_1c52[];  /* Data segment 3 at +0x1C52 */
+extern char near wld_03_1c57[];  /* Data segment 3 at +0x1C57 */
+extern char near wld_03_1c67[];  /* Data segment 3 at +0x1C67 */
+extern char near wld_03_1c6f[];  /* Data segment 3 at +0x1C6F */
+extern char near wld_03_1c74[];  /* Data segment 3 at +0x1C74 */
+extern char near wld_03_1c7e[];  /* Data segment 3 at +0x1C7E */
+extern char near wld_03_1c86[];  /* Data segment 3 at +0x1C86 */
 int far wld_02_445e(int,int);
 void far wld_02_44dc(int,int);
 void far wld_02_45f1(int);
@@ -114,17 +114,17 @@ extern char far wld_04_0ae6[];
 long far atol(char far *);
 typedef struct {
     char far *name;
-    char bytes0004[4];
-    int level;
-    char bytes000a[6];
-    char far *weapon;
+    char bytes0004[4];  /* Record bytes at +0x0004 */
+    int level;  /* Character level */
+    char bytes000a[6];  /* Record bytes at +0x000A */
+    char far *weapon;  /* Weapon used in combat */
     int attack, armor;
-    char bytes0018[2];
+    char bytes0018[2];  /* Record bytes at +0x0018 */
     int gold, silver;
-    char bytes001e[2];
+    char bytes001e[2];  /* Record bytes at +0x001E */
     int id;
 } WLD_MONSTER;
-extern char near wld_03_1bbb[];
+extern char near wld_03_1bbb[];  /* Data segment 3 at +0x1BBB */
 void far * far wld_02_e01f(WLD_RECORD far *,char far *);
 void far wld_02_e231(WLD_RECORD far *,void far *);
 WLD_MONSTER far * far wld_02_e41e(WLD_LOCATION far *,char far *);
@@ -157,34 +157,34 @@ int far wld_02_3264(void);
 int far wld_02_327f(void);
 int far wld_02_329a(void);
 int far wld_02_32b5(void);
-extern char near wld_03_1b04[];
-extern char near wld_03_1b09[];
-extern char near wld_03_1b21[];
-extern char near wld_03_1b26[];
-extern char near wld_03_1b2d[];
-extern char near wld_03_1b35[];
-extern char near wld_03_1b3b[];
-extern char near wld_03_1b43[];
-extern char near wld_03_1b49[];
-extern char near wld_03_1b4b[];
-extern char near wld_03_1b4f[];
-extern char near wld_03_1b51[];
-extern char near wld_03_1b57[];
-extern char near wld_03_1b59[];
-extern char near wld_03_1b5f[];
-extern char near wld_03_1b61[];
-extern char near wld_03_1b6a[];
-extern char near wld_03_1b73[];
-extern char near wld_03_1b82[];
-extern char near wld_03_1b8c[];
-extern char near wld_03_1b96[];
-extern char near wld_03_1b98[];
-extern char near wld_03_1ba1[];
-extern char near wld_03_1b2b[];
-extern char near wld_03_1b5d[];
+extern char near wld_03_1b04[];  /* Data segment 3 at +0x1B04 */
+extern char near wld_03_1b09[];  /* Data segment 3 at +0x1B09 */
+extern char near wld_03_1b21[];  /* Data segment 3 at +0x1B21 */
+extern char near wld_03_1b26[];  /* Data segment 3 at +0x1B26 */
+extern char near wld_03_1b2d[];  /* Data segment 3 at +0x1B2D */
+extern char near wld_03_1b35[];  /* Data segment 3 at +0x1B35 */
+extern char near wld_03_1b3b[];  /* Data segment 3 at +0x1B3B */
+extern char near wld_03_1b43[];  /* Data segment 3 at +0x1B43 */
+extern char near wld_03_1b49[];  /* Data segment 3 at +0x1B49 */
+extern char near wld_03_1b4b[];  /* Data segment 3 at +0x1B4B */
+extern char near wld_03_1b4f[];  /* Data segment 3 at +0x1B4F */
+extern char near wld_03_1b51[];  /* Data segment 3 at +0x1B51 */
+extern char near wld_03_1b57[];  /* Data segment 3 at +0x1B57 */
+extern char near wld_03_1b59[];  /* Data segment 3 at +0x1B59 */
+extern char near wld_03_1b5f[];  /* Data segment 3 at +0x1B5F */
+extern char near wld_03_1b61[];  /* Data segment 3 at +0x1B61 */
+extern char near wld_03_1b6a[];  /* Data segment 3 at +0x1B6A */
+extern char near wld_03_1b73[];  /* Data segment 3 at +0x1B73 */
+extern char near wld_03_1b82[];  /* Data segment 3 at +0x1B82 */
+extern char near wld_03_1b8c[];  /* Data segment 3 at +0x1B8C */
+extern char near wld_03_1b96[];  /* Data segment 3 at +0x1B96 */
+extern char near wld_03_1b98[];  /* Data segment 3 at +0x1B98 */
+extern char near wld_03_1ba1[];  /* Data segment 3 at +0x1BA1 */
+extern char near wld_03_1b2b[];  /* Data segment 3 at +0x1B2B */
+extern char near wld_03_1b5d[];  /* Data segment 3 at +0x1B5D */
 typedef struct { char bytes0000[8]; int state; } WLD_USER;
-extern WLD_USER far * far usrptr;
-extern int far margc;
+extern WLD_USER far * far usrptr;  /* Host state for the current user */
+extern int far margc;  /* Number of parsed command words */
 void far btupmt(int,int);
 void far insbtv(void far *);
 unsigned far strlen(const char far *);
@@ -203,6 +203,7 @@ extern char far wld_04_aa04[];
 int far wld_02_00bf();
 #pragma option -k-
 #pragma option -O
+/* Register the game and open its message catalog and player file. */
 void far _loadds wld_02_0000()
 {
     stzcpy(wld_03_0000, gmdnam(wld_03_1ae5), 25);
@@ -218,10 +219,11 @@ void far _loadds wld_02_0000()
     rtkick(5, wld_02_a207);
 }
 #pragma option -Oe -Ob
+/* Route the player's input according to the current game state. */
 int far _loadds wld_02_00bf()
 {
     register int state;
-    int roll;
+    int roll;  /* Random roll for this check */
     setmbk(wld_03_1ac7);
     setbtv(wld_03_1acb);
     wld_03_1add = wld_03_1ae1 + usrnum;
@@ -677,10 +679,11 @@ int far _loadds wld_02_00bf()
     return 1;
 }
 #pragma option -O
+/* Initialize a new character for the selected user. */
 int far _loadds wld_02_1483(int user)
 {
-    WLD_RECORD far *record;
-    char far *account;
+    WLD_RECORD far *record;  /* Player data for the current operation */
+    char far *account;  /* Host account record */
     register int number = user;
     record = wld_03_1ae1 + number;
     account = uacoff(number);
@@ -711,10 +714,11 @@ int far _loadds wld_02_1483(int user)
     return 0;
 }
 #pragma option -Oe
+/* Read the user's character from the player database. */
 int far _loadds wld_02_1648(register int user)
 {
-    WLD_RECORD far *record;
-    char far *account;
+    WLD_RECORD far *record;  /* Player data for the current operation */
+    char far *account;  /* Host account record */
     record = wld_03_1ae1 + user;
     account = uacoff(user);
     strcpy((char far *)record, account);
@@ -740,6 +744,7 @@ int far _loadds wld_02_1648(register int user)
     return 0;
 }
 #pragma option -O
+/* Write back the character when the player leaves. */
 void far _loadds wld_02_17b0()
 {
     wld_03_1add = wld_03_1ae1 + usrnum;
@@ -755,6 +760,7 @@ void far _loadds wld_02_17b0()
     }
 }
 #pragma option -O
+/* Convert room and item pointers to catalog indices before saving. */
 int far _loadds wld_02_1876()
 {
     int i;
@@ -764,6 +770,7 @@ int far _loadds wld_02_1876()
     return 0;
 }
 #pragma option -O
+/* Rebuild room and item pointers from the saved catalog indices. */
 int far _loadds wld_02_18f2()
 {
     int i;
@@ -773,6 +780,7 @@ int far _loadds wld_02_18f2()
     return 0;
 }
 #pragma option -O
+/* Delete the departing account's character from the player file. */
 void far _loadds wld_02_1954(void far *key)
 {
     setbtv(wld_03_1acb);
@@ -780,12 +788,14 @@ void far _loadds wld_02_1954(void far *key)
         delbtv();
 }
 #pragma option -O
+/* Close the player file and message catalog at shutdown. */
 void far _loadds wld_02_198f()
 {
     clsmsg(wld_03_1ac7);
     clsbtv(wld_03_1acb);
 }
 #pragma option -O
+/* Send the game's login announcement to the caller. */
 int far _loadds wld_02_19b7()
 {
     setmbk(wld_03_1ac7);
@@ -794,14 +804,15 @@ int far _loadds wld_02_19b7()
     return 0;
 }
 #pragma option -Og -Ob
+/* Resolve an attack against the selected opponent. */
 int far _loadds wld_02_19ea()
 {
-    int slot;
-    WLD_MONSTER far *monster;
-    void far *item;
+    int slot;  /* Index into the slot table */
+    WLD_MONSTER far *monster;  /* Monster being processed */
+    void far *item;  /* Item being processed */
     int i;
-    register int enabled;
-    register int damage;
+    register int enabled;  /* Whether this option is active */
+    register int damage;  /* Damage applied by the attack */
     enabled = 1;
     if ((*(int far *)((char far *)(wld_03_1add)+(104)))>0) {
         if ((item = wld_02_e01f(wld_03_1add,wld_03_1bbb)) != (void far *)0)
@@ -892,6 +903,7 @@ int far _loadds wld_02_19ea()
     return 0;
 }
 #pragma option -O
+/* Set the character the player will follow. */
 int far _loadds wld_02_1fb7()
 {
     if (sameas((char far *)wld_03_1add+218,wld_03_1bb4)) {
@@ -916,14 +928,15 @@ int far _loadds wld_02_1fb7()
     return 0;
 }
 #pragma option -Og -Ob
+/* Resolve the attack and report its effect on the target. */
 void far _loadds wld_02_20bd(int input, char far *weapon)
 {
-    int slot;
-    WLD_MONSTER far *monster;
-    void far *item;
+    int slot;  /* Index into the slot table */
+    WLD_MONSTER far *monster;  /* Monster being processed */
+    void far *item;  /* Item being processed */
     int i;
-    register int enabled;
-    register int damage;
+    register int enabled;  /* Whether this option is active */
+    register int damage;  /* Damage applied by the attack */
     damage = input;
     enabled = 1;
     if ((*(int far *)((char far *)(wld_03_1add)+(104)))>0) {
@@ -1014,6 +1027,7 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
     }
 }
 #pragma option -O
+/* Apply combat damage to the selected opponent. */
 void far _loadds wld_02_25f1(int damage)
 {
     if (((*(int far *)((char far *)(wld_03_1ad9)+(98))) -= damage) <= 0) {
@@ -1033,6 +1047,7 @@ void far _loadds wld_02_25f1(int damage)
     }
 }
 #pragma option -O
+/* Apply incoming damage to the acting character. */
 void far _loadds wld_02_2710(int damage)
 {
     if (((*(int far *)((char far *)(wld_03_1add)+(98))) -= damage) <= 0) {
@@ -1046,6 +1061,7 @@ void far _loadds wld_02_2710(int damage)
     }
 }
 #pragma option -O
+/* Respond to library commands such as a catalog request. */
 int far _loadds wld_02_27c7()
 {
     if (sameas(margv[0],wld_03_1c0d)) {
@@ -1080,6 +1096,7 @@ int far _loadds wld_02_27c7()
     return 1;
 }
 #pragma option -O
+/* Show the tavern menu and handle food and drink orders. */
 int far _loadds wld_02_28d9()
 {
     if (sameas(margv[0],wld_03_1c2e)) {
@@ -1136,6 +1153,7 @@ int far _loadds wld_02_28d9()
     return 1;
 }
 #pragma option -O
+/* List the available drinks and process the player's purchase. */
 int far _loadds wld_02_2bd0()
 {
     if (sameas(margv[0],wld_03_1c2e)) {
@@ -1182,6 +1200,7 @@ int far _loadds wld_02_2bd0()
     return 1;
 }
 #pragma option -O
+/* Process deposits and withdrawals against the player's gold balance. */
 int far _loadds wld_02_2e33()
 {
     if (sameas(margv[0],wld_03_1c67) && sameas(margv[2],wld_03_1c6f)) {
@@ -1240,6 +1259,7 @@ int far _loadds wld_02_2e33()
     return 1;
 }
 #pragma option -O
+/* Route purchases in the spell shoppe through the shared shop handler. */
 int far _loadds wld_02_3264(void)
 {
     int result;
@@ -1247,6 +1267,7 @@ int far _loadds wld_02_3264(void)
     return result;
 }
 #pragma option -O
+/* Route purchases in the general store through the shared shop handler. */
 int far _loadds wld_02_327f(void)
 {
     int result;
@@ -1254,6 +1275,7 @@ int far _loadds wld_02_327f(void)
     return result;
 }
 #pragma option -O
+/* Route purchases in the armory through the shared shop handler. */
 int far _loadds wld_02_329a(void)
 {
     int result;
@@ -1261,6 +1283,7 @@ int far _loadds wld_02_329a(void)
     return result;
 }
 #pragma option -O
+/* Route purchases in the weaponry through the shared shop handler. */
 int far _loadds wld_02_32b5(void)
 {
     int result;

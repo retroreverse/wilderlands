@@ -841,669 +841,669 @@ struct wld_item_catalog_tail_record {
     /* +0x1A */ int f1a;
     /* +0x1C */ int f1c;
 };
-extern struct wld_module_record wld_module_descriptor;
-extern char wld_indefinite_item_na_03_003d[30];
-extern char wld_indefinite_text_buffer[40];
-extern char wld_possessive_item_na_03_0083[30];
-extern char text_empty_00a1[1];
-extern char wld_command_scratch_buffer[39];
-extern struct wld_command_record wld_command_dispatch_table[337];
+extern struct wld_module_record wld_module_descriptor;  /* Entry points registered with MajorBBS */
+extern char wld_indefinite_item_na_03_003d[30];  /* Data segment 3 at +0x003D */
+extern char wld_indefinite_text_buffer[40];  /* Text with an indefinite article attached */
+extern char wld_possessive_item_na_03_0083[30];  /* Data segment 3 at +0x0083 */
+extern char text_empty_00a1[1];  /* String fragment at +0x00A1 in segment 3 */
+extern char wld_command_scratch_buffer[39];  /* Working copy of the player's command */
+extern struct wld_command_record wld_command_dispatch_table[337];  /* Verb, handler and permission for each command */
 extern unsigned wld_command_dispatch_count;
-extern struct wld_monster_catalog_03_0df5_t far wld_monster_catalog_header;
-extern struct wld_monster_catalog_record far wld_monster_catalog;
-extern int far wld_monster_catalog_end;
-extern struct wld_monster_catalog_03_1453_t wld_monster_catalog_tail;
-extern struct wld_item_catalog_record far wld_item_catalog[24];
-extern struct wld_item_catalog_e_03_17ad_row far wld_item_catalog_extension[23];
-extern struct wld_item_catalog_tail_record far wld_item_catalog_tail;
-extern void *wld_player_iteration_cursor;
-extern void *wld_location_storage_1a81[17];
-extern int wld_world_tick_counter;
-extern void *wld_message_catalog;
-extern void *wld_player_database;
-extern int wld_world_event_counter;
-extern int wld_world_event_phase;
-extern int wld_world_tick_phase;
-extern int wld_world_tick_count;
-extern int wld_module_number;
-extern void *wld_target_player;
-extern void *wld_current_player;
-extern void *wld_online_players;
-extern char text_wld_mdf_1ae5[8];
-extern char text_wldmsg_mcv_1aed[11];
-extern char text_wlduser_1af8[9];
-extern char text_at_1b01[3];
-extern char text_exit_1b04[5];
-extern char text_empty_1b09[2];
-extern char text_hand_1b0b[4];
-extern char text_empty_1b0f[2];
-extern char text_clothes_1b11[8];
-extern char text_peasant_1b19[8];
-extern char text_nad_1b21[3];
-extern char text_empty_1b24[2];
-extern char text_nobod_1b26[5];
-extern char text_empty_1b2b[2];
-extern char text_nothing_1b2d[8];
-extern char text_noway_1b35[6];
-extern char text_nowher_1b3b[6];
-extern char text_empty_1b41[2];
-extern char text_noho_1b43[4];
-extern char text_empty_1b47[2];
-extern char text_empty_1b49[2];
-extern char text_elf_1b4b[4];
-extern char text_empty_1b4f[2];
-extern char text_dwarf_1b51[6];
-extern char text_empty_1b57[2];
-extern char text_hum_1b59[3];
-extern char text_empty_1b5c[1];
-extern char text_empty_1b5d[2];
-extern char text_empty_1b5f[2];
-extern char text_halfling_1b61[9];
-extern char text_alcabeth_1b6a[9];
-extern char text_floral_heights_1b73[15];
-extern char text_hillc_1b82[5];
-extern char text_rest_1b87[5];
-extern char text_darkmount_1b8c[10];
-extern char text_empty_1b96[2];
-extern char text_eventine_1b98[9];
-extern char text_xxxx_1ba1[5];
-extern char text_his_1ba6[4];
-extern char text_her_1baa[4];
-extern char text_sysop_1bae[6];
-extern char text_no_go_1bb4[5];
-extern char text_empty_1bb9[2];
-extern char text_ruby_ring_1bbb[10];
-extern char text_pizadren_1bc5[9];
-extern char text_pizadren_1bce[9];
-extern char text_niveus_1bd7[7];
-extern char text_niveus_1bde[7];
-extern char text_sylvorn_1be5[8];
-extern char text_sylvorn_1bed[8];
-extern char text_tharnicshen_1bf5[12];
-extern char text_tharnicshen_1c01[12];
-extern char text_catalog_1c0d[8];
-extern char text_read_1c15[5];
-extern char text_ref_1c1a[5];
-extern char text_ref_1c1f[5];
-extern char text_ref_1c24[5];
-extern char text_ref_1c29[5];
-extern char text_men_1c2e[3];
-extern char text_empty_1c31[2];
-extern char text_buy_1c33[4];
-extern char text_stew_1c37[5];
-extern char text_ale_1c3c[4];
-extern char text_steak_1c40[6];
-extern char text_pinch_1c46[6];
-extern char text_wench_1c4c[6];
-extern char text_wine_1c52[5];
-extern char text_dwarven_spir_1c57[12];
-extern char text_its_1c63[4];
-extern char text_depo_1c67[4];
-extern char text_sit_1c6b[4];
-extern char text_gold_1c6f[5];
-extern char text_schilling_1c74[10];
-extern char text_balance_1c7e[8];
-extern char text_with_1c86[4];
-extern char text_draw_1c8a[5];
-extern char text_sell_1c8f[5];
-extern char text_stock_1c94[6];
-extern char text_sign_1c9a[5];
-extern char text_ruins_1c9f[6];
-extern char text_of_1ca5[3];
-extern char text_harak_1ca8[6];
-extern char text_thieves_1cae[8];
-extern char text_hall_1cb6[5];
-extern char text_clerical_1cbb[9];
-extern char text_temple_1cc4[7];
-extern char text_druidic_1ccb[8];
-extern char text_warriors_1cd3[9];
-extern char text_magicians_1cdc[10];
-extern char text_rangers_1ce6[8];
-extern char text_alcabeth_1cee[9];
-extern char text_thyes_1cf7[6];
-extern char text_darkmount_1cfd[10];
-extern char text_recall_1d07[7];
-extern char text_jo_1d0e[2];
-extern char text_in_1d10[3];
-extern char text_cl_1d13[2];
-extern char text_ass_1d15[4];
-extern char text_ranger_1d19[7];
-extern char text_thief_1d20[6];
-extern char text_magician_1d26[9];
-extern char text_warrior_1d2f[8];
-extern char text_cleric_1d37[7];
-extern char text_druid_1d3e[6];
-extern char text_train_1d44[6];
-extern char text_me_1d4a[3];
-extern char text_use_1d4d[4];
-extern char text_hemp_rope_1d51[10];
-extern char text_altar_1d5b[6];
-extern char text_offer_1d61[6];
-extern char text_stone_1d67[6];
-extern char text_enter_1d6d[6];
-extern char text_well_1d73[5];
-extern char text_play_1d78[5];
-extern char text_slots_1d7d[6];
-extern char text_door_1d83[5];
-extern char text_trees_1d88[6];
-extern char text_tree_1d8e[5];
-extern char text_get_1d93[4];
-extern char text_take_1d97[5];
-extern char text_broadsword_1d9c[11];
-extern char text_ticket_1da7[7];
-extern char text_pray_1dae[5];
-extern char text_look_1db3[5];
-extern char text_pull_1db8[5];
-extern char text_lever_1dbd[6];
-extern char text_go_1dc3[3];
-extern char text_passage_1dc6[8];
-extern char text_picture_1dce[8];
-extern char text_place_1dd6[6];
-extern char text_put_1ddc[4];
-extern char text_tusk_1de0[5];
-extern char text_pedistol_1de5[9];
-extern char text_prongs_1dee[7];
-extern char text_scroll_1df5[7];
-extern char text_drink_1dfc[6];
-extern char text_water_1e02[6];
-extern char text_fountain_1e08[9];
-extern char text_head_1e11[5];
-extern char text_handle_1e16[7];
-extern char text_climb_1e1d[6];
-extern char text_ladder_1e23[7];
-extern char text_torch_1e2a[6];
-extern char text_chain_1e30[6];
-extern char text_table_1e36[6];
-extern char text_push_1e3c[5];
-extern char text_book_1e41[5];
-extern char text_wrath_1e46[6];
-extern char text_spell_1e4c[6];
-extern char text_fireball_1e52[9];
-extern char text_cone_of_cold_1e5b[13];
-extern char text_lightening_bolt_1e68[16];
-extern char text_some_invisible_1e78[15];
-extern char text_presence_1e87[9];
-extern char text_rati_1e90[4];
-extern char text_on_1e94[3];
-extern char text_iron_ration_1e97[12];
-extern char text_gold_potion_1ea3[12];
-extern char text_suicide_1eaf[8];
-extern char text_attack_1eb7[7];
-extern char text_bank_1ebe[5];
-extern char text_casino_1ec3[7];
-extern char text_classes_1eca[8];
-extern char text_cleric_1ed2[7];
-extern char text_commands_1ed9[9];
-extern char text_death_1ee2[6];
-extern char text_druid_1ee8[6];
-extern char text_gods_1eee[5];
-extern char text_history_1ef3[8];
-extern char text_info_1efb[5];
-extern char text_library_1f00[8];
-extern char text_list_1f08[5];
-extern char text_magician_1f0d[9];
-extern char text_player_1f16[7];
-extern char text_ranger_1f1d[7];
-extern char text_shops_1f24[6];
-extern char text_spells_1f2a[7];
-extern char text_teleport_1f31[9];
-extern char text_thief_1f3a[6];
-extern char text_training_1f40[9];
-extern char text_warrior_1f49[8];
-extern char text_weapons_1f51[8];
-extern char text_empty_1f59[4];
-extern char text_lawful_1f5d[7];
-extern char text_lawful_1f64[7];
-extern char text_neutral_1f6b[8];
-extern char text_chaotic_neutral_1f73[16];
-extern char text_chaotic_1f83[8];
-extern char text_robes_1f8b[6];
-extern char text_leathermail_1f91[12];
-extern char text_examine_1f9d[8];
-extern char text_see_1fa5[4];
-extern char text_inspect_1fa9[8];
-extern char text_think_1fb1[6];
-extern char text_rub_1fb7[4];
-extern char text_orb_1fbb[4];
-extern char text_some_invisible_pr_03_1fbf[24];
-extern char text_shadowy_presence_1fd7[19];
-extern char text_north_1fea[6];
-extern char text_south_1ff0[6];
-extern char text_east_1ff6[5];
-extern char text_west_1ffb[5];
-extern char text_up_2000[3];
-extern char text_down_2003[5];
-extern char text_is_looking_wishful_2008[26];
-extern char text_empty_2022[2];
-extern char text_sure_the_is_enjoy_03_2024[36];
-extern char text_sure_your_is_enjo_03_2048[37];
-extern char text_now_isn_that_cute_206d[26];
-extern char text_is_longing_for_fr_03_2087[33];
-extern char text_has_nasty_look_20a8[26];
-extern char text_why_what_did_the_03_20c2[36];
-extern char text_little_weird_no_20e6[24];
-extern char text_now_why_would_you_03_20fe[39];
-extern char text_is_savagely_looki_03_2125[36];
-extern char text_kiss_2149[5];
-extern char text_hug_214e[4];
-extern char text_invisible_2152[10];
-extern char text_unseen_215c[7];
-extern char text_mystical_2163[9];
-extern char text_magical_216c[8];
-extern char text_to_2174[3];
-extern char text_empty_2177[3];
-extern char text_from_217a[5];
-extern char text_near_death_217f[11];
-extern char text_severely_218a[9];
-extern char text_wounded_2193[8];
+extern struct wld_monster_catalog_03_0df5_t far wld_monster_catalog_header;  /* Leading bytes of the monster table */
+extern struct wld_monster_catalog_record far wld_monster_catalog;  /* Monster definitions indexed by type */
+extern int far wld_monster_catalog_end;  /* End marker for the monster table */
+extern struct wld_monster_catalog_03_1453_t wld_monster_catalog_tail;  /* Trailing data in the monster table */
+extern struct wld_item_catalog_record far wld_item_catalog[24];  /* Item definitions indexed by type */
+extern struct wld_item_catalog_e_03_17ad_row far wld_item_catalog_extension[23];  /* Continuation of the item definitions */
+extern struct wld_item_catalog_tail_record far wld_item_catalog_tail;  /* Trailing data in the item table */
+extern void *wld_player_iteration_cursor;  /* Resume point for the next player search */
+extern void *wld_location_storage_1a81[17];  /* Location pointers in data segment 3 */
+extern int wld_world_tick_counter;  /* Number of rooms visited by the nearby broadcast */
+extern void *wld_message_catalog;  /* Open game message bank */
+extern void *wld_player_database;  /* Btrieve handle for saved characters */
+extern int wld_world_event_counter;  /* Counter used to schedule world events */
+extern int wld_world_event_phase;  /* Current step in the world event cycle */
+extern int wld_world_tick_phase;  /* Current step in the game timer cycle */
+extern int wld_world_tick_count;  /* Number of game timer ticks */
+extern int wld_module_number;  /* Module index assigned at registration */
+extern void *wld_target_player;  /* Character selected by the command */
+extern void *wld_current_player;  /* Character whose command is being processed */
+extern void *wld_online_players;  /* Connected characters indexed by channel */
+extern char text_wld_mdf_1ae5[8];  /* String fragment at +0x1AE5 in segment 3 */
+extern char text_wldmsg_mcv_1aed[11];  /* String fragment at +0x1AED in segment 3 */
+extern char text_wlduser_1af8[9];  /* String fragment at +0x1AF8 in segment 3 */
+extern char text_at_1b01[3];  /* String fragment at +0x1B01 in segment 3 */
+extern char text_exit_1b04[5];  /* String fragment at +0x1B04 in segment 3 */
+extern char text_empty_1b09[2];  /* String fragment at +0x1B09 in segment 3 */
+extern char text_hand_1b0b[4];  /* String fragment at +0x1B0B in segment 3 */
+extern char text_empty_1b0f[2];  /* Command spelling dispatched to command_empty_bf89 */
+extern char text_clothes_1b11[8];  /* String fragment at +0x1B11 in segment 3 */
+extern char text_peasant_1b19[8];  /* String fragment at +0x1B19 in segment 3 */
+extern char text_nad_1b21[3];  /* String fragment at +0x1B21 in segment 3 */
+extern char text_empty_1b24[2];  /* String fragment at +0x1B24 in segment 3 */
+extern char text_nobod_1b26[5];  /* String fragment at +0x1B26 in segment 3 */
+extern char text_empty_1b2b[2];  /* String fragment at +0x1B2B in segment 3 */
+extern char text_nothing_1b2d[8];  /* String fragment at +0x1B2D in segment 3 */
+extern char text_noway_1b35[6];  /* String fragment at +0x1B35 in segment 3 */
+extern char text_nowher_1b3b[6];  /* String fragment at +0x1B3B in segment 3 */
+extern char text_empty_1b41[2];  /* Command spelling dispatched to command_empty_c069 */
+extern char text_noho_1b43[4];  /* String fragment at +0x1B43 in segment 3 */
+extern char text_empty_1b47[2];  /* Command spelling dispatched to command_empty_c149 */
+extern char text_empty_1b49[2];  /* String fragment at +0x1B49 in segment 3 */
+extern char text_elf_1b4b[4];  /* String fragment at +0x1B4B in segment 3 */
+extern char text_empty_1b4f[2];  /* String fragment at +0x1B4F in segment 3 */
+extern char text_dwarf_1b51[6];  /* String fragment at +0x1B51 in segment 3 */
+extern char text_empty_1b57[2];  /* String fragment at +0x1B57 in segment 3 */
+extern char text_hum_1b59[3];  /* String fragment at +0x1B59 in segment 3 */
+extern char text_empty_1b5c[1];  /* String fragment at +0x1B5C in segment 3 */
+extern char text_empty_1b5d[2];  /* Command spelling dispatched to command_empty_bea9 */
+extern char text_empty_1b5f[2];  /* String fragment at +0x1B5F in segment 3 */
+extern char text_halfling_1b61[9];  /* String fragment at +0x1B61 in segment 3 */
+extern char text_alcabeth_1b6a[9];  /* String fragment at +0x1B6A in segment 3 */
+extern char text_floral_heights_1b73[15];  /* String fragment at +0x1B73 in segment 3 */
+extern char text_hillc_1b82[5];  /* String fragment at +0x1B82 in segment 3 */
+extern char text_rest_1b87[5];  /* Command spelling dispatched to command_rest */
+extern char text_darkmount_1b8c[10];  /* String fragment at +0x1B8C in segment 3 */
+extern char text_empty_1b96[2];  /* String fragment at +0x1B96 in segment 3 */
+extern char text_eventine_1b98[9];  /* String fragment at +0x1B98 in segment 3 */
+extern char text_xxxx_1ba1[5];  /* String fragment at +0x1BA1 in segment 3 */
+extern char text_his_1ba6[4];  /* String fragment at +0x1BA6 in segment 3 */
+extern char text_her_1baa[4];  /* String fragment at +0x1BAA in segment 3 */
+extern char text_sysop_1bae[6];  /* String fragment at +0x1BAE in segment 3 */
+extern char text_no_go_1bb4[5];  /* String fragment at +0x1BB4 in segment 3 */
+extern char text_empty_1bb9[2];  /* Command spelling dispatched to command_empty */
+extern char text_ruby_ring_1bbb[10];  /* String fragment at +0x1BBB in segment 3 */
+extern char text_pizadren_1bc5[9];  /* String fragment at +0x1BC5 in segment 3 */
+extern char text_pizadren_1bce[9];  /* String fragment at +0x1BCE in segment 3 */
+extern char text_niveus_1bd7[7];  /* String fragment at +0x1BD7 in segment 3 */
+extern char text_niveus_1bde[7];  /* String fragment at +0x1BDE in segment 3 */
+extern char text_sylvorn_1be5[8];  /* String fragment at +0x1BE5 in segment 3 */
+extern char text_sylvorn_1bed[8];  /* String fragment at +0x1BED in segment 3 */
+extern char text_tharnicshen_1bf5[12];  /* String fragment at +0x1BF5 in segment 3 */
+extern char text_tharnicshen_1c01[12];  /* String fragment at +0x1C01 in segment 3 */
+extern char text_catalog_1c0d[8];  /* String fragment at +0x1C0D in segment 3 */
+extern char text_read_1c15[5];  /* String fragment at +0x1C15 in segment 3 */
+extern char text_ref_1c1a[5];  /* String fragment at +0x1C1A in segment 3 */
+extern char text_ref_1c1f[5];  /* String fragment at +0x1C1F in segment 3 */
+extern char text_ref_1c24[5];  /* String fragment at +0x1C24 in segment 3 */
+extern char text_ref_1c29[5];  /* String fragment at +0x1C29 in segment 3 */
+extern char text_men_1c2e[3];  /* String fragment at +0x1C2E in segment 3 */
+extern char text_empty_1c31[2];  /* Command spelling dispatched to command_empty_c229 */
+extern char text_buy_1c33[4];  /* Command spelling dispatched to command_buy */
+extern char text_stew_1c37[5];  /* String fragment at +0x1C37 in segment 3 */
+extern char text_ale_1c3c[4];  /* String fragment at +0x1C3C in segment 3 */
+extern char text_steak_1c40[6];  /* String fragment at +0x1C40 in segment 3 */
+extern char text_pinch_1c46[6];  /* Command spelling dispatched to command_abuse */
+extern char text_wench_1c4c[6];  /* String fragment at +0x1C4C in segment 3 */
+extern char text_wine_1c52[5];  /* String fragment at +0x1C52 in segment 3 */
+extern char text_dwarven_spir_1c57[12];  /* String fragment at +0x1C57 in segment 3 */
+extern char text_its_1c63[4];  /* String fragment at +0x1C63 in segment 3 */
+extern char text_depo_1c67[4];  /* String fragment at +0x1C67 in segment 3 */
+extern char text_sit_1c6b[4];  /* Command spelling dispatched to command_sit */
+extern char text_gold_1c6f[5];  /* Command spelling dispatched to command_gold */
+extern char text_schilling_1c74[10];  /* String fragment at +0x1C74 in segment 3 */
+extern char text_balance_1c7e[8];  /* String fragment at +0x1C7E in segment 3 */
+extern char text_with_1c86[4];  /* String fragment at +0x1C86 in segment 3 */
+extern char text_draw_1c8a[5];  /* Command spelling dispatched to command_act */
+extern char text_sell_1c8f[5];  /* Command spelling dispatched to command_buy */
+extern char text_stock_1c94[6];  /* String fragment at +0x1C94 in segment 3 */
+extern char text_sign_1c9a[5];  /* String fragment at +0x1C9A in segment 3 */
+extern char text_ruins_1c9f[6];  /* String fragment at +0x1C9F in segment 3 */
+extern char text_of_1ca5[3];  /* String fragment at +0x1CA5 in segment 3 */
+extern char text_harak_1ca8[6];  /* String fragment at +0x1CA8 in segment 3 */
+extern char text_thieves_1cae[8];  /* String fragment at +0x1CAE in segment 3 */
+extern char text_hall_1cb6[5];  /* String fragment at +0x1CB6 in segment 3 */
+extern char text_clerical_1cbb[9];  /* String fragment at +0x1CBB in segment 3 */
+extern char text_temple_1cc4[7];  /* String fragment at +0x1CC4 in segment 3 */
+extern char text_druidic_1ccb[8];  /* String fragment at +0x1CCB in segment 3 */
+extern char text_warriors_1cd3[9];  /* String fragment at +0x1CD3 in segment 3 */
+extern char text_magicians_1cdc[10];  /* String fragment at +0x1CDC in segment 3 */
+extern char text_rangers_1ce6[8];  /* String fragment at +0x1CE6 in segment 3 */
+extern char text_alcabeth_1cee[9];  /* String fragment at +0x1CEE in segment 3 */
+extern char text_thyes_1cf7[6];  /* String fragment at +0x1CF7 in segment 3 */
+extern char text_darkmount_1cfd[10];  /* String fragment at +0x1CFD in segment 3 */
+extern char text_recall_1d07[7];  /* String fragment at +0x1D07 in segment 3 */
+extern char text_jo_1d0e[2];  /* String fragment at +0x1D0E in segment 3 */
+extern char text_in_1d10[3];  /* String fragment at +0x1D10 in segment 3 */
+extern char text_cl_1d13[2];  /* String fragment at +0x1D13 in segment 3 */
+extern char text_ass_1d15[4];  /* Command spelling dispatched to command_ass */
+extern char text_ranger_1d19[7];  /* String fragment at +0x1D19 in segment 3 */
+extern char text_thief_1d20[6];  /* String fragment at +0x1D20 in segment 3 */
+extern char text_magician_1d26[9];  /* String fragment at +0x1D26 in segment 3 */
+extern char text_warrior_1d2f[8];  /* String fragment at +0x1D2F in segment 3 */
+extern char text_cleric_1d37[7];  /* String fragment at +0x1D37 in segment 3 */
+extern char text_druid_1d3e[6];  /* String fragment at +0x1D3E in segment 3 */
+extern char text_train_1d44[6];  /* String fragment at +0x1D44 in segment 3 */
+extern char text_me_1d4a[3];  /* String fragment at +0x1D4A in segment 3 */
+extern char text_use_1d4d[4];  /* Command spelling dispatched to command_act */
+extern char text_hemp_rope_1d51[10];  /* String fragment at +0x1D51 in segment 3 */
+extern char text_altar_1d5b[6];  /* String fragment at +0x1D5B in segment 3 */
+extern char text_offer_1d61[6];  /* Command spelling dispatched to command_direction */
+extern char text_stone_1d67[6];  /* String fragment at +0x1D67 in segment 3 */
+extern char text_enter_1d6d[6];  /* String fragment at +0x1D6D in segment 3 */
+extern char text_well_1d73[5];  /* String fragment at +0x1D73 in segment 3 */
+extern char text_play_1d78[5];  /* String fragment at +0x1D78 in segment 3 */
+extern char text_slots_1d7d[6];  /* String fragment at +0x1D7D in segment 3 */
+extern char text_door_1d83[5];  /* String fragment at +0x1D83 in segment 3 */
+extern char text_trees_1d88[6];  /* String fragment at +0x1D88 in segment 3 */
+extern char text_tree_1d8e[5];  /* String fragment at +0x1D8E in segment 3 */
+extern char text_get_1d93[4];  /* Command spelling dispatched to command_get */
+extern char text_take_1d97[5];  /* Command spelling dispatched to command_get */
+extern char text_broadsword_1d9c[11];  /* String fragment at +0x1D9C in segment 3 */
+extern char text_ticket_1da7[7];  /* String fragment at +0x1DA7 in segment 3 */
+extern char text_pray_1dae[5];  /* Command spelling dispatched to command_commune */
+extern char text_look_1db3[5];  /* Command spelling dispatched to command_examine */
+extern char text_pull_1db8[5];  /* String fragment at +0x1DB8 in segment 3 */
+extern char text_lever_1dbd[6];  /* String fragment at +0x1DBD in segment 3 */
+extern char text_go_1dc3[3];  /* Command spelling dispatched to command_amble */
+extern char text_passage_1dc6[8];  /* String fragment at +0x1DC6 in segment 3 */
+extern char text_picture_1dce[8];  /* String fragment at +0x1DCE in segment 3 */
+extern char text_place_1dd6[6];  /* Command spelling dispatched to command_act */
+extern char text_put_1ddc[4];  /* Command spelling dispatched to command_act */
+extern char text_tusk_1de0[5];  /* String fragment at +0x1DE0 in segment 3 */
+extern char text_pedistol_1de5[9];  /* String fragment at +0x1DE5 in segment 3 */
+extern char text_prongs_1dee[7];  /* String fragment at +0x1DEE in segment 3 */
+extern char text_scroll_1df5[7];  /* String fragment at +0x1DF5 in segment 3 */
+extern char text_drink_1dfc[6];  /* Command spelling dispatched to command_drink */
+extern char text_water_1e02[6];  /* String fragment at +0x1E02 in segment 3 */
+extern char text_fountain_1e08[9];  /* String fragment at +0x1E08 in segment 3 */
+extern char text_head_1e11[5];  /* String fragment at +0x1E11 in segment 3 */
+extern char text_handle_1e16[7];  /* String fragment at +0x1E16 in segment 3 */
+extern char text_climb_1e1d[6];  /* String fragment at +0x1E1D in segment 3 */
+extern char text_ladder_1e23[7];  /* String fragment at +0x1E23 in segment 3 */
+extern char text_torch_1e2a[6];  /* String fragment at +0x1E2A in segment 3 */
+extern char text_chain_1e30[6];  /* String fragment at +0x1E30 in segment 3 */
+extern char text_table_1e36[6];  /* String fragment at +0x1E36 in segment 3 */
+extern char text_push_1e3c[5];  /* Command spelling dispatched to command_push */
+extern char text_book_1e41[5];  /* String fragment at +0x1E41 in segment 3 */
+extern char text_wrath_1e46[6];  /* String fragment at +0x1E46 in segment 3 */
+extern char text_spell_1e4c[6];  /* Command spelling dispatched to command_direction */
+extern char text_fireball_1e52[9];  /* String fragment at +0x1E52 in segment 3 */
+extern char text_cone_of_cold_1e5b[13];  /* String fragment at +0x1E5B in segment 3 */
+extern char text_lightening_bolt_1e68[16];  /* String fragment at +0x1E68 in segment 3 */
+extern char text_some_invisible_1e78[15];  /* String fragment at +0x1E78 in segment 3 */
+extern char text_presence_1e87[9];  /* String fragment at +0x1E87 in segment 3 */
+extern char text_rati_1e90[4];  /* String fragment at +0x1E90 in segment 3 */
+extern char text_on_1e94[3];  /* String fragment at +0x1E94 in segment 3 */
+extern char text_iron_ration_1e97[12];  /* String fragment at +0x1E97 in segment 3 */
+extern char text_gold_potion_1ea3[12];  /* String fragment at +0x1EA3 in segment 3 */
+extern char text_suicide_1eaf[8];  /* String fragment at +0x1EAF in segment 3 */
+extern char text_attack_1eb7[7];  /* Command spelling dispatched to command_attack */
+extern char text_bank_1ebe[5];  /* String fragment at +0x1EBE in segment 3 */
+extern char text_casino_1ec3[7];  /* String fragment at +0x1EC3 in segment 3 */
+extern char text_classes_1eca[8];  /* String fragment at +0x1ECA in segment 3 */
+extern char text_cleric_1ed2[7];  /* String fragment at +0x1ED2 in segment 3 */
+extern char text_commands_1ed9[9];  /* String fragment at +0x1ED9 in segment 3 */
+extern char text_death_1ee2[6];  /* String fragment at +0x1EE2 in segment 3 */
+extern char text_druid_1ee8[6];  /* String fragment at +0x1EE8 in segment 3 */
+extern char text_gods_1eee[5];  /* String fragment at +0x1EEE in segment 3 */
+extern char text_history_1ef3[8];  /* String fragment at +0x1EF3 in segment 3 */
+extern char text_info_1efb[5];  /* String fragment at +0x1EFB in segment 3 */
+extern char text_library_1f00[8];  /* String fragment at +0x1F00 in segment 3 */
+extern char text_list_1f08[5];  /* Command spelling dispatched to command_list */
+extern char text_magician_1f0d[9];  /* String fragment at +0x1F0D in segment 3 */
+extern char text_player_1f16[7];  /* String fragment at +0x1F16 in segment 3 */
+extern char text_ranger_1f1d[7];  /* String fragment at +0x1F1D in segment 3 */
+extern char text_shops_1f24[6];  /* String fragment at +0x1F24 in segment 3 */
+extern char text_spells_1f2a[7];  /* String fragment at +0x1F2A in segment 3 */
+extern char text_teleport_1f31[9];  /* String fragment at +0x1F31 in segment 3 */
+extern char text_thief_1f3a[6];  /* String fragment at +0x1F3A in segment 3 */
+extern char text_training_1f40[9];  /* String fragment at +0x1F40 in segment 3 */
+extern char text_warrior_1f49[8];  /* String fragment at +0x1F49 in segment 3 */
+extern char text_weapons_1f51[8];  /* String fragment at +0x1F51 in segment 3 */
+extern char text_empty_1f59[4];  /* String fragment at +0x1F59 in segment 3 */
+extern char text_lawful_1f5d[7];  /* String fragment at +0x1F5D in segment 3 */
+extern char text_lawful_1f64[7];  /* String fragment at +0x1F64 in segment 3 */
+extern char text_neutral_1f6b[8];  /* String fragment at +0x1F6B in segment 3 */
+extern char text_chaotic_neutral_1f73[16];  /* String fragment at +0x1F73 in segment 3 */
+extern char text_chaotic_1f83[8];  /* String fragment at +0x1F83 in segment 3 */
+extern char text_robes_1f8b[6];  /* String fragment at +0x1F8B in segment 3 */
+extern char text_leathermail_1f91[12];  /* String fragment at +0x1F91 in segment 3 */
+extern char text_examine_1f9d[8];  /* Command spelling dispatched to command_examine */
+extern char text_see_1fa5[4];  /* Command spelling dispatched to command_examine */
+extern char text_inspect_1fa9[8];  /* String fragment at +0x1FA9 in segment 3 */
+extern char text_think_1fb1[6];  /* Command spelling dispatched to command_concentrate */
+extern char text_rub_1fb7[4];  /* Command spelling dispatched to command_rub */
+extern char text_orb_1fbb[4];  /* String fragment at +0x1FBB in segment 3 */
+extern char text_some_invisible_pr_03_1fbf[24];  /* String fragment at +0x1FBF in segment 3 */
+extern char text_shadowy_presence_1fd7[19];  /* String fragment at +0x1FD7 in segment 3 */
+extern char text_north_1fea[6];  /* Command spelling dispatched to command_empty_bea9 */
+extern char text_south_1ff0[6];  /* Command spelling dispatched to command_empty_bf89 */
+extern char text_east_1ff6[5];  /* Command spelling dispatched to command_empty_c069 */
+extern char text_west_1ffb[5];  /* Command spelling dispatched to command_empty_c149 */
+extern char text_up_2000[3];  /* Command spelling dispatched to command_empty_c229 */
+extern char text_down_2003[5];  /* Command spelling dispatched to command_empty */
+extern char text_is_looking_wishful_2008[26];  /* String fragment at +0x2008 in segment 3 */
+extern char text_empty_2022[2];  /* String fragment at +0x2022 in segment 3 */
+extern char text_sure_the_is_enjoy_03_2024[36];  /* String fragment at +0x2024 in segment 3 */
+extern char text_sure_your_is_enjo_03_2048[37];  /* String fragment at +0x2048 in segment 3 */
+extern char text_now_isn_that_cute_206d[26];  /* String fragment at +0x206D in segment 3 */
+extern char text_is_longing_for_fr_03_2087[33];  /* String fragment at +0x2087 in segment 3 */
+extern char text_has_nasty_look_20a8[26];  /* String fragment at +0x20A8 in segment 3 */
+extern char text_why_what_did_the_03_20c2[36];  /* String fragment at +0x20C2 in segment 3 */
+extern char text_little_weird_no_20e6[24];  /* String fragment at +0x20E6 in segment 3 */
+extern char text_now_why_would_you_03_20fe[39];  /* String fragment at +0x20FE in segment 3 */
+extern char text_is_savagely_looki_03_2125[36];  /* String fragment at +0x2125 in segment 3 */
+extern char text_kiss_2149[5];  /* Command spelling dispatched to command_charm */
+extern char text_hug_214e[4];  /* Command spelling dispatched to command_charm */
+extern char text_invisible_2152[10];  /* String fragment at +0x2152 in segment 3 */
+extern char text_unseen_215c[7];  /* String fragment at +0x215C in segment 3 */
+extern char text_mystical_2163[9];  /* String fragment at +0x2163 in segment 3 */
+extern char text_magical_216c[8];  /* String fragment at +0x216C in segment 3 */
+extern char text_to_2174[3];  /* String fragment at +0x2174 in segment 3 */
+extern char text_empty_2177[3];  /* String fragment at +0x2177 in segment 3 */
+extern char text_from_217a[5];  /* String fragment at +0x217A in segment 3 */
+extern char text_near_death_217f[11];  /* String fragment at +0x217F in segment 3 */
+extern char text_severely_218a[9];  /* String fragment at +0x218A in segment 3 */
+extern char text_wounded_2193[8];  /* String fragment at +0x2193 in segment 3 */
 extern double wld_experience_scale;
-extern char text_moderately_wounded_21a3[19];
-extern char text_unhurt_21b6[7];
-extern char text_brief_21bd[6];
-extern char text_the_south_21c3[10];
-extern char text_the_north_21cd[10];
-extern char text_the_west_21d7[9];
-extern char text_the_east_21e0[9];
-extern char text_been_shoved_21e9[15];
-extern char text_been_shoved_from_21f8[20];
-extern char text_has_just_220c[21];
-extern char text_empty_2221[3];
-extern char text_empty_2224[3];
-extern char text_empty_2227[3];
-extern char text_empty_222a[3];
-extern char text_empty_222d[3];
-extern char text_empty_2230[3];
-extern char text_on_the_floor_2233[13];
-extern char text_in_the_street_2240[14];
-extern char text_on_the_ground_224e[14];
-extern char text_an_225c[4];
-extern char text_empty_2260[3];
-extern char text_the_2263[4];
-extern char text_under_2267[6];
-extern char text_inside_226d[7];
-extern char text_abuse_2274[6];
-extern char text_act_227a[4];
-extern char text_admit_227e[6];
-extern char text_advise_2284[7];
-extern char text_agree_228b[6];
-extern char text_aim_2291[4];
-extern char text_amble_2295[6];
-extern char text_announce_229b[9];
-extern char text_answer_22a4[7];
-extern char text_applaud_22ab[8];
-extern char text_argue_22b3[6];
-extern char text_ask_22b9[4];
-extern char text_asshole_22bd[8];
-extern char text_assume_22c5[7];
-extern char text_babble_22cc[7];
-extern char text_barf_22d3[5];
-extern char text_bastard_22d8[8];
-extern char text_battle_22e0[7];
-extern char text_bawl_22e7[5];
-extern char text_be_22ec[3];
-extern char text_empty_22ef[1];
-extern char text_eat_22f0[4];
-extern char text_beg_22f4[4];
-extern char text_belch_22f8[6];
-extern char text_bellow_22fe[7];
-extern char text_besod_2305[6];
-extern char text_bet_230b[4];
-extern char text_bless_230f[6];
-extern char text_blink_2315[6];
-extern char text_blush_231b[6];
-extern char text_boast_2321[6];
-extern char text_boo_2327[4];
-extern char text_bow_232b[4];
-extern char text_broadcast_232f[10];
-extern char text_bug_2339[4];
-extern char text_bump_233d[5];
-extern char text_burn_2342[5];
-extern char text_burp_2347[5];
-extern char text_butcher_234c[8];
-extern char text_cackle_2354[7];
-extern char text_canter_235b[7];
-extern char text_chant_2362[6];
-extern char text_charm_2368[6];
-extern char text_chat_236e[5];
-extern char text_cheer_2373[6];
-extern char text_chivalry_2379[9];
-extern char text_choke_2382[6];
-extern char text_chortle_2388[8];
-extern char text_chuckle_2390[8];
-extern char text_clap_2398[5];
-extern char text_comfort_239d[8];
-extern char text_command_23a5[8];
-extern char text_comment_23ad[8];
-extern char text_commit_23b5[7];
-extern char text_commune_23bc[8];
-extern char text_concentrate_23c4[12];
-extern char text_conjure_23d0[8];
-extern char text_correct_23d8[8];
-extern char text_cough_23e0[6];
-extern char text_cower_23e6[6];
-extern char text_crawl_23ec[6];
-extern char text_cry_23f2[4];
-extern char text_cuddle_23f6[7];
-extern char text_cunt_23fd[5];
-extern char text_curse_2402[6];
-extern char text_cuss_2408[5];
-extern char text_dance_240d[6];
-extern char text_declare_2413[8];
-extern char text_defend_241b[7];
-extern char text_demand_2422[7];
-extern char text_destroy_2429[8];
-extern char text_dick_2431[5];
-extern char text_dienve_2436[7];
-extern char text_direct_243d[7];
-extern char text_disarm_2444[7];
-extern char text_dothyel_244b[8];
-extern char text_drop_2453[5];
-extern char text_embrace_2458[8];
-extern char text_emulate_2460[8];
-extern char text_enchant_2468[8];
-extern char text_exchange_2470[9];
-extern char text_exp_2479[4];
-extern char text_experience_247d[11];
-extern char text_explain_2488[8];
-extern char text_fairy_2490[6];
-extern char text_fart_2496[5];
-extern char text_fight_249b[6];
-extern char text_find_24a1[5];
-extern char text_follow_24a6[7];
-extern char text_fondle_24ad[7];
-extern char text_forage_24b4[7];
-extern char text_for_24bb[3];
-extern char text_give_24be[5];
-extern char text_frown_24c3[6];
-extern char text_fuck_24c9[5];
-extern char text_full_24ce[5];
-extern char text_fuss_24d3[5];
-extern char text_gag_24d8[4];
-extern char text_gamble_24dc[7];
-extern char text_gasp_24e3[5];
-extern char text_giggle_24e8[7];
-extern char text_glare_24ef[6];
-extern char text_god_24f5[3];
-extern char text_speak_24f8[6];
-extern char text_grab_24fe[5];
-extern char text_grasp_2503[6];
-extern char text_grin_2509[5];
-extern char text_gripe_250e[6];
-extern char text_groan_2514[6];
-extern char text_grovel_251a[7];
-extern char text_growl_2521[6];
-extern char text_grumble_2527[8];
-extern char text_grunt_252f[6];
-extern char text_halastrom_2535[10];
-extern char text_hand_253f[5];
-extern char text_heavens_2544[8];
-extern char text_help_254c[5];
-extern char text_hide_2551[5];
-extern char text_hint_2556[5];
-extern char text_hiss_255b[5];
-extern char text_hits_2560[5];
-extern char text_hobble_2565[7];
-extern char text_hold_256c[5];
-extern char text_holler_2571[7];
-extern char text_hop_2578[4];
-extern char text_hum_257c[4];
-extern char text_empty_2580[2];
-extern char text_impress_2582[8];
-extern char text_incant_258a[7];
-extern char text_injure_2591[7];
-extern char text_inquire_2598[8];
-extern char text_insist_25a0[7];
-extern char text_inv_25a7[4];
-extern char text_inventory_25ab[10];
-extern char text_jostle_25b5[7];
-extern char text_jump_25bc[5];
-extern char text_kadasim_25c1[8];
-extern char text_kasha_25c9[6];
-extern char text_kick_25cf[5];
-extern char text_kill_25d4[5];
-extern char text_laugh_25d9[6];
-extern char text_leap_25df[5];
-extern char text_lick_25e4[5];
-extern char text_lie_25e9[4];
-extern char text_long_25ed[5];
-extern char text_love_25f2[5];
-extern char text_make_25f7[5];
-extern char text_march_25fc[6];
-extern char text_marry_2602[6];
-extern char text_masturbate_2608[11];
-extern char text_meditate_2613[9];
-extern char text_mention_261c[8];
-extern char text_moan_2624[5];
-extern char text_move_2629[5];
-extern char text_mumble_262e[7];
-extern char text_murmur_2635[7];
-extern char text_empty_263c[1];
-extern char text_utter_263d[6];
-extern char text_nathrak_2643[8];
-extern char text_neck_264b[5];
-extern char text_nod_2650[4];
-extern char text_nonbrief_2654[9];
-extern char text_note_265d[5];
-extern char text_notice_2662[7];
-extern char text_obey_2669[5];
-extern char text_object_266e[7];
-extern char text_obtain_2675[7];
-extern char text_panosal_267c[8];
-extern char text_pat_2684[4];
-extern char text_pee_2688[4];
-extern char text_pester_268c[7];
-extern char text_pet_2693[4];
-extern char text_pickpocket_2697[11];
-extern char text_pilfer_26a2[7];
-extern char text_piss_26a9[5];
-extern char text_plead_26ae[6];
-extern char text_please_26b4[7];
-extern char text_point_26bb[6];
-extern char text_poke_26c1[5];
-extern char text_ponder_26c6[7];
-extern char text_pout_26cd[5];
-extern char text_predict_26d2[8];
-extern char text_project_26da[8];
-extern char text_promise_26e2[8];
-extern char text_propose_26ea[8];
-extern char text_protect_26f2[8];
-extern char text_protest_26fa[8];
-extern char text_puke_2702[5];
-extern char text_purchase_2707[9];
-extern char text_pussy_2710[6];
-extern char text_quake_2716[6];
-extern char text_raetem_271c[7];
-extern char text_raise_2723[6];
-extern char text_ramble_2729[7];
-extern char text_rape_2730[5];
-extern char text_rave_2735[5];
-extern char text_ready_273a[6];
-extern char text_redeyes_2740[8];
-extern char text_remark_2748[7];
-extern char text_remove_274f[7];
-extern char text_repeat_2756[7];
-extern char text_rob_275d[4];
-extern char text_romance_2761[8];
-extern char text_run_2769[4];
-extern char text_save_276d[5];
-extern char text_say_2772[4];
-extern char text_scamper_2776[8];
-extern char text_scold_277e[6];
-extern char text_scramble_2784[9];
-extern char text_scream_278d[7];
-extern char text_screw_2794[6];
-extern char text_scurry_279a[7];
-extern char text_seduce_27a1[7];
-extern char text_septu_27a8[6];
-extern char text_shake_27ae[6];
-extern char text_shit_27b4[5];
-extern char text_shout_27b9[6];
-extern char text_shove_27bf[6];
-extern char text_shrug_27c5[6];
-extern char text_shuffle_27cb[8];
-extern char text_sigh_27d3[5];
-extern char text_sing_27d8[5];
-extern char text_skip_27dd[5];
-extern char text_slap_27e2[5];
-extern char text_slay_27e7[5];
-extern char text_smile_27ec[6];
-extern char text_smirk_27f2[6];
-extern char text_smoke_27f8[6];
-extern char text_snarl_27fe[6];
-extern char text_sneer_2804[6];
-extern char text_sneeze_280a[7];
-extern char text_snicker_2811[8];
-extern char text_sniff_2819[6];
-extern char text_sniffle_281f[8];
-extern char text_snore_2827[6];
-extern char text_sob_282d[4];
-extern char text_sotol_2831[6];
-extern char text_spit_2837[5];
-extern char text_squeal_283c[7];
-extern char text_stammer_2843[8];
-extern char text_state_284b[6];
-extern char text_statistics_2851[11];
-extern char text_stats_285c[6];
-extern char text_steal_2862[6];
-extern char text_stomp_2868[6];
-extern char text_strike_286e[7];
-extern char text_empty_2875[1];
-extern char text_trip_2876[5];
-extern char text_stroll_287b[7];
-extern char text_stutter_2882[8];
-extern char text_suck_288a[5];
-extern char text_suggest_288f[8];
-extern char text_empty_2897[1];
-extern char text_wear_2898[5];
-extern char text_talk_289d[5];
-extern char text_taste_28a2[6];
-extern char text_taunt_28a8[6];
-extern char text_taverse_28ae[8];
-extern char text_tell_28b6[5];
-extern char text_thank_28bb[6];
-extern char text_thoram_28c1[7];
-extern char text_threaten_28c8[9];
-extern char text_throw_28d1[6];
-extern char text_tickle_28d7[7];
-extern char text_tiptoe_28de[7];
-extern char text_torment_28e5[8];
-extern char text_toss_28ed[5];
-extern char text_trade_28f2[6];
-extern char text_tramp_28f8[6];
-extern char text_travel_28fe[7];
-extern char text_uneektu_2905[8];
-extern char text_unhide_290d[7];
-extern char text_urge_2914[5];
-extern char text_uthvas_2919[7];
-extern char text_utilize_2920[8];
-extern char text_vision_2928[7];
-extern char text_wail_292f[5];
-extern char text_walk_2934[5];
-extern char text_wander_2939[7];
-extern char text_warn_2940[5];
-extern char text_wed_2945[4];
-extern char text_weep_2949[5];
-extern char text_wheeze_294e[7];
-extern char text_whimper_2955[8];
-extern char text_whine_295d[6];
-extern char text_whisper_2963[8];
-extern char text_whistle_296b[8];
-extern char text_wiggle_2973[7];
-extern char text_wink_297a[5];
-extern char text_worship_297f[8];
-extern char text_write_2987[6];
-extern char text_wubwah_298d[7];
-extern char text_yawn_2994[5];
-extern char text_yell_2999[5];
-extern char text_yelp_299e[5];
-extern char text_zigzag_29a3[7];
-extern char text_sasquatch_29aa[10];
-extern char text_gryaxsword_29b4[11];
-extern char text_ghoar_29bf[6];
-extern char text_claws_29c5[6];
-extern char text_burble_29cb[7];
-extern char text_gunce_29d2[6];
-extern char text_rat_29d8[4];
-extern char text_teeth_29dc[6];
-extern char text_centipede_29e2[10];
-extern char text_ghoul_29ec[6];
-extern char text_gnoll_29f2[6];
-extern char text_club_29f8[5];
-extern char text_orc_29fd[4];
-extern char text_skeleton_2a01[9];
-extern char text_spear_2a0a[6];
-extern char text_wabat_2a10[6];
-extern char text_monk_2a16[5];
-extern char text_hands_2a1b[6];
-extern char text_bartender_2a21[10];
-extern char text_banker_2a2b[7];
-extern char text_guard_2a32[6];
-extern char text_longsword_2a38[10];
-extern char text_shopkeeper_2a42[11];
-extern char text_librarian_2a4d[10];
-extern char text_innkeeper_2a57[10];
-extern char text_halfling_2a61[9];
-extern char text_dagger_2a6a[7];
-extern char text_mace_2a71[5];
-extern char text_darken_2a76[6];
-extern char text_staff_2a7c[6];
-extern char text_wand_2a82[5];
-extern char text_teller_2a87[7];
-extern char text_sentry_2a8e[7];
-extern char text_pike_2a95[5];
-extern char text_armorer_2a9a[8];
-extern char text_weaponsmith_2aa2[12];
-extern char text_teleporter_2aae[11];
-extern char text_dry_goodsman_2ab9[13];
-extern char text_stableboy_2ac6[10];
-extern char text_proprieter_2ad0[11];
-extern char text_golem_2adb[6];
-extern char text_fists_2ae1[6];
-extern char text_bone_dragon_2ae7[12];
-extern char text_talons_2af3[7];
-extern char text_behir_2afa[6];
-extern char text_beholder_2b00[9];
-extern char text_death_ray_2b09[10];
-extern char text_chimera_2b13[8];
-extern char text_black_dragon_2b1b[13];
-extern char text_acid_stream_2b28[12];
-extern char text_hobgoblin_2b34[10];
-extern char text_polearm_2b3e[8];
-extern char text_hydra_2b46[6];
-extern char text_kobold_2b4c[7];
-extern char text_shortsword_2b53[11];
-extern char text_mud_man_2b5e[8];
-extern char text_mummy_2b66[6];
-extern char text_mudwringer_2b6c[11];
-extern char text_piercer_2b77[8];
-extern char text_shell_2b7f[6];
-extern char text_demon_2b85[6];
-extern char text_storm_giant_2b8b[12];
-extern char text_cyclops_2b97[8];
-extern char text_devastator_2b9f[11];
-extern char text_mad_man_2baa[8];
-extern char text_hellhound_2bb2[10];
-extern char text_golden_ring_2bbc[12];
-extern char text_amulet_2bc8[7];
-extern char text_sceptre_2bcf[8];
-extern char text_emerald_2bd7[8];
-extern char text_necklace_2bdf[9];
-extern char text_crystal_2be8[8];
-extern char text_ruby_2bf0[5];
-extern char text_medallion_2bf5[10];
-extern char text_locket_2bff[7];
-extern char text_diamond_2c06[8];
-extern char text_amethyst_2c0e[9];
-extern char text_sapphire_2c17[9];
-extern char text_pendant_2c20[8];
-extern char text_platemail_2c28[10];
-extern char text_darkenrod_2c32[10];
-extern char text_lantern_2c3c[8];
-extern char text_bastardsword_2c44[13];
-extern char text_warhammer_2c51[10];
-extern char text_chainmail_2c5b[10];
-extern char text_holly_2c65[6];
-extern char text_mistletoe_2c6b[10];
-extern char text_bladed_pole_2c75[12];
-extern char text_dragonscale_2c81[12];
-extern char text_gold_chain_2c8d[11];
+extern char text_moderately_wounded_21a3[19];  /* String fragment at +0x21A3 in segment 3 */
+extern char text_unhurt_21b6[7];  /* String fragment at +0x21B6 in segment 3 */
+extern char text_brief_21bd[6];  /* Command spelling dispatched to command_brief */
+extern char text_the_south_21c3[10];  /* String fragment at +0x21C3 in segment 3 */
+extern char text_the_north_21cd[10];  /* String fragment at +0x21CD in segment 3 */
+extern char text_the_west_21d7[9];  /* String fragment at +0x21D7 in segment 3 */
+extern char text_the_east_21e0[9];  /* String fragment at +0x21E0 in segment 3 */
+extern char text_been_shoved_21e9[15];  /* String fragment at +0x21E9 in segment 3 */
+extern char text_been_shoved_from_21f8[20];  /* String fragment at +0x21F8 in segment 3 */
+extern char text_has_just_220c[21];  /* String fragment at +0x220C in segment 3 */
+extern char text_empty_2221[3];  /* String fragment at +0x2221 in segment 3 */
+extern char text_empty_2224[3];  /* String fragment at +0x2224 in segment 3 */
+extern char text_empty_2227[3];  /* String fragment at +0x2227 in segment 3 */
+extern char text_empty_222a[3];  /* String fragment at +0x222A in segment 3 */
+extern char text_empty_222d[3];  /* String fragment at +0x222D in segment 3 */
+extern char text_empty_2230[3];  /* String fragment at +0x2230 in segment 3 */
+extern char text_on_the_floor_2233[13];  /* String fragment at +0x2233 in segment 3 */
+extern char text_in_the_street_2240[14];  /* String fragment at +0x2240 in segment 3 */
+extern char text_on_the_ground_224e[14];  /* String fragment at +0x224E in segment 3 */
+extern char text_an_225c[4];  /* String fragment at +0x225C in segment 3 */
+extern char text_empty_2260[3];  /* String fragment at +0x2260 in segment 3 */
+extern char text_the_2263[4];  /* String fragment at +0x2263 in segment 3 */
+extern char text_under_2267[6];  /* String fragment at +0x2267 in segment 3 */
+extern char text_inside_226d[7];  /* String fragment at +0x226D in segment 3 */
+extern char text_abuse_2274[6];  /* Command spelling dispatched to command_abuse */
+extern char text_act_227a[4];  /* Command spelling dispatched to command_act */
+extern char text_admit_227e[6];  /* Command spelling dispatched to command_direction */
+extern char text_advise_2284[7];  /* Command spelling dispatched to command_direction */
+extern char text_agree_228b[6];  /* Command spelling dispatched to command_direction */
+extern char text_aim_2291[4];  /* Command spelling dispatched to command_aim */
+extern char text_amble_2295[6];  /* Command spelling dispatched to command_amble */
+extern char text_announce_229b[9];  /* Command spelling dispatched to command_direction */
+extern char text_answer_22a4[7];  /* Command spelling dispatched to command_direction */
+extern char text_applaud_22ab[8];  /* Command spelling dispatched to command_applaud */
+extern char text_argue_22b3[6];  /* Command spelling dispatched to command_direction */
+extern char text_ask_22b9[4];  /* Command spelling dispatched to command_direction */
+extern char text_asshole_22bd[8];  /* Command spelling dispatched to command_ass */
+extern char text_assume_22c5[7];  /* Command spelling dispatched to command_direction */
+extern char text_babble_22cc[7];  /* Command spelling dispatched to command_direction */
+extern char text_barf_22d3[5];  /* Command spelling dispatched to command_barf */
+extern char text_bastard_22d8[8];  /* Command spelling dispatched to command_ass */
+extern char text_battle_22e0[7];  /* Command spelling dispatched to command_attack */
+extern char text_bawl_22e7[5];  /* Command spelling dispatched to command_bawl */
+extern char text_be_22ec[3];  /* Command spelling dispatched to command_act */
+extern char text_empty_22ef[1];  /* Command spelling dispatched to command_abuse */
+extern char text_eat_22f0[4];  /* Command spelling dispatched to command_eat */
+extern char text_beg_22f4[4];  /* Command spelling dispatched to command_beg */
+extern char text_belch_22f8[6];  /* Command spelling dispatched to command_belch */
+extern char text_bellow_22fe[7];  /* Command spelling dispatched to command_bellow */
+extern char text_besod_2305[6];  /* Command spelling dispatched to command_besod */
+extern char text_bet_230b[4];  /* Command spelling dispatched to command_bet */
+extern char text_bless_230f[6];  /* Command spelling dispatched to command_bless */
+extern char text_blink_2315[6];  /* Command spelling dispatched to command_blink */
+extern char text_blush_231b[6];  /* Command spelling dispatched to command_blush */
+extern char text_boast_2321[6];  /* Command spelling dispatched to command_direction */
+extern char text_boo_2327[4];  /* Command spelling dispatched to command_boo */
+extern char text_bow_232b[4];  /* Command spelling dispatched to command_bow */
+extern char text_broadcast_232f[10];  /* Command spelling dispatched to command_broadcast */
+extern char text_bug_2339[4];  /* Command spelling dispatched to command_abuse */
+extern char text_bump_233d[5];  /* Command spelling dispatched to command_abuse */
+extern char text_burn_2342[5];  /* Command spelling dispatched to command_act */
+extern char text_burp_2347[5];  /* Command spelling dispatched to command_belch */
+extern char text_butcher_234c[8];  /* Command spelling dispatched to command_attack */
+extern char text_cackle_2354[7];  /* Command spelling dispatched to command_cackle */
+extern char text_canter_235b[7];  /* Command spelling dispatched to command_amble */
+extern char text_chant_2362[6];  /* Command spelling dispatched to command_direction */
+extern char text_charm_2368[6];  /* Command spelling dispatched to command_charm */
+extern char text_chat_236e[5];  /* Command spelling dispatched to command_direction */
+extern char text_cheer_2373[6];  /* Command spelling dispatched to command_cheer */
+extern char text_chivalry_2379[9];  /* Command spelling dispatched to command_chivalry */
+extern char text_choke_2382[6];  /* Command spelling dispatched to command_choke */
+extern char text_chortle_2388[8];  /* Command spelling dispatched to command_chortle */
+extern char text_chuckle_2390[8];  /* Command spelling dispatched to command_chuckle */
+extern char text_clap_2398[5];  /* Command spelling dispatched to command_applaud */
+extern char text_comfort_239d[8];  /* Command spelling dispatched to command_charm */
+extern char text_command_23a5[8];  /* Command spelling dispatched to command_direction */
+extern char text_comment_23ad[8];  /* Command spelling dispatched to command_direction */
+extern char text_commit_23b5[7];  /* Command spelling dispatched to command_commit */
+extern char text_commune_23bc[8];  /* Command spelling dispatched to command_commune */
+extern char text_concentrate_23c4[12];  /* Command spelling dispatched to command_concentrate */
+extern char text_conjure_23d0[8];  /* Command spelling dispatched to command_conjure */
+extern char text_correct_23d8[8];  /* Command spelling dispatched to command_direction */
+extern char text_cough_23e0[6];  /* Command spelling dispatched to command_cough */
+extern char text_cower_23e6[6];  /* Command spelling dispatched to command_cower */
+extern char text_crawl_23ec[6];  /* Command spelling dispatched to command_amble */
+extern char text_cry_23f2[4];  /* Command spelling dispatched to command_bawl */
+extern char text_cuddle_23f6[7];  /* Command spelling dispatched to command_charm */
+extern char text_cunt_23fd[5];  /* Command spelling dispatched to command_ass */
+extern char text_curse_2402[6];  /* Command spelling dispatched to command_curse */
+extern char text_cuss_2408[5];  /* Command spelling dispatched to command_ass */
+extern char text_dance_240d[6];  /* Command spelling dispatched to command_dance */
+extern char text_declare_2413[8];  /* Command spelling dispatched to command_direction */
+extern char text_defend_241b[7];  /* Command spelling dispatched to command_charm */
+extern char text_demand_2422[7];  /* Command spelling dispatched to command_direction */
+extern char text_destroy_2429[8];  /* Command spelling dispatched to command_destroy */
+extern char text_dick_2431[5];  /* Command spelling dispatched to command_ass */
+extern char text_dienve_2436[7];  /* Command spelling dispatched to command_dienve */
+extern char text_direct_243d[7];  /* Command spelling dispatched to command_aim */
+extern char text_disarm_2444[7];  /* Command spelling dispatched to command_disarm */
+extern char text_dothyel_244b[8];  /* Command spelling dispatched to command_dothyel */
+extern char text_drop_2453[5];  /* Command spelling dispatched to command_drop */
+extern char text_embrace_2458[8];  /* Command spelling dispatched to command_charm */
+extern char text_emulate_2460[8];  /* Command spelling dispatched to command_abuse */
+extern char text_enchant_2468[8];  /* Command spelling dispatched to command_act */
+extern char text_exchange_2470[9];  /* Command spelling dispatched to command_buy */
+extern char text_exp_2479[4];  /* Command spelling dispatched to command_exp */
+extern char text_experience_247d[11];  /* Command spelling dispatched to command_exp */
+extern char text_explain_2488[8];  /* Command spelling dispatched to command_direction */
+extern char text_fairy_2490[6];  /* Command spelling dispatched to command_fairy */
+extern char text_fart_2496[5];  /* Command spelling dispatched to command_fart */
+extern char text_fight_249b[6];  /* Command spelling dispatched to command_abuse */
+extern char text_find_24a1[5];  /* Command spelling dispatched to command_act */
+extern char text_follow_24a6[7];  /* Command spelling dispatched to command_follow */
+extern char text_fondle_24ad[7];  /* Command spelling dispatched to command_ass */
+extern char text_forage_24b4[7];  /* Command spelling dispatched to command_forage */
+extern char text_for_24bb[3];  /* Command spelling dispatched to command_charm */
+extern char text_give_24be[5];  /* Command spelling dispatched to command_give */
+extern char text_frown_24c3[6];  /* Command spelling dispatched to command_frown */
+extern char text_fuck_24c9[5];  /* Command spelling dispatched to command_ass */
+extern char text_full_24ce[5];  /* Command spelling dispatched to command_full */
+extern char text_fuss_24d3[5];  /* Command spelling dispatched to command_fuss */
+extern char text_gag_24d8[4];  /* Command spelling dispatched to command_choke */
+extern char text_gamble_24dc[7];  /* Command spelling dispatched to command_bet */
+extern char text_gasp_24e3[5];  /* Command spelling dispatched to command_gasp */
+extern char text_giggle_24e8[7];  /* Command spelling dispatched to command_giggle */
+extern char text_glare_24ef[6];  /* Command spelling dispatched to command_glare */
+extern char text_god_24f5[3];  /* Command spelling dispatched to command_god */
+extern char text_speak_24f8[6];  /* Command spelling dispatched to command_direction */
+extern char text_grab_24fe[5];  /* Command spelling dispatched to command_get */
+extern char text_grasp_2503[6];  /* Command spelling dispatched to command_get */
+extern char text_grin_2509[5];  /* Command spelling dispatched to command_grin */
+extern char text_gripe_250e[6];  /* Command spelling dispatched to command_direction */
+extern char text_groan_2514[6];  /* Command spelling dispatched to command_groan */
+extern char text_grovel_251a[7];  /* Command spelling dispatched to command_grovel */
+extern char text_growl_2521[6];  /* Command spelling dispatched to command_growl */
+extern char text_grumble_2527[8];  /* Command spelling dispatched to command_direction */
+extern char text_grunt_252f[6];  /* Command spelling dispatched to command_grunt */
+extern char text_halastrom_2535[10];  /* Command spelling dispatched to command_halastrom */
+extern char text_hand_253f[5];  /* Command spelling dispatched to command_give */
+extern char text_heavens_2544[8];  /* Command spelling dispatched to command_heavens */
+extern char text_help_254c[5];  /* Command spelling dispatched to command_help */
+extern char text_hide_2551[5];  /* Command spelling dispatched to command_hide */
+extern char text_hint_2556[5];  /* Command spelling dispatched to command_direction */
+extern char text_hiss_255b[5];  /* Command spelling dispatched to command_hiss */
+extern char text_hits_2560[5];  /* Command spelling dispatched to command_hits */
+extern char text_hobble_2565[7];  /* Command spelling dispatched to command_amble */
+extern char text_hold_256c[5];  /* Command spelling dispatched to command_charm */
+extern char text_holler_2571[7];  /* Command spelling dispatched to command_bellow */
+extern char text_hop_2578[4];  /* Command spelling dispatched to command_amble */
+extern char text_hum_257c[4];  /* Command spelling dispatched to command_hum */
+extern char text_empty_2580[2];  /* Command spelling dispatched to command_empty_da68 */
+extern char text_impress_2582[8];  /* Command spelling dispatched to command_charm */
+extern char text_incant_258a[7];  /* Command spelling dispatched to command_direction */
+extern char text_injure_2591[7];  /* Command spelling dispatched to command_attack */
+extern char text_inquire_2598[8];  /* Command spelling dispatched to command_direction */
+extern char text_insist_25a0[7];  /* Command spelling dispatched to command_direction */
+extern char text_inv_25a7[4];  /* Command spelling dispatched to command_empty_da68 */
+extern char text_inventory_25ab[10];  /* Command spelling dispatched to command_empty_da68 */
+extern char text_jostle_25b5[7];  /* Command spelling dispatched to command_abuse */
+extern char text_jump_25bc[5];  /* Command spelling dispatched to command_jump */
+extern char text_kadasim_25c1[8];  /* Command spelling dispatched to command_kadasim */
+extern char text_kasha_25c9[6];  /* Command spelling dispatched to command_kasha */
+extern char text_kick_25cf[5];  /* Command spelling dispatched to command_abuse */
+extern char text_kill_25d4[5];  /* Command spelling dispatched to command_attack */
+extern char text_laugh_25d9[6];  /* Command spelling dispatched to command_laugh */
+extern char text_leap_25df[5];  /* Command spelling dispatched to command_amble */
+extern char text_lick_25e4[5];  /* Command spelling dispatched to command_ass */
+extern char text_lie_25e9[4];  /* Command spelling dispatched to command_lie */
+extern char text_long_25ed[5];  /* Command spelling dispatched to command_full */
+extern char text_love_25f2[5];  /* Command spelling dispatched to command_charm */
+extern char text_make_25f7[5];  /* Command spelling dispatched to command_make */
+extern char text_march_25fc[6];  /* Command spelling dispatched to command_amble */
+extern char text_marry_2602[6];  /* Command spelling dispatched to command_charm */
+extern char text_masturbate_2608[11];  /* Command spelling dispatched to command_ass */
+extern char text_meditate_2613[9];  /* Command spelling dispatched to command_concentrate */
+extern char text_mention_261c[8];  /* Command spelling dispatched to command_direction */
+extern char text_moan_2624[5];  /* Command spelling dispatched to command_moan */
+extern char text_move_2629[5];  /* Command spelling dispatched to command_amble */
+extern char text_mumble_262e[7];  /* Command spelling dispatched to command_direction */
+extern char text_murmur_2635[7];  /* Command spelling dispatched to command_direction */
+extern char text_empty_263c[1];  /* Command spelling dispatched to command_direction */
+extern char text_utter_263d[6];  /* Command spelling dispatched to command_direction */
+extern char text_nathrak_2643[8];  /* Command spelling dispatched to command_nathrak */
+extern char text_neck_264b[5];  /* Command spelling dispatched to command_ass */
+extern char text_nod_2650[4];  /* Command spelling dispatched to command_nod */
+extern char text_nonbrief_2654[9];  /* Command spelling dispatched to command_full */
+extern char text_note_265d[5];  /* Command spelling dispatched to command_direction */
+extern char text_notice_2662[7];  /* Command spelling dispatched to command_direction */
+extern char text_obey_2669[5];  /* Command spelling dispatched to command_charm */
+extern char text_object_266e[7];  /* Command spelling dispatched to command_direction */
+extern char text_obtain_2675[7];  /* Command spelling dispatched to command_get */
+extern char text_panosal_267c[8];  /* Command spelling dispatched to command_panosal */
+extern char text_pat_2684[4];  /* Command spelling dispatched to command_charm */
+extern char text_pee_2688[4];  /* Command spelling dispatched to command_ass */
+extern char text_pester_268c[7];  /* Command spelling dispatched to command_abuse */
+extern char text_pet_2693[4];  /* Command spelling dispatched to command_charm */
+extern char text_pickpocket_2697[11];  /* Command spelling dispatched to command_get */
+extern char text_pilfer_26a2[7];  /* Command spelling dispatched to command_get */
+extern char text_piss_26a9[5];  /* Command spelling dispatched to command_ass */
+extern char text_plead_26ae[6];  /* Command spelling dispatched to command_beg */
+extern char text_please_26b4[7];  /* Command spelling dispatched to command_charm */
+extern char text_point_26bb[6];  /* Command spelling dispatched to command_aim */
+extern char text_poke_26c1[5];  /* Command spelling dispatched to command_abuse */
+extern char text_ponder_26c6[7];  /* Command spelling dispatched to command_concentrate */
+extern char text_pout_26cd[5];  /* Command spelling dispatched to command_pout */
+extern char text_predict_26d2[8];  /* Command spelling dispatched to command_direction */
+extern char text_project_26da[8];  /* Command spelling dispatched to command_act */
+extern char text_promise_26e2[8];  /* Command spelling dispatched to command_direction */
+extern char text_propose_26ea[8];  /* Command spelling dispatched to command_direction */
+extern char text_protect_26f2[8];  /* Command spelling dispatched to command_charm */
+extern char text_protest_26fa[8];  /* Command spelling dispatched to command_direction */
+extern char text_puke_2702[5];  /* Command spelling dispatched to command_barf */
+extern char text_purchase_2707[9];  /* Command spelling dispatched to command_buy */
+extern char text_pussy_2710[6];  /* Command spelling dispatched to command_ass */
+extern char text_quake_2716[6];  /* Command spelling dispatched to command_quake */
+extern char text_raetem_271c[7];  /* Command spelling dispatched to command_raetem */
+extern char text_raise_2723[6];  /* Command spelling dispatched to command_act */
+extern char text_ramble_2729[7];  /* Command spelling dispatched to command_amble */
+extern char text_rape_2730[5];  /* Command spelling dispatched to command_ass */
+extern char text_rave_2735[5];  /* Command spelling dispatched to command_direction */
+extern char text_ready_273a[6];  /* Command spelling dispatched to command_ready */
+extern char text_redeyes_2740[8];  /* Command spelling dispatched to command_redeyes */
+extern char text_remark_2748[7];  /* Command spelling dispatched to command_direction */
+extern char text_remove_274f[7];  /* Command spelling dispatched to command_remove */
+extern char text_repeat_2756[7];  /* Command spelling dispatched to command_direction */
+extern char text_rob_275d[4];  /* Command spelling dispatched to command_get */
+extern char text_romance_2761[8];  /* Command spelling dispatched to command_charm */
+extern char text_run_2769[4];  /* Command spelling dispatched to command_amble */
+extern char text_save_276d[5];  /* Command spelling dispatched to command_save */
+extern char text_say_2772[4];  /* Command spelling dispatched to command_direction */
+extern char text_scamper_2776[8];  /* Command spelling dispatched to command_amble */
+extern char text_scold_277e[6];  /* Command spelling dispatched to command_direction */
+extern char text_scramble_2784[9];  /* Command spelling dispatched to command_amble */
+extern char text_scream_278d[7];  /* Command spelling dispatched to command_bellow */
+extern char text_screw_2794[6];  /* Command spelling dispatched to command_ass */
+extern char text_scurry_279a[7];  /* Command spelling dispatched to command_amble */
+extern char text_seduce_27a1[7];  /* Command spelling dispatched to command_abuse */
+extern char text_septu_27a8[6];  /* Command spelling dispatched to command_septu */
+extern char text_shake_27ae[6];  /* Command spelling dispatched to command_charm */
+extern char text_shit_27b4[5];  /* Command spelling dispatched to command_curse */
+extern char text_shout_27b9[6];  /* Command spelling dispatched to command_bellow */
+extern char text_shove_27bf[6];  /* Command spelling dispatched to command_push */
+extern char text_shrug_27c5[6];  /* Command spelling dispatched to command_shrug */
+extern char text_shuffle_27cb[8];  /* Command spelling dispatched to command_amble */
+extern char text_sigh_27d3[5];  /* Command spelling dispatched to command_sigh */
+extern char text_sing_27d8[5];  /* Command spelling dispatched to command_sing */
+extern char text_skip_27dd[5];  /* Command spelling dispatched to command_amble */
+extern char text_slap_27e2[5];  /* Command spelling dispatched to command_abuse */
+extern char text_slay_27e7[5];  /* Command spelling dispatched to command_attack */
+extern char text_smile_27ec[6];  /* Command spelling dispatched to command_smile */
+extern char text_smirk_27f2[6];  /* Command spelling dispatched to command_smirk */
+extern char text_smoke_27f8[6];  /* Command spelling dispatched to command_smoke */
+extern char text_snarl_27fe[6];  /* Command spelling dispatched to command_snarl */
+extern char text_sneer_2804[6];  /* Command spelling dispatched to command_sneer */
+extern char text_sneeze_280a[7];  /* Command spelling dispatched to command_sneeze */
+extern char text_snicker_2811[8];  /* Command spelling dispatched to command_snicker */
+extern char text_sniff_2819[6];  /* Command spelling dispatched to command_sniff */
+extern char text_sniffle_281f[8];  /* Command spelling dispatched to command_sniff */
+extern char text_snore_2827[6];  /* Command spelling dispatched to command_snore */
+extern char text_sob_282d[4];  /* Command spelling dispatched to command_direction */
+extern char text_sotol_2831[6];  /* Command spelling dispatched to command_sotol */
+extern char text_spit_2837[5];  /* Command spelling dispatched to command_spit */
+extern char text_squeal_283c[7];  /* Command spelling dispatched to command_bellow */
+extern char text_stammer_2843[8];  /* Command spelling dispatched to command_direction */
+extern char text_state_284b[6];  /* Command spelling dispatched to command_direction */
+extern char text_statistics_2851[11];  /* Command spelling dispatched to command_statistics */
+extern char text_stats_285c[6];  /* Command spelling dispatched to command_statistics */
+extern char text_steal_2862[6];  /* Command spelling dispatched to command_get */
+extern char text_stomp_2868[6];  /* Command spelling dispatched to command_stomp */
+extern char text_strike_286e[7];  /* Command spelling dispatched to command_abuse */
+extern char text_empty_2875[1];  /* Command spelling dispatched to command_ass */
+extern char text_trip_2876[5];  /* Command spelling dispatched to command_abuse */
+extern char text_stroll_287b[7];  /* Command spelling dispatched to command_amble */
+extern char text_stutter_2882[8];  /* Command spelling dispatched to command_direction */
+extern char text_suck_288a[5];  /* Command spelling dispatched to command_ass */
+extern char text_suggest_288f[8];  /* Command spelling dispatched to command_direction */
+extern char text_empty_2897[1];  /* Command spelling dispatched to command_curse */
+extern char text_wear_2898[5];  /* Command spelling dispatched to command_wear */
+extern char text_talk_289d[5];  /* Command spelling dispatched to command_direction */
+extern char text_taste_28a2[6];  /* Command spelling dispatched to command_act */
+extern char text_taunt_28a8[6];  /* Command spelling dispatched to command_abuse */
+extern char text_taverse_28ae[8];  /* Command spelling dispatched to command_taverse */
+extern char text_tell_28b6[5];  /* Command spelling dispatched to command_direction */
+extern char text_thank_28bb[6];  /* Command spelling dispatched to command_charm */
+extern char text_thoram_28c1[7];  /* Command spelling dispatched to command_thoram */
+extern char text_threaten_28c8[9];  /* Command spelling dispatched to command_direction */
+extern char text_throw_28d1[6];  /* Command spelling dispatched to command_drop */
+extern char text_tickle_28d7[7];  /* Command spelling dispatched to command_charm */
+extern char text_tiptoe_28de[7];  /* Command spelling dispatched to command_amble */
+extern char text_torment_28e5[8];  /* Command spelling dispatched to command_abuse */
+extern char text_toss_28ed[5];  /* Command spelling dispatched to command_drop */
+extern char text_trade_28f2[6];  /* Command spelling dispatched to command_buy */
+extern char text_tramp_28f8[6];  /* Command spelling dispatched to command_amble */
+extern char text_travel_28fe[7];  /* Command spelling dispatched to command_amble */
+extern char text_uneektu_2905[8];  /* Command spelling dispatched to command_uneektu */
+extern char text_unhide_290d[7];  /* Command spelling dispatched to command_unhide */
+extern char text_urge_2914[5];  /* Command spelling dispatched to command_direction */
+extern char text_uthvas_2919[7];  /* Command spelling dispatched to command_uthvas */
+extern char text_utilize_2920[8];  /* Command spelling dispatched to command_act */
+extern char text_vision_2928[7];  /* Command spelling dispatched to command_vision */
+extern char text_wail_292f[5];  /* Command spelling dispatched to command_bellow */
+extern char text_walk_2934[5];  /* Command spelling dispatched to command_amble */
+extern char text_wander_2939[7];  /* Command spelling dispatched to command_amble */
+extern char text_warn_2940[5];  /* Command spelling dispatched to command_direction */
+extern char text_wed_2945[4];  /* Command spelling dispatched to command_charm */
+extern char text_weep_2949[5];  /* Command spelling dispatched to command_bawl */
+extern char text_wheeze_294e[7];  /* Command spelling dispatched to command_choke */
+extern char text_whimper_2955[8];  /* Command spelling dispatched to command_fuss */
+extern char text_whine_295d[6];  /* Command spelling dispatched to command_direction */
+extern char text_whisper_2963[8];  /* Command spelling dispatched to command_whisper */
+extern char text_whistle_296b[8];  /* Command spelling dispatched to command_whistle */
+extern char text_wiggle_2973[7];  /* Command spelling dispatched to command_amble */
+extern char text_wink_297a[5];  /* Command spelling dispatched to command_wink */
+extern char text_worship_297f[8];  /* Command spelling dispatched to command_charm */
+extern char text_write_2987[6];  /* Command spelling dispatched to command_act */
+extern char text_wubwah_298d[7];  /* Command spelling dispatched to command_wubwah */
+extern char text_yawn_2994[5];  /* Command spelling dispatched to command_yawn */
+extern char text_yell_2999[5];  /* Command spelling dispatched to command_bellow */
+extern char text_yelp_299e[5];  /* Command spelling dispatched to command_direction */
+extern char text_zigzag_29a3[7];  /* Command spelling dispatched to command_act */
+extern char text_sasquatch_29aa[10];  /* String fragment at +0x29AA in segment 3 */
+extern char text_gryaxsword_29b4[11];  /* String fragment at +0x29B4 in segment 3 */
+extern char text_ghoar_29bf[6];  /* String fragment at +0x29BF in segment 3 */
+extern char text_claws_29c5[6];  /* String fragment at +0x29C5 in segment 3 */
+extern char text_burble_29cb[7];  /* String fragment at +0x29CB in segment 3 */
+extern char text_gunce_29d2[6];  /* String fragment at +0x29D2 in segment 3 */
+extern char text_rat_29d8[4];  /* String fragment at +0x29D8 in segment 3 */
+extern char text_teeth_29dc[6];  /* String fragment at +0x29DC in segment 3 */
+extern char text_centipede_29e2[10];  /* String fragment at +0x29E2 in segment 3 */
+extern char text_ghoul_29ec[6];  /* String fragment at +0x29EC in segment 3 */
+extern char text_gnoll_29f2[6];  /* String fragment at +0x29F2 in segment 3 */
+extern char text_club_29f8[5];  /* String fragment at +0x29F8 in segment 3 */
+extern char text_orc_29fd[4];  /* String fragment at +0x29FD in segment 3 */
+extern char text_skeleton_2a01[9];  /* String fragment at +0x2A01 in segment 3 */
+extern char text_spear_2a0a[6];  /* String fragment at +0x2A0A in segment 3 */
+extern char text_wabat_2a10[6];  /* String fragment at +0x2A10 in segment 3 */
+extern char text_monk_2a16[5];  /* String fragment at +0x2A16 in segment 3 */
+extern char text_hands_2a1b[6];  /* String fragment at +0x2A1B in segment 3 */
+extern char text_bartender_2a21[10];  /* String fragment at +0x2A21 in segment 3 */
+extern char text_banker_2a2b[7];  /* String fragment at +0x2A2B in segment 3 */
+extern char text_guard_2a32[6];  /* String fragment at +0x2A32 in segment 3 */
+extern char text_longsword_2a38[10];  /* String fragment at +0x2A38 in segment 3 */
+extern char text_shopkeeper_2a42[11];  /* String fragment at +0x2A42 in segment 3 */
+extern char text_librarian_2a4d[10];  /* String fragment at +0x2A4D in segment 3 */
+extern char text_innkeeper_2a57[10];  /* String fragment at +0x2A57 in segment 3 */
+extern char text_halfling_2a61[9];  /* String fragment at +0x2A61 in segment 3 */
+extern char text_dagger_2a6a[7];  /* String fragment at +0x2A6A in segment 3 */
+extern char text_mace_2a71[5];  /* String fragment at +0x2A71 in segment 3 */
+extern char text_darken_2a76[6];  /* String fragment at +0x2A76 in segment 3 */
+extern char text_staff_2a7c[6];  /* String fragment at +0x2A7C in segment 3 */
+extern char text_wand_2a82[5];  /* String fragment at +0x2A82 in segment 3 */
+extern char text_teller_2a87[7];  /* String fragment at +0x2A87 in segment 3 */
+extern char text_sentry_2a8e[7];  /* String fragment at +0x2A8E in segment 3 */
+extern char text_pike_2a95[5];  /* String fragment at +0x2A95 in segment 3 */
+extern char text_armorer_2a9a[8];  /* String fragment at +0x2A9A in segment 3 */
+extern char text_weaponsmith_2aa2[12];  /* String fragment at +0x2AA2 in segment 3 */
+extern char text_teleporter_2aae[11];  /* String fragment at +0x2AAE in segment 3 */
+extern char text_dry_goodsman_2ab9[13];  /* String fragment at +0x2AB9 in segment 3 */
+extern char text_stableboy_2ac6[10];  /* String fragment at +0x2AC6 in segment 3 */
+extern char text_proprieter_2ad0[11];  /* String fragment at +0x2AD0 in segment 3 */
+extern char text_golem_2adb[6];  /* String fragment at +0x2ADB in segment 3 */
+extern char text_fists_2ae1[6];  /* String fragment at +0x2AE1 in segment 3 */
+extern char text_bone_dragon_2ae7[12];  /* String fragment at +0x2AE7 in segment 3 */
+extern char text_talons_2af3[7];  /* String fragment at +0x2AF3 in segment 3 */
+extern char text_behir_2afa[6];  /* String fragment at +0x2AFA in segment 3 */
+extern char text_beholder_2b00[9];  /* String fragment at +0x2B00 in segment 3 */
+extern char text_death_ray_2b09[10];  /* String fragment at +0x2B09 in segment 3 */
+extern char text_chimera_2b13[8];  /* String fragment at +0x2B13 in segment 3 */
+extern char text_black_dragon_2b1b[13];  /* String fragment at +0x2B1B in segment 3 */
+extern char text_acid_stream_2b28[12];  /* String fragment at +0x2B28 in segment 3 */
+extern char text_hobgoblin_2b34[10];  /* String fragment at +0x2B34 in segment 3 */
+extern char text_polearm_2b3e[8];  /* String fragment at +0x2B3E in segment 3 */
+extern char text_hydra_2b46[6];  /* String fragment at +0x2B46 in segment 3 */
+extern char text_kobold_2b4c[7];  /* String fragment at +0x2B4C in segment 3 */
+extern char text_shortsword_2b53[11];  /* String fragment at +0x2B53 in segment 3 */
+extern char text_mud_man_2b5e[8];  /* String fragment at +0x2B5E in segment 3 */
+extern char text_mummy_2b66[6];  /* String fragment at +0x2B66 in segment 3 */
+extern char text_mudwringer_2b6c[11];  /* String fragment at +0x2B6C in segment 3 */
+extern char text_piercer_2b77[8];  /* String fragment at +0x2B77 in segment 3 */
+extern char text_shell_2b7f[6];  /* String fragment at +0x2B7F in segment 3 */
+extern char text_demon_2b85[6];  /* String fragment at +0x2B85 in segment 3 */
+extern char text_storm_giant_2b8b[12];  /* String fragment at +0x2B8B in segment 3 */
+extern char text_cyclops_2b97[8];  /* String fragment at +0x2B97 in segment 3 */
+extern char text_devastator_2b9f[11];  /* String fragment at +0x2B9F in segment 3 */
+extern char text_mad_man_2baa[8];  /* String fragment at +0x2BAA in segment 3 */
+extern char text_hellhound_2bb2[10];  /* String fragment at +0x2BB2 in segment 3 */
+extern char text_golden_ring_2bbc[12];  /* String fragment at +0x2BBC in segment 3 */
+extern char text_amulet_2bc8[7];  /* String fragment at +0x2BC8 in segment 3 */
+extern char text_sceptre_2bcf[8];  /* String fragment at +0x2BCF in segment 3 */
+extern char text_emerald_2bd7[8];  /* String fragment at +0x2BD7 in segment 3 */
+extern char text_necklace_2bdf[9];  /* String fragment at +0x2BDF in segment 3 */
+extern char text_crystal_2be8[8];  /* String fragment at +0x2BE8 in segment 3 */
+extern char text_ruby_2bf0[5];  /* String fragment at +0x2BF0 in segment 3 */
+extern char text_medallion_2bf5[10];  /* String fragment at +0x2BF5 in segment 3 */
+extern char text_locket_2bff[7];  /* String fragment at +0x2BFF in segment 3 */
+extern char text_diamond_2c06[8];  /* String fragment at +0x2C06 in segment 3 */
+extern char text_amethyst_2c0e[9];  /* String fragment at +0x2C0E in segment 3 */
+extern char text_sapphire_2c17[9];  /* String fragment at +0x2C17 in segment 3 */
+extern char text_pendant_2c20[8];  /* String fragment at +0x2C20 in segment 3 */
+extern char text_platemail_2c28[10];  /* String fragment at +0x2C28 in segment 3 */
+extern char text_darkenrod_2c32[10];  /* String fragment at +0x2C32 in segment 3 */
+extern char text_lantern_2c3c[8];  /* String fragment at +0x2C3C in segment 3 */
+extern char text_bastardsword_2c44[13];  /* String fragment at +0x2C44 in segment 3 */
+extern char text_warhammer_2c51[10];  /* String fragment at +0x2C51 in segment 3 */
+extern char text_chainmail_2c5b[10];  /* String fragment at +0x2C5B in segment 3 */
+extern char text_holly_2c65[6];  /* String fragment at +0x2C65 in segment 3 */
+extern char text_mistletoe_2c6b[10];  /* String fragment at +0x2C6B in segment 3 */
+extern char text_bladed_pole_2c75[12];  /* String fragment at +0x2C75 in segment 3 */
+extern char text_dragonscale_2c81[12];  /* String fragment at +0x2C81 in segment 3 */
+extern char text_gold_chain_2c8d[11];  /* String fragment at +0x2C8D in segment 3 */
