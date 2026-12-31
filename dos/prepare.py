@@ -7,16 +7,17 @@ verified shards), D03.C and D04.C (the two module data segments as typed C initi
 WLD.DEF, the kernel import DEFs, the compiler option files, BUILD.LNK and RUN.BAT.
 src/ and build/partNN are only read; stage/ holds the copies the generator parses.
 """
+import os
 import json, re, struct, subprocess, sys
 from hashlib import sha256
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path.home().joinpath('agent/dedos')
+ROOT = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 sys.path.insert(0, str(HERE / 'gen'))
 import wholedll, implib
 
-DEDOS = Path.home().joinpath('agent/dedos')
+DEDOS = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 TOOL = DEDOS / 'research/mbbs-62-td/toolchain'
 SDK = DEDOS / 'research/wg200-patches/work/base200/src'
 BCINC = TOOL / 'BC31/INCLUDE'

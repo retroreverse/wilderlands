@@ -18,10 +18,10 @@ runs `compare.py` and `fdiff.py`, and finally runs `cmp -s` against the referenc
 `build.py` now fails if the linked whole DLL differs from the reference.
 
 Reference (read only):
-`/home/retroreverse/agent/dedos/rmbbs/oracle/byo-modules/wilderlands/dos/WLDRLNDS/wld.dll`
+`<workspace-path>`
 
 Output:
-`/home/retroreverse/agent/dedos/reconstructions/wilderlands-decomp/build/whole-dll/WLD.DLL`
+`<repo-path>`
 
 Both baseline and final full clean builds:
 
