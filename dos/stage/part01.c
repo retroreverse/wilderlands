@@ -1,3 +1,4 @@
+#include "../WLDMSG.H"
 
 /* WilderLands I, part01: NE segment 2, 0000..32cf.
  * Address labels are analyst symbols. Explicit near/far declarations preserve
@@ -226,14 +227,14 @@ int far _loadds wld_02_00bf()
     wld_03_1add = wld_03_1ae1 + usrnum;
     if (sameas(margv[0],wld_03_1b04) || sameas(margv[0],wld_03_1b09)) {
         if (usrptr->state == 6 || usrptr->state == 7 || usrptr->state == 7 || usrptr->state == 8) {
-            prfmsg(1470);
+            prfmsg(NOEXG);
             outprf(usrnum);
         } else if ((*(int far *)((char far *)(wld_03_1add)+(0x56)))&2) {
-            wld_02_d492(wld_03_1add,getmsg(1224));
-            prfmsg(1216);
-            prfmsg(51);
-            prfmsg(54);
-            prfmsg(52);
+            wld_02_d492(wld_03_1add,getmsg(EXIT1));
+            prfmsg(EXIT2);
+            prfmsg(COLOR2);
+            prfmsg(WILDERLD);
+            prfmsg(COLOROFF);
             (*(int far *)((char far *)(wld_03_1add)+(0x56))) &= ~2;
             btupmt(usrnum,0);
             return 0;
@@ -242,11 +243,11 @@ int far _loadds wld_02_00bf()
     switch (usrptr->state) {
     case 0:
         if ((*(int far *)((char far *)(wld_03_1add)+(0x56)))&4) {
-            prfmsg(53);
-            prfmsg(51);
-            prfmsg(54);
-            prfmsg(52);
-            prfmsg(1215,wld_03_1add->s001e);
+            prfmsg(WELCOME);
+            prfmsg(COLOR2);
+            prfmsg(WILDERLD);
+            prfmsg(COLOROFF);
+            prfmsg(AWAKE,wld_03_1add->s001e);
             outprf(usrnum);
             strcpy(wld_03_1add->s0113,wld_03_1b0b);
             (*(int far *)((char far *)(wld_03_1add)+(249))) = 0;
@@ -258,20 +259,20 @@ int far _loadds wld_02_00bf()
             (*(int far *)((char far *)(wld_03_1add)+(0x56))) |= 2;
             (*(int far *)((char far *)(wld_03_1add)+(84))) = usrnum;
             if ((*(int far *)((char far *)(wld_03_1add)+(0x56)))&8)
-                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(1219));
+                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(ENTR1));
             else
-                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(1220));
+                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(ENTR2));
             usrptr->state = 5;
         } else if (obtbtv(wld_03_1add,usaptr,0,5)) {
             wld_02_18f2();
             (*(int far *)((char far *)(wld_03_1add)+(0x56))) &= ~2;
-            prfmsg(1217);
+            prfmsg(ENTR3);
             wld_02_d21b();
-            prfmsg(53);
-            prfmsg(51);
-            prfmsg(54);
-            prfmsg(52);
-            prfmsg(1215,wld_03_1add->s001e);
+            prfmsg(WELCOME);
+            prfmsg(COLOR2);
+            prfmsg(WILDERLD);
+            prfmsg(COLOROFF);
+            prfmsg(AWAKE,wld_03_1add->s001e);
             (*(int far *)((char far *)(wld_03_1add)+(247))) = 0;
             strcpy(wld_03_1add->s0113,wld_03_1b0b);
             (*(int far *)((char far *)(wld_03_1add)+(249))) = 0;
@@ -282,12 +283,12 @@ int far _loadds wld_02_00bf()
             (*(int far *)((char far *)(wld_03_1add)+(84))) = usrnum;
             (*(int far *)((char far *)(wld_03_1add)+(0x56))) |= 2;
             if ((*(int far *)((char far *)(wld_03_1add)+(0x56)))&8)
-                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(1221));
+                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(ENTR4));
             else
-                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(1222));
+                wld_02_d52a(wld_03_1add,wld_03_1add->location,getmsg(ENTR5));
             usrptr->state = 5;
         } else {
-            prfmsg(21);
+            prfmsg(INTRO1);
             outprf(usrnum);
             wld_03_1add->location = wld_04_0000;
             wld_02_1483(usrnum);
@@ -299,24 +300,24 @@ int far _loadds wld_02_00bf()
         btupmt(usrnum,62);
         break;
     case 1:
-        prfmsg(22);
+        prfmsg(INTRO2);
         outprf(usrnum);
         usrptr->state = 2;
         break;
     case 2:
-        prfmsg(23);
+        prfmsg(INTRO3);
         outprf(usrnum);
         usrptr->state = 6;
         break;
     case 3:
-        prfmsg(1218);
+        prfmsg(ENTR6);
         wld_02_d21b();
         (*(int far *)((char far *)(wld_03_1add)+(0x56))) |= 2;
-        wld_02_d52a(wld_03_1add,wld_04_0592,getmsg(1223));
+        wld_02_d52a(wld_03_1add,wld_04_0592,getmsg(ENTR7));
         usrptr->state = 5;
         break;
     case 4:
-        prfmsg(23);
+        prfmsg(INTRO3);
         outprf(usrnum);
         usrptr->state = 5;
         break;
@@ -327,29 +328,29 @@ int far _loadds wld_02_00bf()
                 roll = wld_02_4411(5,1);
                 switch (roll) {
                 case 1:
-                    prfmsg(1609);
+                    prfmsg(EN1);
                     outprf(usrnum);
                     usrptr->state = 12;
                     break;
                 case 2:
-                    prfmsg(1610);
+                    prfmsg(EN2);
                     outprf(usrnum);
                     usrptr->state = 11;
                     break;
                 case 3:
-                    prfmsg(1612);
+                    prfmsg(EN4);
                     outprf(usrnum);
                     (*(int far *)((char far *)(wld_03_1add)+(126))) = 0;
                     (*(int far *)((char far *)(wld_03_1add)+(128))) = 0;
                     usrptr->state = 11;
                     break;
                 case 4:
-                    prfmsg(1614);
+                    prfmsg(EN6);
                     outprf(usrnum);
                     usrptr->state = 11;
                     break;
                 case 5:
-                    prfmsg(1615);
+                    prfmsg(EN7);
                     outprf(usrnum);
                     usrptr->state = 11;
                     break;
@@ -358,18 +359,18 @@ int far _loadds wld_02_00bf()
                 roll = wld_02_4411(2,1);
                 switch (roll) {
                 case 1:
-                    prfmsg(1611);
+                    prfmsg(EN3);
                     usrptr->state = 11;
                     break;
                 case 2:
-                    prfmsg(1616);
-                    prfmsg(1617);
+                    prfmsg(EN8);
+                    prfmsg(YNPROM);
                     usrptr->state = 13;
                     break;
                 }
                 outprf(usrnum);
             } else {
-                prfmsg(1613);
+                prfmsg(EN5);
                 usrptr->state = 11;
                 outprf(usrnum);
             }
@@ -387,21 +388,21 @@ int far _loadds wld_02_00bf()
         break;
     case 6:
         wld_02_1648(usrnum);
-        prfmsg(1387);
+        prfmsg(CHARNAME);
         outprf(usrnum);
         usrptr->state = 7;
         break;
     case 7:
         if (strlen(margv[0]) < 3 || strlen(margv[0]) > 19 || margc > 1) {
             usrptr->state = 7;
-            prfmsg(1073);
-            prfmsg(1387);
+            prfmsg(NAMEPROB);
+            prfmsg(CHARNAME);
             outprf(usrnum);
         } else {
             zonkhl(margv[0]);
             strcpy(wld_03_1add->s001e,margv[0]);
             strcpy(wld_03_1add->s0032,wld_03_1add->s001e);
-            prfmsg(1389);
+            prfmsg(GETRA);
             outprf(usrnum);
             usrptr->state = 8;
         }
@@ -449,12 +450,12 @@ int far _loadds wld_02_00bf()
             state = 9;
         }
         if (state == 8) {
-            prfmsg(1390);
-            prfmsg(1389);
+            prfmsg(BADIN);
+            prfmsg(GETRA);
             outprf(usrnum);
         }
         if (state != 8) {
-            prfmsg(1388);
+            prfmsg(ORIGIN);
             outprf(usrnum);
         }
         usrptr->state = state;
@@ -482,12 +483,12 @@ int far _loadds wld_02_00bf()
             state = 3;
         }
         if (state == 9) {
-            prfmsg(1390);
-            prfmsg(1388);
+            prfmsg(BADIN);
+            prfmsg(ORIGIN);
             outprf(usrnum);
         }
         if (state == 3) {
-            prfmsg(1391);
+            prfmsg(CONTINUE);
             outprf(usrnum);
         }
         usrptr->state = state;
@@ -495,24 +496,24 @@ int far _loadds wld_02_00bf()
     case 10:
         if (sameto(margv[0],wld_03_1add->location->password) && strlen(margv[0]) == 4 &&
             !sameto(wld_03_1ba1,wld_03_1add->location->password)) {
-            prfmsg(1386);
+            prfmsg(DOOROPN);
             outprf(usrnum);
-            wld_02_d492(wld_03_1add,getmsg(1355));
-            wld_02_d52a(wld_03_1add,wld_04_0000+(*(int far *)((char far *)(wld_03_1add)+(271))),getmsg(1356));
+            wld_02_d492(wld_03_1add,getmsg(EXDOOR));
+            wld_02_d52a(wld_03_1add,wld_04_0000+(*(int far *)((char far *)(wld_03_1add)+(271))),getmsg(ENDOOR));
             usrptr->state = 5;
         } else {
-            prfmsg(1093);
+            prfmsg(NOOPEN);
             outprf(usrnum);
             usrptr->state = 5;
         }
         break;
     case 11:
-        prfmsg(50);
+        prfmsg(COLOR1);
         if ((*(int far *)((char far *)(wld_03_1add)+(0x56)))&1)
-            prfmsg(1353,wld_03_1add->location->name);
+            prfmsg(BRFDES1,wld_03_1add->location->name);
         else
             prfmsg(wld_03_1add->location->message);
-        prfmsg(52);
+        prfmsg(COLOROFF);
         wld_02_d81c();
         wld_02_d8e1(wld_03_1add);
         wld_02_dd82(wld_03_1add);
@@ -522,65 +523,65 @@ int far _loadds wld_02_00bf()
         break;
     case 12:
         usrptr->state = 5;
-        wld_02_d492(wld_03_1add,getmsg(1369));
+        wld_02_d492(wld_03_1add,getmsg(WANDER));
         roll = wld_02_4411(2,1);
         if (roll == 1)
-            wld_02_d52a(wld_03_1add,wld_04_5866,getmsg(1370));
+            wld_02_d52a(wld_03_1add,wld_04_5866,getmsg(WANDER2));
         else
-            wld_02_d52a(wld_03_1add,wld_04_3776,getmsg(1370));
+            wld_02_d52a(wld_03_1add,wld_04_3776,getmsg(WANDER2));
         break;
     case 13:
         state = 13;
         if (sameas(margv[0],wld_03_1b2b) && wld_02_445e(1,0)) {
-            prfmsg(1620);
+            prfmsg(EN8PT3);
             outprf(usrnum);
             (*(int far *)((char far *)(wld_03_1add)+(126)))--;
             if ((*(int far *)((char far *)(wld_03_1add)+(134)))<0)
                 (*(int far *)((char far *)(wld_03_1add)+(134)))--;
             state = 11;
         } else if (sameas(margv[0],wld_03_1b2b) && !wld_02_445e(1,0)) {
-            prfmsg(1621);
-            prfmsg(1618);
+            prfmsg(EN8PT4);
+            prfmsg(EN8PT1);
             outprf(usrnum);
             (*(int far *)((char far *)(wld_03_1add)+(126)))++;
             state = 11;
         } else if (sameas(margv[0],wld_03_1b5d) && (*(int far *)((char far *)(wld_03_1add)+(0x7e)))>20) {
-            prfmsg(1619);
+            prfmsg(EN8PT2);
             outprf(usrnum);
             state = 11;
         } else if (sameas(margv[0],wld_03_1b5d) && (*(int far *)((char far *)(wld_03_1add)+(0x7e)))<20) {
-            prfmsg(1618);
+            prfmsg(EN8PT1);
             outprf(usrnum);
             (*(int far *)((char far *)(wld_03_1add)+(126)))++;
             state = 11;
         } else {
-            prfmsg(1617);
+            prfmsg(YNPROM);
             outprf(usrnum);
         }
         usrptr->state = state;
         break;
     case 14:
-        wld_02_d492(wld_03_1add,getmsg(1375));
-        wld_02_d52a(wld_03_1add,wld_04_aa04,getmsg(1376));
+        wld_02_d492(wld_03_1add,getmsg(SETSAIL));
+        wld_02_d52a(wld_03_1add,wld_04_aa04,getmsg(WASHUP));
         usrptr->state = 5;
         break;
     case 15:
         wld_02_1648(usrnum);
-        prfmsg(1387);
+        prfmsg(CHARNAME);
         outprf(usrnum);
         usrptr->state = 16;
         break;
     case 16:
         if (strlen(margv[0]) < 3 || strlen(margv[0]) > 19 || margc > 1) {
             usrptr->state = 16;
-            prfmsg(1073);
-            prfmsg(1387);
+            prfmsg(NAMEPROB);
+            prfmsg(CHARNAME);
             outprf(usrnum);
         } else {
             zonkhl(margv[0]);
             strcpy(wld_03_1add->s001e,margv[0]);
             strcpy(wld_03_1add->s0032,wld_03_1add->s001e);
-            prfmsg(1389);
+            prfmsg(GETRA);
             outprf(usrnum);
             usrptr->state = 17;
         }
@@ -628,12 +629,12 @@ int far _loadds wld_02_00bf()
             state = 18;
         }
         if (state == 17) {
-            prfmsg(1390);
-            prfmsg(1389);
+            prfmsg(BADIN);
+            prfmsg(GETRA);
             outprf(usrnum);
         }
         if (state != 17) {
-            prfmsg(1388);
+            prfmsg(ORIGIN);
             outprf(usrnum);
         }
         usrptr->state = state;
@@ -661,14 +662,14 @@ int far _loadds wld_02_00bf()
             state = 3;
         }
         if (state == 18) {
-            prfmsg(1390);
-            prfmsg(1388);
+            prfmsg(BADIN);
+            prfmsg(ORIGIN);
             outprf(usrnum);
         }
         if (state == 3) {
-            prfmsg(1391);
+            prfmsg(CONTINUE);
             outprf(usrnum);
-            wld_02_d492(wld_03_1add,getmsg(1369));
+            wld_02_d492(wld_03_1add,getmsg(WANDER));
         }
         usrptr->state = state;
         break;
@@ -746,7 +747,7 @@ void far _loadds wld_02_17b0()
         setmbk(wld_03_1ac7);
         setbtv(wld_03_1acb);
         if ((*(int far *)((char far *)(wld_03_1add)+(0x56))) & 2)
-            wld_02_d492(wld_03_1add,getmsg(1225));
+            wld_02_d492(wld_03_1add,getmsg(EXIT3));
         wld_02_1876();
         getbtv((void far *)0,usaptr,0,5);
         updbtv(wld_03_1add);
@@ -788,7 +789,7 @@ void far _loadds wld_02_198f()
 int far _loadds wld_02_19b7()
 {
     setmbk(wld_03_1ac7);
-    prfmsg(1633);
+    prfmsg(PLAYIT);
     outprf(usrnum);
     return 0;
 }
@@ -806,14 +807,14 @@ int far _loadds wld_02_19ea()
         if ((item = wld_02_e01f(wld_03_1add,wld_03_1bbb)) != (void far *)0)
             wld_02_e231(wld_03_1add,item);
         else {
-            prfmsg(978);
+            prfmsg(MSTUNHID);
             outprf(usrnum);
             enabled = 0;
         }
     } else if (wld_03_1add->location->type == 1 ||
                wld_03_1add->location->type == 2 ||
                wld_03_1add->location->type == 21) {
-        prfmsg(1437);
+        prfmsg(NOFIGHT);
         outprf(usrnum);
         enabled = 0;
     }
@@ -830,28 +831,28 @@ int far _loadds wld_02_19ea()
             damage = wld_02_4411(5,1) + (*(int far *)((char far *)(wld_03_1add)+(247))) + (*(int far *)((char far *)(wld_03_1add)+(114)))/2 - monster->armor + wld_02_4411((*(int far *)((char far *)(wld_03_1add)+(136))),1);
             if (damage > 0) {
                 (*(long far *)((char far *)(wld_03_1add)+(190))) = (*(long far *)((char far *)(wld_03_1add)+(190))) + damage/2;
-                prfmsg(1503,monster->name,damage);
+                prfmsg(HITMNST,monster->name,damage);
             } else
-                prfmsg(1426,monster->name);
+                prfmsg(YAMISS1,monster->name);
             outprf(usrnum);
-            prfmsg(1507,wld_03_1add->s0032,monster->name);
+            prfmsg(WJATM,wld_03_1add->s0032,monster->name);
             wld_02_d09e();
             if (wld_03_1add->location->hp[slot] - damage <= 0) {
-                prfmsg(1504,monster->name);
+                prfmsg(KILLMNST,monster->name);
                 wld_02_4630(monster->gold,monster->silver);
-                prfmsg(1505,wld_03_1add->s001e,monster->name);
+                prfmsg(DEADMNST,wld_03_1add->s001e,monster->name);
                 wld_02_d09e();
                 wld_02_e167(wld_03_1add->location,monster->name);
             } else {
                 wld_03_1add->location->hp[slot] = wld_03_1add->location->hp[slot] - damage;
                 damage = wld_02_4411(5,1) + monster->attack + monster->level/2 - (*(int far *)((char far *)(wld_03_1add)+(249)));
                 if (damage > 0) {
-                    prfmsg(1506,monster->name,monster->weapon,damage);
+                    prfmsg(MSTRATTK,monster->name,monster->weapon,damage);
                     outprf(usrnum);
                     do { wld_02_2710(damage); } while (0);
                     return 0;
                 }
-                prfmsg(1428,monster->name);
+                prfmsg(MSTMISS,monster->name);
                 outprf(usrnum);
                 return 0;
             }
@@ -862,28 +863,28 @@ int far _loadds wld_02_19ea()
                     if (damage > 0) {
                         (*(long far *)((char far *)(wld_03_1add)+(190))) = (*(long far *)((char far *)(wld_03_1add)+(190))) + damage/2;
                         wld_02_25f1(damage);
-                        prfmsg(1423,wld_03_1ad9->s0032,wld_03_1add->s0113,damage);
+                        prfmsg(ATTACK,wld_03_1ad9->s0032,wld_03_1add->s0113,damage);
                         outprf(usrnum);
-                        prfmsg(1424,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113,damage);
+                        prfmsg(ATTACKU,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113,damage);
                     } else {
-                        prfmsg(1427,wld_03_1ad9->s0032);
+                        prfmsg(YAMISS2,wld_03_1ad9->s0032);
                         outprf(usrnum);
-                        prfmsg(1429,wld_03_1add->s0032);
+                        prfmsg(HJATATK,wld_03_1add->s0032);
                     }
                     outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
-                    prfmsg(1425,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
+                    prfmsg(ATTACKED,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
                 } else {
-                    prfmsg(1430,wld_03_1ad9->s001e,wld_03_1add->s0113,wld_03_1ad9->s001e);
+                    prfmsg(SHIELD,wld_03_1ad9->s001e,wld_03_1add->s0113,wld_03_1ad9->s001e);
                     outprf(usrnum);
-                    prfmsg(1431,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
+                    prfmsg(USHIELD,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
                     outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
-                    prfmsg(1432,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,wld_03_1add->s0113,wld_03_1ad9->s0032);
+                    prfmsg(SHIELDED,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,wld_03_1add->s0113,wld_03_1ad9->s0032);
                 }
                 wld_02_d16a(wld_03_1ad9);
             } else {
-                prfmsg(1433,wld_02_e7ae(margv[1]));
+                prfmsg(NOTHERE,wld_02_e7ae(margv[1]));
                 outprf(usrnum);
-                prfmsg(1434,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
+                prfmsg(LOSTIT,wld_03_1add->s0032,wld_03_1add->s005a,wld_03_1add->s0113);
                 wld_02_d09e();
             }
         }
@@ -903,14 +904,14 @@ int far _loadds wld_02_1fb7()
         else if (sameas(margv[1],wld_03_1bf5))
             strcpy((char far *)wld_03_1add+218,wld_03_1c01);
         else {
-            prfmsg(1392);
+            prfmsg(GODNOEX);
             outprf(usrnum);
             return 0;
         }
-        prfmsg(1393,(char far *)wld_03_1add+218);
+        prfmsg(OKFOLLOW,(char far *)wld_03_1add+218);
     }
     else
-        prfmsg(1394);
+        prfmsg(ALRDYFL);
     outprf(usrnum);
     return 0;
 }
@@ -929,14 +930,14 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
         if ((item = wld_02_e01f(wld_03_1add,wld_03_1bbb)) != (void far *)0)
             wld_02_e231(wld_03_1add,item);
         else {
-            prfmsg(978);
+            prfmsg(MSTUNHID);
             outprf(usrnum);
             enabled = 0;
         }
     } else if (wld_03_1add->location->type == 1 ||
                wld_03_1add->location->type == 2 ||
                wld_03_1add->location->type == 21) {
-        prfmsg(1437);
+        prfmsg(NOFIGHT);
         outprf(usrnum);
         enabled = 0;
     }
@@ -953,27 +954,27 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
             damage = damage + wld_02_4411((*(int far *)((char far *)(wld_03_1add)+(136))),1) - monster->armor;
             if (damage > 0) {
                 (*(long far *)((char far *)(wld_03_1add)+(190))) = (*(long far *)((char far *)(wld_03_1add)+(190))) + damage/2;
-                prfmsg(1503,monster->name,damage);
+                prfmsg(HITMNST,monster->name,damage);
             } else
-                prfmsg(1426,monster->name);
+                prfmsg(YAMISS1,monster->name);
             outprf(usrnum);
-            prfmsg(1507,wld_03_1add->s0032,monster->name);
+            prfmsg(WJATM,wld_03_1add->s0032,monster->name);
             wld_02_d09e();
             if (wld_03_1add->location->hp[slot] - damage <= 0) {
-                prfmsg(1504,monster->name);
+                prfmsg(KILLMNST,monster->name);
                 wld_02_4630(monster->gold,monster->silver);
-                prfmsg(1505,wld_03_1add->s001e,monster->name);
+                prfmsg(DEADMNST,wld_03_1add->s001e,monster->name);
                 wld_02_d09e();
                 wld_02_e167(wld_03_1add->location,monster->name);
             } else {
                 wld_03_1add->location->hp[slot] = wld_03_1add->location->hp[slot] - damage;
                 damage = wld_02_4411(5,1) + monster->attack + monster->level/2 - (*(int far *)((char far *)(wld_03_1add)+(249)));
                 if (damage > 0) {
-                    prfmsg(1506,monster->name,monster->weapon,damage);
+                    prfmsg(MSTRATTK,monster->name,monster->weapon,damage);
                     outprf(usrnum);
                     wld_02_2710(damage);
                 } else {
-                    prfmsg(1428,monster->name);
+                    prfmsg(MSTMISS,monster->name);
                     outprf(usrnum);
                 }
             }
@@ -984,29 +985,29 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
                     if (damage > 0) {
                         (*(long far *)((char far *)(wld_03_1add)+(190))) = (*(long far *)((char far *)(wld_03_1add)+(190))) + damage/2;
                         wld_02_25f1(damage);
-                        prfmsg(1423,wld_03_1ad9->s0032,weapon,damage);
+                        prfmsg(ATTACK,wld_03_1ad9->s0032,weapon,damage);
                         outprf(usrnum);
-                        prfmsg(1424,wld_03_1add->s0032,wld_03_1add->s005a,weapon,damage);
+                        prfmsg(ATTACKU,wld_03_1add->s0032,wld_03_1add->s005a,weapon,damage);
                         outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
                     } else {
-                        prfmsg(1427,wld_03_1ad9->s0032);
+                        prfmsg(YAMISS2,wld_03_1ad9->s0032);
                         outprf(usrnum);
-                        prfmsg(1429,wld_03_1add->s0032);
+                        prfmsg(HJATATK,wld_03_1add->s0032);
                         outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
                         clrprf();
                     }
-                    prfmsg(1425,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,weapon);
+                    prfmsg(ATTACKED,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,weapon);
                 } else {
-                    prfmsg(1430,wld_03_1ad9->s001e,weapon,wld_03_1ad9->s001e);
+                    prfmsg(SHIELD,wld_03_1ad9->s001e,weapon,wld_03_1ad9->s001e);
                     outprf(usrnum);
-                    prfmsg(1431,wld_03_1add->s0032,wld_03_1add->s005a,weapon);
+                    prfmsg(USHIELD,wld_03_1add->s0032,wld_03_1add->s005a,weapon);
                     outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
                     clrprf();
-                    prfmsg(1432,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,weapon,wld_03_1ad9->s0032);
+                    prfmsg(SHIELDED,wld_03_1add->s0032,wld_03_1ad9->s0032,wld_03_1add->s005a,weapon,wld_03_1ad9->s0032);
                 }
                 wld_02_d16a(wld_03_1ad9);
             } else {
-                prfmsg(1433,wld_02_e7ae(margv[1]));
+                prfmsg(NOTHERE,wld_02_e7ae(margv[1]));
                 outprf(usrnum);
             }
         }
@@ -1016,10 +1017,10 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
 void far _loadds wld_02_25f1(int damage)
 {
     if (((*(int far *)((char far *)(wld_03_1ad9)+(98))) -= damage) <= 0) {
-        prfmsg(1435);
+        prfmsg(DIED);
         outprf((*(int far *)((char far *)(wld_03_1ad9)+(84))));
         clrprf();
-        prfmsg(1439,(*(int far *)((char far *)(wld_03_1ad9)+(0x7e))),(*(int far *)((char far *)(wld_03_1ad9)+(0x80))),(char far *)wld_03_1ad9+0x1e);
+        prfmsg(YOUFND,(*(int far *)((char far *)(wld_03_1ad9)+(0x7e))),(*(int far *)((char far *)(wld_03_1ad9)+(0x80))),(char far *)wld_03_1ad9+0x1e);
         outprf(usrnum);
         if ((*(int far *)((char far *)(wld_03_1add)+(134))) < 80)
             (*(int far *)((char far *)(wld_03_1add)+(134)))++;
@@ -1027,51 +1028,51 @@ void far _loadds wld_02_25f1(int damage)
         (*(int far *)((char far *)(wld_03_1ad9)+(100))) = (*(int far *)((char far *)(wld_03_1ad9)+(100))) - wld_02_4411(5,1);
         (*(int far *)((char far *)(wld_03_1ad9)+(98))) = (*(int far *)((char far *)(wld_03_1ad9)+(100)))/2;
         (*(int far *)((char far *)(wld_03_1ad9)+(126))) = (*(int far *)((char far *)(wld_03_1ad9)+(128))) = 0;
-        wld_02_d492(wld_03_1ad9,getmsg(1608));
-        wld_02_d52a(wld_03_1ad9,wld_04_0592,getmsg(1607));
+        wld_02_d492(wld_03_1ad9,getmsg(PDIED));
+        wld_02_d52a(wld_03_1ad9,wld_04_0592,getmsg(BORNAG));
     }
 }
 #pragma option -O
 void far _loadds wld_02_2710(int damage)
 {
     if (((*(int far *)((char far *)(wld_03_1add)+(98))) -= damage) <= 0) {
-        prfmsg(1435);
+        prfmsg(DIED);
         outprf(usrnum);
         (*(int far *)((char far *)(wld_03_1add)+(126))) = (*(int far *)((char far *)(wld_03_1add)+(128))) = 0;
         (*(int far *)((char far *)(wld_03_1add)+(100))) = (*(int far *)((char far *)(wld_03_1add)+(100))) - wld_02_4411(5,1);
         (*(int far *)((char far *)(wld_03_1add)+(98))) = (*(int far *)((char far *)(wld_03_1add)+(100)))/2;
-        wld_02_d492(wld_03_1add,getmsg(1608));
-        wld_02_d52a(wld_03_1add,wld_04_0592,getmsg(1607));
+        wld_02_d492(wld_03_1add,getmsg(PDIED));
+        wld_02_d52a(wld_03_1add,wld_04_0592,getmsg(BORNAG));
     }
 }
 #pragma option -O
 int far _loadds wld_02_27c7()
 {
     if (sameas(margv[0],wld_03_1c0d)) {
-        prfmsg(56);
+        prfmsg(CATALOG);
         outprf(usrnum);
         return 0;
     }
     if (sameas(margv[0],wld_03_1c15)) {
-        prfmsg(55,(char far *)wld_03_1add+50);
+        prfmsg(JSTREAD,(char far *)wld_03_1add+50);
         wld_02_d09e();
         if (sameas(margv[1],wld_03_1c1a)) {
-            prfmsg(57);
+            prfmsg(REF1);
             outprf(usrnum);
             return 0;
         }
         if (sameas(margv[1],wld_03_1c1f)) {
-            prfmsg(58);
+            prfmsg(REF2);
             outprf(usrnum);
             return 0;
         }
         if (sameas(margv[1],wld_03_1c24)) {
-            prfmsg(59);
+            prfmsg(REF3);
             outprf(usrnum);
             return 0;
         }
         if (sameas(margv[1],wld_03_1c29)) {
-            prfmsg(60);
+            prfmsg(REF4);
             outprf(usrnum);
             return 0;
         }
@@ -1082,7 +1083,7 @@ int far _loadds wld_02_27c7()
 int far _loadds wld_02_28d9()
 {
     if (sameas(margv[0],wld_03_1c2e)) {
-        prfmsg(1075);
+        prfmsg(INNMENU);
         outprf(usrnum);
         return 0;
     }
@@ -1091,44 +1092,44 @@ int far _loadds wld_02_28d9()
          sameas(margv[1],wld_03_1c3c) ||
          sameas(margv[1],wld_03_1c40))) {
         if (wld_02_445e(0,3) && sameas(margv[1],wld_03_1c37)) {
-            prfmsg(1442);
+            prfmsg(INN);
             outprf(usrnum);
-            prfmsg(1444,(char far *)wld_03_1add+50);
+            prfmsg(EAT,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,3);
             wld_02_45f1(5);
             return 0;
         }
         else if (wld_02_445e(0,6) && sameas(margv[1],wld_03_1c40)) {
-            prfmsg(1443);
+            prfmsg(STEAK);
             outprf(usrnum);
-            prfmsg(1444,(char far *)wld_03_1add+50);
+            prfmsg(EAT,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,6);
             wld_02_45f1(10);
             return 0;
         }
         else if (wld_02_445e(0,3) && sameas(margv[1],wld_03_1c3c)) {
-            prfmsg(1448);
+            prfmsg(DRINK1);
             outprf(usrnum);
-            prfmsg(1449,(char far *)wld_03_1add+50);
+            prfmsg(DRINK2,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,3);
             wld_02_45f1(2);
             return 0;
         }
         else {
-            prfmsg(1450);
+            prfmsg(NOSCUM);
             outprf(usrnum);
-            wld_02_d492(wld_03_1add,getmsg(1451));
-            wld_02_d52a(wld_03_1add,wld_04_10b6,getmsg(1451));
+            wld_02_d492(wld_03_1add,getmsg(SCUM));
+            wld_02_d52a(wld_03_1add,wld_04_10b6,getmsg(SCUM));
             return 0;
         }
     }
     if (sameas(margv[0],wld_03_1c46) && sameas(margv[1],wld_03_1c4c)) {
-        prfmsg(1452);
+        prfmsg(PINCH);
         outprf(usrnum);
-        prfmsg(1453,(char far *)wld_03_1add+30);
+        prfmsg(PINCH2,(char far *)wld_03_1add+30);
         wld_02_d09e();
         return 0;
     }
@@ -1138,7 +1139,7 @@ int far _loadds wld_02_28d9()
 int far _loadds wld_02_2bd0()
 {
     if (sameas(margv[0],wld_03_1c2e)) {
-        prfmsg(1076);
+        prfmsg(PUBMENU);
         outprf(usrnum);
         return 0;
     }
@@ -1147,34 +1148,34 @@ int far _loadds wld_02_2bd0()
          sameas(margv[1],wld_03_1c52) ||
          sameas(margv[1],wld_03_1c57))) {
         if (wld_02_445e(0,3) && sameas(margv[1],wld_03_1c3c)) {
-            prfmsg(1454);
+            prfmsg(PUB1);
             outprf(usrnum);
-            prfmsg(1455,(char far *)wld_03_1add+50);
+            prfmsg(PUB2,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,3);
             return 0;
         }
         else if (wld_02_445e(0,5) && sameas(margv[1],wld_03_1c52)) {
-            prfmsg(1456);
+            prfmsg(PUB3);
             outprf(usrnum);
-            prfmsg(1457,(char far *)wld_03_1add+50);
+            prfmsg(PUB4,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,5);
             return 0;
         }
         else if (wld_02_445e(0,6) && sameas(margv[1],wld_03_1c57)) {
-            prfmsg(1458);
+            prfmsg(PUB5);
             outprf(usrnum);
-            prfmsg(1459,(char far *)wld_03_1add+50);
+            prfmsg(PUB6,(char far *)wld_03_1add+50);
             wld_02_d09e();
             wld_02_44dc(0,6);
             return 0;
         }
         else {
-            prfmsg(1460);
+            prfmsg(PUBSCUM);
             outprf(usrnum);
-            wld_02_d492(wld_03_1add,getmsg(1461));
-            wld_02_d52a(wld_03_1add,wld_04_0ae6,getmsg(1461));
+            wld_02_d492(wld_03_1add,getmsg(PUBKICK));
+            wld_02_d52a(wld_03_1add,wld_04_0ae6,getmsg(PUBKICK));
             return 0;
         }
     }
@@ -1185,11 +1186,11 @@ int far _loadds wld_02_2e33()
 {
     if (sameas(margv[0],wld_03_1c67) && sameas(margv[2],wld_03_1c6f)) {
         if ((int)atol(margv[1]) > (*(int far *)((char far *)(wld_03_1add)+(0x7e))) || (int)atol(margv[1]) < 1) {
-            prfmsg(1462);
+            prfmsg(BANK1);
             outprf(usrnum);
             return 0;
         }
-        prfmsg(1463);
+        prfmsg(BANK2);
         outprf(usrnum);
         (*(int far *)((char far *)(wld_03_1add)+(126))) = (*(int far *)((char far *)(wld_03_1add)+(126))) - (int)atol(margv[1]);
         (*(int far *)((char far *)(wld_03_1add)+(130))) = (*(int far *)((char far *)(wld_03_1add)+(130))) + (int)atol(margv[1]);
@@ -1197,28 +1198,28 @@ int far _loadds wld_02_2e33()
     }
     else if (sameas(margv[0],wld_03_1c67) && sameas(margv[2],wld_03_1c74)) {
         if ((int)atol(margv[1]) > (*(int far *)((char far *)(wld_03_1add)+(0x80))) || (int)atol(margv[1]) < 1) {
-            prfmsg(1464);
+            prfmsg(BANK3);
             outprf(usrnum);
             return 0;
         }
-        prfmsg(1463);
+        prfmsg(BANK2);
         outprf(usrnum);
         (*(int far *)((char far *)(wld_03_1add)+(128))) = (*(int far *)((char far *)(wld_03_1add)+(128))) - (int)atol(margv[1]);
         (*(int far *)((char far *)(wld_03_1add)+(132))) = (*(int far *)((char far *)(wld_03_1add)+(132))) + (int)atol(margv[1]);
         return 0;
     }
     else if (sameas(margv[0],wld_03_1c7e)) {
-        prfmsg(1465,(*(int far *)((char far *)(wld_03_1add)+(130))),(*(int far *)((char far *)(wld_03_1add)+(132))));
+        prfmsg(BANK4,(*(int far *)((char far *)(wld_03_1add)+(130))),(*(int far *)((char far *)(wld_03_1add)+(132))));
         outprf(usrnum);
         return 0;
     }
     else if (sameas(margv[0],wld_03_1c86) && sameas(margv[2],wld_03_1c6f)) {
         if ((int)atol(margv[1]) > (unsigned)(*(int far *)((char far *)(wld_03_1add)+(0x82))) || (int)atol(margv[1]) < 0) {
-            prfmsg(1466);
+            prfmsg(BANK5);
             outprf(usrnum);
             return 0;
         }
-        prfmsg(1467);
+        prfmsg(BANK6);
         outprf(usrnum);
         (*(int far *)((char far *)(wld_03_1add)+(126))) = (*(int far *)((char far *)(wld_03_1add)+(126))) + (int)atol(margv[1]);
         (*(int far *)((char far *)(wld_03_1add)+(130))) = (*(int far *)((char far *)(wld_03_1add)+(130))) - (int)atol(margv[1]);
@@ -1226,11 +1227,11 @@ int far _loadds wld_02_2e33()
     }
     else if (sameas(margv[0],wld_03_1c86) && sameas(margv[2],wld_03_1c74)) {
         if ((int)atol(margv[1]) > (unsigned)(*(int far *)((char far *)(wld_03_1add)+(0x84))) || (int)atol(margv[1]) < 0) {
-            prfmsg(1466);
+            prfmsg(BANK5);
             outprf(usrnum);
             return 0;
         }
-        prfmsg(1467);
+        prfmsg(BANK6);
         outprf(usrnum);
         (*(int far *)((char far *)(wld_03_1add)+(128))) = (*(int far *)((char far *)(wld_03_1add)+(128))) + (int)atol(margv[1]);
         (*(int far *)((char far *)(wld_03_1add)+(132))) = (*(int far *)((char far *)(wld_03_1add)+(132))) - (int)atol(margv[1]);

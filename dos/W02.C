@@ -26,6 +26,7 @@
 
 /* data segment 3: declared here, defined after the functions */
 #include "D03.H"
+#include "WLDMSG.H"
 
 /* ---- part01: types and declarations ---- */
 #pragma pack()
@@ -3403,23 +3404,23 @@ int far _loadds visit_by_an_altar(void)
         (*(strip_command_articles__p03 *)strip_command_articles)();
         (*(strip_command_prep_02_e60d_p03 *)strip_command_prepositions)();
         if ((*(is_interaction_verb__p03 *)is_interaction_verb)() && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_altar_1d5b__p03 *)&text_altar_1d5b)))))) {
-            prfmsg(1080);
+            prfmsg(ALTAR4);
             outprf(usrnum);
             return 0;
         }
         if (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_offer_1d61__p03 *)&text_offer_1d61))))) && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_stone_1d67__p03 *)&text_stone_1d67))))) && (*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x88))) == 1) {
             if ((*(find_inventory_item__p03 *)find_inventory_item)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), margv[1])) {
                 if ((*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x101))) == 4) {
-                    prfmsg(1085);
+                    prfmsg(SOLVED);
                     outprf(usrnum);
                     (*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x88)))++;
                     return 0;
                 }
-                prfmsg(1084);
+                prfmsg(WRNGALT);
                 outprf(usrnum);
                 return 0;
             }
-            prfmsg(1083);
+            prfmsg(NOSTONE);
             outprf(usrnum);
             return 0;
         }
@@ -3440,23 +3441,23 @@ int far _loadds visit_by_an_altar_4d02(void)
         (*(strip_command_articles__p03 *)strip_command_articles)();
         (*(strip_command_prep_02_e60d_p03 *)strip_command_prepositions)();
         if ((*(is_interaction_verb__p03 *)is_interaction_verb)() && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_altar_1d5b__p03 *)&text_altar_1d5b)))))) {
-            prfmsg(1081);
+            prfmsg(ALTAR5);
             outprf(usrnum);
             return 0;
         }
         if (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_offer_1d61__p03 *)&text_offer_1d61))))) && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_stone_1d67__p03 *)&text_stone_1d67))))) && (*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x88))) == 1) {
             if ((*(find_inventory_item__p03 *)find_inventory_item)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), margv[1])) {
                 if ((*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x101))) == 1) {
-                    prfmsg(1085);
+                    prfmsg(SOLVED);
                     outprf(usrnum);
                     (*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x88)))++;
                     return 0;
                 }
-                prfmsg(1084);
+                prfmsg(WRNGALT);
                 outprf(usrnum);
                 return 0;
             }
-            prfmsg(1083);
+            prfmsg(NOSTONE);
             outprf(usrnum);
             return 0;
         }
@@ -3477,23 +3478,23 @@ int far _loadds visit_by_an_altar_4e1a(void)
         (*(strip_command_articles__p03 *)strip_command_articles)();
         (*(strip_command_prep_02_e60d_p03 *)strip_command_prepositions)();
         if ((*(is_interaction_verb__p03 *)is_interaction_verb)() && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_altar_1d5b__p03 *)&text_altar_1d5b)))))) {
-            prfmsg(1082);
+            prfmsg(ALTAR6);
             outprf(usrnum);
             return 0;
         }
         if (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_offer_1d61__p03 *)&text_offer_1d61))))) && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_stone_1d67__p03 *)&text_stone_1d67))))) && (*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x88))) == 1) {
             if ((*(find_inventory_item__p03 *)find_inventory_item)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), margv[1])) {
                 if ((*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x101))) == 6) {
-                    prfmsg(1085);
+                    prfmsg(SOLVED);
                     outprf(usrnum);
                     (*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x88)))++;
                     return 0;
                 }
-                prfmsg(1084);
+                prfmsg(WRNGALT);
                 outprf(usrnum);
                 return 0;
             }
-            prfmsg(1083);
+            prfmsg(NOSTONE);
             outprf(usrnum);
             return 0;
         }
@@ -3513,8 +3514,8 @@ int far _loadds visit_in_park(void)
     (*(strip_command_articles__p03 *)strip_command_articles)();
     (*(strip_command_prep_02_e60d_p03 *)strip_command_prepositions)();
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_enter_1d6d__p03 *)&text_enter_1d6d))))) && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_well_1d73__p03 *)&text_well_1d73)))))) {
-        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1364));
-        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_6e70__p03 *)((char far *)&rooms_in_forest_c1fe + 28272))), getmsg(1372));
+        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(ENTWELL));
+        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_6e70__p03 *)((char far *)&rooms_in_forest_c1fe + 28272))), getmsg(CAMEDWN));
         return 0;
     }
     return 1;
@@ -3539,18 +3540,18 @@ int far _loadds visit_in_the_casino(void)
             first = (*(roll_dice__p03 *)roll_dice)(9,1);
             second = (*(roll_dice__p03 *)roll_dice)(9,1);
             third = (*(roll_dice__p03 *)roll_dice)(9,1);
-            prfmsg(927, first, second, third); outprf(usrnum);
+            prfmsg(SLOTS, first, second, third); outprf(usrnum);
             if (first == second && second == third) prize = 40;
             else if (second == third || first == second) prize = 10;
             else {
-                won = 0; (*(spend_player_money__p03 *)spend_player_money)(5L); prfmsg(928);
+                won = 0; (*(spend_player_money__p03 *)spend_player_money)(5L); prfmsg(LSTGLD);
             }
             if (won == 1) {
-                prfmsg(929, prize); (*(award_player_money__p03 *)award_player_money)((long)prize);
+                prfmsg(WONGLD, prize); (*(award_player_money__p03 *)award_player_money)((long)prize);
             }
             outprf(usrnum); return 0;
         }
-        prfmsg(1473); outprf(usrnum); return 0;
+        prfmsg(NOGOLD); outprf(usrnum); return 0;
     }
     return 1;
 }
@@ -3568,12 +3569,12 @@ int far _loadds visit_in_corridor(void)
     (*(strip_command_prep_02_e60d_p03 *)strip_command_prepositions)();
     if (margc == 2) {
         if ((*(is_interaction_verb__p03 *)is_interaction_verb)() && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_door_1d83__p03 *)&text_door_1d83)))))) {
-            prfmsg(1068); outprf(usrnum); return 0;
+            prfmsg(RIDDLE); outprf(usrnum); return 0;
         }
         if (sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_trees_1d88__p03 *)&text_trees_1d88))))) || sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_tree_1d8e__p03 *)&text_tree_1d8e)))))) {
-            prfmsg(1069); outprf(usrnum);
-            (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1374));
-            (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_8898__p03 *)((char far *)&rooms_in_forest_c1fe + 34968))), getmsg(1373));
+            prfmsg(UFIND); outprf(usrnum);
+            (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(TELPRT1));
+            (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_8898__p03 *)((char far *)&rooms_in_forest_c1fe + 34968))), getmsg(TELPRT));
             return 0;
         }
     }
@@ -3595,7 +3596,7 @@ int far _loadds visit_at_dead_end(void)
         if (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_get_1d93__p03 *)&text_get_1d93))))) ||
             (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_take_1d97__p03 *)&text_take_1d97))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_broadsword_1d9c__p03 *)&text_broadsword_1d9c))))))) {
         }
-        prfmsg(1634); outprf(usrnum); return 0;
+        prfmsg(DISTURB); outprf(usrnum); return 0;
     }
     return 1;
 }
@@ -3614,13 +3615,13 @@ int far _loadds visit_on_ship(void)
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_buy_1c33__p03 *)&text_buy_1c33))))) && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_ticket_1da7__p03 *)&text_ticket_1da7)))))) {
         if ((*(can_afford_price__p03 *)can_afford_price)(20L)) {
             (*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x7e))) = (*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x7e))) - 20;
-            if ((*(roll_dice__p03 *)roll_dice)(2,1) == 1) prfmsg(1635);
-            else prfmsg(1636);
-            prfmsg(1638); outprf(usrnum);
+            if ((*(roll_dice__p03 *)roll_dice)(2,1) == 1) prfmsg(BUYTCKT1);
+            else prfmsg(BUYTCKT2);
+            prfmsg(HITENTR); outprf(usrnum);
             usrptr_t2->state = 14;
             return 0;
         }
-        prfmsg(1637); outprf(usrnum); return 0;
+        prfmsg(SHIP1); outprf(usrnum); return 0;
     }
     return 1;
 }
@@ -3635,15 +3636,15 @@ int far _loadds visit_on_ship(void)
 int far _loadds visit_by_small_altar(void)
 {
     if (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_pray_1dae__p03 *)&text_pray_1dae)))))) {
-        prfmsg(1640, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)();
+        prfmsg(ISPRAY, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)();
         if (sameto((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0xda, ((char far *)((void _seg *)_DS + (void near *)((*(text_no_go_1bb4__p03 *)&text_no_go_1bb4)))))) return 1;
-        prfmsg(1639, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0xda); outprf(usrnum);
-        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1374));
-        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_8192__p03 *)((char far *)&rooms_in_forest_c1fe + 33170))), getmsg(1220));
+        prfmsg(RINGPRAY, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0xda); outprf(usrnum);
+        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(TELPRT1));
+        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_8192__p03 *)((char far *)&rooms_in_forest_c1fe + 33170))), getmsg(ENTR2));
         return 0;
     }
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_look_1db3__p03 *)&text_look_1db3))))) && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_altar_1d5b__p03 *)&text_altar_1d5b)))))) {
-        prfmsg(1641); outprf(usrnum); return 0;
+        prfmsg(RINGALT); outprf(usrnum); return 0;
     }
     return 1;
 }
@@ -3658,10 +3659,10 @@ int far _loadds visit_by_small_altar(void)
 int far _loadds visit_by_portcullis(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_pull_1db8__p03 *)&text_pull_1db8))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_lever_1dbd__p03 *)&text_lever_1dbd)))))) {
-        prfmsg(1384);
+        prfmsg(PORTOPN);
         outprf(usrnum);
-        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1377));
-        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_ad2a__p03 *)((char far *)&rooms_in_forest_c1fe + 44330))), getmsg(1378));
+        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(PORTC1));
+        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_ad2a__p03 *)((char far *)&rooms_in_forest_c1fe + 44330))), getmsg(PORTC2));
         return 0;
     }
     return 1;
@@ -3677,10 +3678,10 @@ int far _loadds visit_by_portcullis(void)
 int far _loadds visit_in_courtyard(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_pull_1db8__p03 *)&text_pull_1db8))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_lever_1dbd__p03 *)&text_lever_1dbd)))))) {
-        prfmsg(1384);
+        prfmsg(PORTOPN);
         outprf(usrnum);
-        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1379));
-        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_acec__p03 *)((char far *)&rooms_in_forest_c1fe + 44268))), getmsg(1380));
+        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(PORTC3));
+        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_acec__p03 *)((char far *)&rooms_in_forest_c1fe + 44268))), getmsg(PORTC4));
         return 0;
     }
     return 1;
@@ -3699,14 +3700,14 @@ int far _loadds visit_in_octagonal_room(void)
     if (margc == 2) {
         if (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_go_1dc3__p03 *)&text_go_1dc3))))) ||
             (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_enter_1d6d__p03 *)&text_enter_1d6d))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_passage_1dc6__p03 *)&text_passage_1dc6))))))) {
-            prfmsg(1383); outprf(usrnum);
-            (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1381));
-            (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_b186__p03 *)((char far *)&rooms_in_forest_c1fe + 45446))), getmsg(1382));
+            prfmsg(ENTPASS); outprf(usrnum);
+            (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(PICTUR1));
+            (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_b186__p03 *)((char far *)&rooms_in_forest_c1fe + 45446))), getmsg(PICTUR2));
             return 0;
         }
         if ((*(is_interaction_verb__p03 *)is_interaction_verb)() && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_picture_1dce__p03 *)&text_picture_1dce)))))) {
-            prfmsg(1642); outprf(usrnum);
-            prfmsg(1643, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)();
+            prfmsg(SEEPICT); outprf(usrnum);
+            prfmsg(PICTEXMN, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)();
         }
     }
     return 1;
@@ -3726,19 +3727,19 @@ int far _loadds visit_on_rock_outcropping(void)
         if (sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_tusk_1de0__p03 *)&text_tusk_1de0)))))) {
             if (!(sameto(margv[2], ((char far *)((void _seg *)_DS + (void near *)((*(text_pedistol_1de5__p03 *)&text_pedistol_1de5))))) || sameto(margv[2], ((char far *)((void _seg *)_DS + (void near *)((*(text_altar_1d5b__p03 *)&text_altar_1d5b))))) || sameto(margv[2], ((char far *)((void _seg *)_DS + (void near *)((*(text_prongs_1dee__p03 *)&text_prongs_1dee))))))) return 1;
                 if ((*(find_inventory_item__p03 *)find_inventory_item)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), margv[1])) {
-                    prfmsg(1644); outprf(usrnum);
-                    prfmsg(1645, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)();
+                    prfmsg(OFFRTUSK); outprf(usrnum);
+                    prfmsg(OFFROTH, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)();
                     if (rooms_in_forest_c1fe.count < 1) {
-                        prfmsg(1646);
+                        prfmsg(DEMONENT);
                         (*(broadcast_location__p03 *)broadcast_location)((*(data_04_b27e__p03 *)((char far *)&rooms_in_forest_c1fe + 45694)));
                         rooms_in_forest_c1fe.chars[rooms_in_forest_c1fe.count++] = '/';
                         rooms_in_forest_c1fe.words[rooms_in_forest_c1fe.count-1] = (*(data_03_1451__p03 *)&wld_monster_catalog_end);
                     }
                     return 0;
                 }
-                prfmsg(1647); outprf(usrnum); return 0;
+                prfmsg(NOTUSK); outprf(usrnum); return 0;
         }
-        prfmsg(1648); outprf(usrnum); return 0;
+        prfmsg(OFFRWHAT); outprf(usrnum); return 0;
     }
     return 1;
 }
@@ -3757,17 +3758,17 @@ int far _loadds visit_in_strange_room(void)
         if (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_offer_1d61__p03 *)&text_offer_1d61))))) && sameas(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_scroll_1df5__p03 *)&text_scroll_1df5)))))) {
             if ((*(find_inventory_item__p03 *)find_inventory_item)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), margv[1])) {
                 if ((*(long far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0xba))) & 0x8000L) {
-                    prfmsg(1649); outprf(usrnum);
-                    prfmsg(1650, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)();
+                    prfmsg(NHAPP); outprf(usrnum);
+                    prfmsg(NHAPP1, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)();
                     return 1;
                 }
                 (*(remove_location_item__p03 *)remove_location_item)((*(long far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x5e))), &(*(data_03_1a5f__p03 *)&wld_item_catalog_tail));
-                prfmsg(1059, (*(data_03_1a5f__p03 *)&wld_item_catalog_tail)); outprf(usrnum);
-                prfmsg(1061, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e, margv[1]); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)();
+                prfmsg(SCRLDRP, (*(data_03_1a5f__p03 *)&wld_item_catalog_tail)); outprf(usrnum);
+                prfmsg(SCRLDP1, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e, margv[1]); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)();
                 (*(long far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0xba))) |= 0x8000L;
                 return 0;
             }
-            prfmsg(1060); outprf(usrnum); return 0;
+            prfmsg(NOSCROLL); outprf(usrnum); return 0;
         }
     }
     return 1;
@@ -3787,16 +3788,16 @@ int far _loadds visit_by_fountain(void)
         if (sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_drink_1dfc__p03 *)&text_drink_1dfc))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_water_1e02__p03 *)&text_water_1e02)))))) {
             if ((*(roll_dice__p03 *)roll_dice)(10,1) < 7) {
                 (*(restore_player_health__p03 *)restore_player_health)(35);
-                prfmsg(1651); outprf(usrnum);
-                prfmsg(1653, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)(); return 0;
+                prfmsg(DRNKF1); outprf(usrnum);
+                prfmsg(DRNKF3, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)(); return 0;
             }
             (*(damage_current_player__p03 *)damage_current_player)(30);
-            prfmsg(1652); outprf(usrnum);
-            prfmsg(1653, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)(); return 0;
+            prfmsg(DRNKF2); outprf(usrnum);
+            prfmsg(DRNKF3, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)(); return 0;
         }
         if ((*(is_interaction_verb__p03 *)is_interaction_verb)() && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_fountain_1e08__p03 *)&text_fountain_1e08)))))) {
-            prfmsg(1654); outprf(usrnum);
-            prfmsg(1655, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)(); return 0;
+            prfmsg(LKFNT); outprf(usrnum);
+            prfmsg(LKFNT1, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)(); return 0;
         }
     }
     return 1;
@@ -3815,12 +3816,12 @@ int far _loadds visit_in_misty_forest(void)
         (*(strip_command_articles__p03 *)strip_command_articles)(); (*(strip_command_prep_02_e60d_p03 *)strip_command_prepositions)();
         if (sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_stone_1d67__p03 *)&text_stone_1d67))))) || sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_head_1e11__p03 *)&text_head_1e11)))))) {
             if ((*(int far *)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)) + (0x88))) > 12) {
-                prfmsg(1658); outprf(usrnum);
-                (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1374));
-                (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_b2fa__p03 *)((char far *)&rooms_in_forest_c1fe + 45818))), getmsg(1373));
+                prfmsg(STONE2); outprf(usrnum);
+                (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(TELPRT1));
+                (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_b2fa__p03 *)((char far *)&rooms_in_forest_c1fe + 45818))), getmsg(TELPRT));
                 return 0;
             }
-            prfmsg(1657); outprf(usrnum); return 0;
+            prfmsg(STONE1); outprf(usrnum); return 0;
         }
     }
     return 1;
@@ -3836,10 +3837,10 @@ int far _loadds visit_in_misty_forest(void)
 int far _loadds visit_in_tunnel(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_pull_1db8__p03 *)&text_pull_1db8))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_handle_1e16__p03 *)&text_handle_1e16)))))) {
-        prfmsg(1385);
+        prfmsg(WALL1);
         outprf(usrnum);
-        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1366));
-        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_b46e__p03 *)((char far *)&rooms_in_forest_c1fe + 46190))), getmsg(1358));
+        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(LSOUTH));
+        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_b46e__p03 *)((char far *)&rooms_in_forest_c1fe + 46190))), getmsg(ENORTH));
         return 0;
     }
     return 1;
@@ -3855,8 +3856,8 @@ int far _loadds visit_in_tunnel(void)
 int far _loadds visit_near_large_tree(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_climb_1e1d__p03 *)&text_climb_1e1d))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_tree_1d8e__p03 *)&text_tree_1d8e)))))) {
-        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1362));
-        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_c106__p03 *)((char far *)&rooms_in_forest_c1fe + 49414))), getmsg(1371));
+        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(WENTUP));
+        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_c106__p03 *)((char far *)&rooms_in_forest_c1fe + 49414))), getmsg(CAMEUP));
         return 0;
     }
     return 1;
@@ -3872,8 +3873,8 @@ int far _loadds visit_near_large_tree(void)
 int far _loadds visit_in_passageway(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_climb_1e1d__p03 *)&text_climb_1e1d))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_ladder_1e23__p03 *)&text_ladder_1e23)))))) {
-        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1362));
-        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_c144__p03 *)((char far *)&rooms_in_forest_c1fe + 49476))), getmsg(1371));
+        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(WENTUP));
+        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_c144__p03 *)((char far *)&rooms_in_forest_c1fe + 49476))), getmsg(CAMEUP));
         return 0;
     }
     return 1;
@@ -3891,11 +3892,11 @@ int far _loadds visit_in_mansion(void)
     if (margc > 1) {
         (*(strip_command_articles__p03 *)strip_command_articles)(); (*(strip_command_prep_02_e60d_p03 *)strip_command_prepositions)();
         if ((*(is_interaction_verb__p03 *)is_interaction_verb)() && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_torch_1e2a__p03 *)&text_torch_1e2a)))))) {
-            prfmsg(815); outprf(usrnum); return 0;
+            prfmsg(LTORCH); outprf(usrnum); return 0;
         }
         if (sameto(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_get_1d93__p03 *)&text_get_1d93))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_torch_1e2a__p03 *)&text_torch_1e2a)))))) {
-            prfmsg(817); outprf(usrnum);
-            prfmsg(816, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)(); return 0;
+            prfmsg(TTORCH); outprf(usrnum);
+            prfmsg(GETTOR, (*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p03 *)broadcast_current_location)(); return 0;
         }
     }
     return 1;
@@ -3911,10 +3912,10 @@ int far _loadds visit_in_mansion(void)
 int far _loadds visit_in_mansion_5f5c(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_pull_1db8__p03 *)&text_pull_1db8))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_chain_1e30__p03 *)&text_chain_1e30)))))) {
-        prfmsg(819);
+        prfmsg(PLCHN);
         outprf(usrnum);
-        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1367));
-        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_b810__p03 *)((char far *)&rooms_in_forest_c1fe + 47120))), getmsg(1359));
+        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(LEAST));
+        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_b810__p03 *)((char far *)&rooms_in_forest_c1fe + 47120))), getmsg(EWEST));
         return 0;
     }
     return 1;
@@ -3933,7 +3934,7 @@ int far _loadds visit_in_dark_room(void)
         (*(strip_command_articles__p03 *)strip_command_articles)();
         (*(strip_command_prep_02_e60d_p03 *)strip_command_prepositions)();
         if ((*(is_interaction_verb__p03 *)is_interaction_verb)() && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_table_1e36__p03 *)&text_table_1e36)))))) {
-            prfmsg(837);
+            prfmsg(LTBLE);
             outprf(usrnum);
             return 0;
         }
@@ -3951,10 +3952,10 @@ int far _loadds visit_in_dark_room(void)
 int far _loadds visit_on_porch(void)
 {
     if (margc == 2 && sameas(margv[0], ((char far *)((void _seg *)_DS + (void near *)((*(text_push_1e3c__p03 *)&text_push_1e3c))))) && sameto(margv[1], ((char far *)((void _seg *)_DS + (void near *)((*(text_stone_1d67__p03 *)&text_stone_1d67)))))) {
-        prfmsg(843);
+        prfmsg(PSTONE);
         outprf(usrnum);
-        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(1366));
-        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_c182__p03 *)((char far *)&rooms_in_forest_c1fe + 49538))), getmsg(1358));
+        (*(remove_player_from_02_d492_p03 *)remove_player_from_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), getmsg(LSOUTH));
+        (*(move_player_to_location__p03 *)move_player_to_location)((*(char far * near *)&(*(wld_current_player__p03 *)&wld_current_player)), ((void (far *)(void))(*(cb_04_c182__p03 *)((char far *)&rooms_in_forest_c1fe + 49538))), getmsg(ENORTH));
         return 0;
     }
     return 1;
@@ -3971,9 +3972,9 @@ int far _loadds visit_on_porch(void)
 int far _loadds visit_in_small_library(void)
 {
  if(margc==2 && sameas(margv[0],((char far *)((void _seg *)_DS + (void near *)((*(text_pull_1db8__p04 *)&text_pull_1db8))))) && sameto(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_book_1e41__p04 *)&text_book_1e41)))))) {
-  prfmsg(847); outprf(usrnum);
-  (*(remove_player_from_02_d492_p04 *)remove_player_from_location)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),getmsg(1367));
-  (*(move_player_to_location__p04 *)move_player_to_location)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),((void (far *)(void))(*(cb_04_be1e__p04 *)((char far *)&rooms_in_forest_c1fe + 48670))),getmsg(1359));
+  prfmsg(PBOOK); outprf(usrnum);
+  (*(remove_player_from_02_d492_p04 *)remove_player_from_location)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),getmsg(LEAST));
+  (*(move_player_to_location__p04 *)move_player_to_location)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),((void (far *)(void))(*(cb_04_be1e__p04 *)((char far *)&rooms_in_forest_c1fe + 48670))),getmsg(EWEST));
   return 0;
  }
  return 1;
@@ -3989,7 +3990,7 @@ int far _loadds visit_in_small_library(void)
 #pragma option -O1 -Z-
 int far _loadds command_save(void)
 {
- prfmsg(1656); outprf(usrnum);
+ prfmsg(OKSAVED); outprf(usrnum);
  return 0;
 }
 
@@ -4005,11 +4006,11 @@ int far _loadds command_forage(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==1) {
   if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
-   (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(15); prfmsg(981); outprf(usrnum);
-   prfmsg(982,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x1e);
+   (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(15); prfmsg(FINDFOO); outprf(usrnum);
+   prfmsg(FORAGE,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x1e);
    (*(remove_inventory_item__p04 *)remove_inventory_item)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),(*(string_03_17ad__p04 *)&wld_item_catalog_extension)); (*(broadcast_current_02_d09e_p04 *)broadcast_current_location)();
-  } else { prfmsg(980); outprf(usrnum); }
- } else { prfmsg(975); outprf(usrnum); }
+  } else { prfmsg(NODONOW); outprf(usrnum); }
+ } else { prfmsg(NOTABL); outprf(usrnum); }
  return 0;
 }
 
@@ -4028,8 +4029,8 @@ int far _loadds command_halastrom(void)
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(30); (*(resolve_weapon_attack__p04 *)resolve_weapon_attack)(15,((char far *)((void _seg *)_DS + (void near *)((*(text_wrath_1e46__p04 *)&text_wrath_1e46)))));
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4048,8 +4049,8 @@ int far _loadds command_raetem(void)
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(30); (*(resolve_weapon_attack__p04 *)resolve_weapon_attack)(15,((char far *)((void _seg *)_DS + (void near *)((*(text_fireball_1e52__p04 *)&text_fireball_1e52)))));
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4068,8 +4069,8 @@ int far _loadds command_kadasim(void)
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(30); (*(resolve_weapon_attack__p04 *)resolve_weapon_attack)(25,((char far *)((void _seg *)_DS + (void near *)((*(text_cone_of_cold_1e5b__p04 *)&text_cone_of_cold_1e5b)))));
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4088,8 +4089,8 @@ int far _loadds command_taverse(void)
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(30); (*(resolve_weapon_attack__p04 *)resolve_weapon_attack)(15,((char far *)((void _seg *)_DS + (void near *)((*(text_lightening_bolt_1e68__p04 *)&text_lightening_bolt_1e68)))));
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4108,8 +4109,8 @@ int far _loadds command_dienve(void)
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(30); cast_healing_spell(20+(*(roll_dice__p04 *)roll_dice)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->level,1));
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4128,8 +4129,8 @@ int far _loadds command_dothyel(void)
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(35); cast_healing_spell(30+(*(roll_dice__p04 *)roll_dice)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->level,1));
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4155,7 +4156,7 @@ int far _loadds cast_healing_spell(register int amount)
     ((unsigned far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)))[0x31]=(cap1+=0);
    } else (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->hp=sum;
   }
-  prfmsg(964); outprf(usrnum);
+  prfmsg(YERHEAL); outprf(usrnum);
  }
  if(margc==2) {
   if(((*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))=(*(find_visible_player__p04 *)find_visible_player)(margv[1]))!=0) {
@@ -4167,9 +4168,9 @@ int far _loadds cast_healing_spell(register int amount)
      ((unsigned far *)(*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player)))[0x31]=(cap2+=0);
     } else (*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))->hp=sum;
    }
-   prfmsg(965,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))+0x1e); outprf(usrnum);
-   prfmsg(966,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x1e); outprf((*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))->channel);
-  } else { prfmsg(1433,(*(capitalize_command_text__p04 *)capitalize_command_text)(margv[1])); outprf(usrnum); }
+   prfmsg(HEALED,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))+0x1e); outprf(usrnum);
+   prfmsg(HEALU,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x1e); outprf((*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))->channel);
+  } else { prfmsg(NOTHERE,(*(capitalize_command_text__p04 *)capitalize_command_text)(margv[1])); outprf(usrnum); }
  }
  return 0;
 }
@@ -4187,14 +4188,14 @@ int far _loadds command_besod(void)
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==3) {
   if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->level>=8) {
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
-    prfmsg(970); outprf(usrnum);
-    prfmsg(971,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x32); (*(broadcast_current_02_d09e_p04 *)broadcast_current_location)();
+    prfmsg(UGOINV1); outprf(usrnum);
+    prfmsg(GOINV1,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x32); (*(broadcast_current_02_d09e_p04 *)broadcast_current_location)();
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(60); (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->timer68=120; (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->flags|=4L;
     strcpy((char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x32,((char far *)((void _seg *)_DS + (void near *)((*(text_some_invisible_1e78__p04 *)&text_some_invisible_1e78)))));
     strcpy((char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x5a,((char far *)((void _seg *)_DS + (void near *)((*(text_its_1c63__p04 *)&text_its_1c63)))));
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4212,10 +4213,10 @@ int far _loadds command_uthvas(void)
   if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->level>=4) {
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(20); (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->timer6c=200; (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->flags|=0x200L;
-    prfmsg(969); outprf(usrnum);
+    prfmsg(NOCURSE); outprf(usrnum);
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4234,12 +4235,12 @@ int far _loadds command_nathrak(void)
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     if(((*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))=(*(find_online_player__p04 *)find_online_player)(margv[1]))!=0) {
      (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(20); rstrin();
-     prfmsg(963,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x1e,margv[2]); outprf((*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))->channel);
-     prfmsg(968,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))+0x1e); outprf(usrnum);
-    } else { prfmsg(967); outprf(usrnum); }
+     prfmsg(TELEPA1,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x1e,margv[2]); outprf((*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))->channel);
+     prfmsg(CONTACT,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_target_player_b__p04 *)&wld_target_player))+0x1e); outprf(usrnum);
+    } else { prfmsg(NOCONTA); outprf(usrnum); }
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4257,10 +4258,10 @@ int far _loadds command_wubwah(void)
   if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->level>=2) {
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(15); (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->timer6c=60; (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->flags|=0x20L;
-    prfmsg(955); outprf(usrnum);
+    prfmsg(PROFIRE); outprf(usrnum);
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4278,10 +4279,10 @@ int far _loadds command_septu(void)
   if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->level>=4) {
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(15); (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->timer6c=60; (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->flags|=0x40L;
-    prfmsg(956); outprf(usrnum);
+    prfmsg(PROICE); outprf(usrnum);
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4299,10 +4300,10 @@ int far _loadds command_thoram(void)
   if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->level>=3) {
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(15); (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->timer6c=60; (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->flags|=0x80000L;
-    prfmsg(957); outprf(usrnum);
+    prfmsg(THEFT1); outprf(usrnum);
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4320,14 +4321,14 @@ int far _loadds command_kasha(void)
   if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->level>=4) {
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(10);
-    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->location->flags&1) prfmsg(958);
-    else if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->location->flags&4) prfmsg(960);
-    else if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->location->flags&2) prfmsg(961);
-    else prfmsg(959);
+    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->location->flags&1) prfmsg(RMMGC);
+    else if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->location->flags&4) prfmsg(GMJC);
+    else if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->location->flags&2) prfmsg(EMJC);
+    else prfmsg(NMGCR);
     outprf(usrnum);
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4344,10 +4345,10 @@ int far _loadds command_panosal(void)
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->class101==3) {
   if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->level>=2) {
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
-    (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(30); (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->fieldf9=2; prfmsg(954); outprf(usrnum);
+    (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(30); (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->fieldf9=2; prfmsg(UPROT); outprf(usrnum);
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4363,12 +4364,12 @@ int far _loadds command_eat(void)
 {
  if(sameas(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_rati_1e90__p04 *)&text_rati_1e90))))) || sameas(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_iron_ration_1e97__p04 *)&text_iron_ration_1e97)))))) {
   if((*(find_inventory_item__p04 *)find_inventory_item)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),margv[1])) {
-   prfmsg(1445); outprf(usrnum);
-   prfmsg(1444,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x32); (*(broadcast_current_02_d09e_p04 *)broadcast_current_location)();
+   prfmsg(YUMMY); outprf(usrnum);
+   prfmsg(EAT,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x32); (*(broadcast_current_02_d09e_p04 *)broadcast_current_location)();
    if(sameas(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_rati_1e90__p04 *)&text_rati_1e90)))))) (*(restore_player_health__p04 *)restore_player_health)(10);
    if(sameas(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_iron_ration_1e97__p04 *)&text_iron_ration_1e97)))))) (*(restore_player_health__p04 *)restore_player_health)(100);
-  } else { prfmsg(1446); outprf(usrnum); }
- } else { prfmsg(1447); outprf(usrnum); }
+  } else { prfmsg(NORATION); outprf(usrnum); }
+ } else { prfmsg(EATWHAT); outprf(usrnum); }
  return 0;
 }
 
@@ -4384,12 +4385,12 @@ int far _loadds command_drink(void)
 {
  if(sameas(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_gold_potion_1ea3__p04 *)&text_gold_potion_1ea3)))))) {
   if((*(find_inventory_item__p04 *)find_inventory_item)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),margv[1])) {
-   prfmsg(1055); outprf(usrnum);
-   prfmsg(1056,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p04 *)broadcast_current_location)();
+   prfmsg(DRINKPOT); outprf(usrnum);
+   prfmsg(DRINKOTH,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x1e); (*(broadcast_current_02_d09e_p04 *)broadcast_current_location)();
    (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->stat72++; (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->stat74++; (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->stat76++;
    (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->stat78++; (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->stat7a++; (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->stat7c++;
-  } else { prfmsg(1057); outprf(usrnum); }
- } else { prfmsg(1058); outprf(usrnum); }
+  } else { prfmsg(NOPOTION); outprf(usrnum); }
+ } else { prfmsg(DRNKWHT); outprf(usrnum); }
  return 0;
 }
 
@@ -4407,10 +4408,10 @@ int far _loadds command_sotol(void)
   if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->level>=6) {
    if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0 && (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->timer6e<=0) {
     (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(30); (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->timer6e=60; (*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->flags|=2L;
-    prfmsg(962); outprf(usrnum);
+    prfmsg(UCINV); outprf(usrnum);
    } else (*(announce_player_ti_02_a9cd_p04 *)announce_player_tick_event)();
-  } else { prfmsg(935); outprf(usrnum); }
- } else { prfmsg(934); outprf(usrnum); }
+  } else { prfmsg(NHLEV); outprf(usrnum); }
+ } else { prfmsg(CNTCAST); outprf(usrnum); }
  return 0;
 }
 
@@ -4425,10 +4426,10 @@ int far _loadds command_sotol(void)
 int far _loadds command_rest(void)
 {
  if((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))->cooldown<=0) {
-  prfmsg(1514); outprf(usrnum);
-  prfmsg(1515,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x32); (*(broadcast_current_02_d09e_p04 *)broadcast_current_location)();
+  prfmsg(RESTED); outprf(usrnum);
+  prfmsg(RESTING,(char far *)(*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player))+0x32); (*(broadcast_current_02_d09e_p04 *)broadcast_current_location)();
   (*(restore_player_health__p04 *)restore_player_health)(5); (*(adjust_player_tick_health__p04 *)adjust_player_tick_health)(30);
- } else { prfmsg(1516); outprf(usrnum); }
+ } else { prfmsg(NOREST); outprf(usrnum); }
  return 0;
 }
 
@@ -4443,11 +4444,11 @@ int far _loadds command_rest(void)
 int far _loadds command_commit(void)
 {
  if(sameas(margv[1],((char far *)((void _seg *)_DS + (void near *)((*(text_suicide_1eaf__p04 *)&text_suicide_1eaf)))))) {
-  prfmsg(1436); outprf(usrnum);
-  (*(remove_player_from_02_d492_p04 *)remove_player_from_location)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),getmsg(1608));
-  (*(move_player_to_location__p04 *)move_player_to_location)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),((void (far *)(void))(*(cb_04_b430__p04 *)((char far *)&rooms_in_forest_c1fe + 46128))),getmsg(1223));
-  prfmsg(1638); outprf(usrnum); usrptr->substt=15;
- } else { prfmsg(1438); outprf(usrnum); }
+  prfmsg(SUICIDE); outprf(usrnum);
+  (*(remove_player_from_02_d492_p04 *)remove_player_from_location)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),getmsg(PDIED));
+  (*(move_player_to_location__p04 *)move_player_to_location)((*(p04_RECORD04 far * near *)&(*(wld_current_player_b__p04 *)&wld_current_player)),((void (far *)(void))(*(cb_04_b430__p04 *)((char far *)&rooms_in_forest_c1fe + 46128))),getmsg(ENTR7));
+  prfmsg(HITENTR); outprf(usrnum); usrptr->substt=15;
+ } else { prfmsg(COMMIT); outprf(usrnum); }
  return 0;
 }
 
@@ -4844,9 +4845,9 @@ int far _loadds command_hiss(void)
 #pragma option -k-
 int far _loadds command_frown(void)
 {
-    prfmsg(1273, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDFRN1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1274);
+    prfmsg(WLDFRN2);
     outprf(usrnum);
     return 0;
 }
@@ -4861,9 +4862,9 @@ int far _loadds command_frown(void)
 int far _loadds command_snarl(void)
 {
     if (margc == 1) {
-        prfmsg(1275, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+        prfmsg(WLDSNL1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
         (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-        prfmsg(1276);
+        prfmsg(WLDSNL2);
         outprf(usrnum);
     } else {
         (*(command_direction__p06 *)command_direction)();
@@ -4881,9 +4882,9 @@ int far _loadds command_snarl(void)
 int far _loadds command_pout(void)
 {
     if (margc == 1) {
-        prfmsg(1277, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+        prfmsg(WLDPOT1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
         (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-        prfmsg(1278);
+        prfmsg(WLDPOT2);
         outprf(usrnum);
     } else {
         (*(command_direction__p06 *)command_direction)();
@@ -4900,9 +4901,9 @@ int far _loadds command_pout(void)
 #pragma option -k-
 int far _loadds command_growl(void)
 {
-    prfmsg(1279, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDGRW1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1280);
+    prfmsg(WLDGRW2);
     outprf(usrnum);
     return 0;
 }
@@ -4916,9 +4917,9 @@ int far _loadds command_growl(void)
 #pragma option -k-
 int far _loadds command_grunt(void)
 {
-    prfmsg(1281, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDGRU1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1282);
+    prfmsg(WLDGRU2);
     outprf(usrnum);
     return 0;
 }
@@ -4932,9 +4933,9 @@ int far _loadds command_grunt(void)
 #pragma option -k-
 int far _loadds command_smile(void)
 {
-    prfmsg(1283, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDSML1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1284);
+    prfmsg(WLDSML2);
     outprf(usrnum);
     return 0;
 }
@@ -4948,9 +4949,9 @@ int far _loadds command_smile(void)
 #pragma option -k-
 int far _loadds command_grin(void)
 {
-    prfmsg(1285, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x5a);
+    prfmsg(WLDGRN1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x5a);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1286);
+    prfmsg(WLDGRN2);
     outprf(usrnum);
     return 0;
 }
@@ -4964,9 +4965,9 @@ int far _loadds command_grin(void)
 #pragma option -k-
 int far _loadds command_dance(void)
 {
-    prfmsg(1287, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDDAN1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1288);
+    prfmsg(WLDDAN2);
     outprf(usrnum);
     return 0;
 }
@@ -4980,9 +4981,9 @@ int far _loadds command_dance(void)
 #pragma option -k-
 int far _loadds command_sigh(void)
 {
-    prfmsg(1289, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDSIH1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1290);
+    prfmsg(WLDSIH2);
     outprf(usrnum);
     return 0;
 }
@@ -4996,9 +4997,9 @@ int far _loadds command_sigh(void)
 #pragma option -k-
 int far _loadds command_sing(void)
 {
-    prfmsg(1291, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDSIN1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1292);
+    prfmsg(WLDSIN2);
     outprf(usrnum);
     return 0;
 }
@@ -5012,9 +5013,9 @@ int far _loadds command_sing(void)
 #pragma option -k-
 int far _loadds command_sneeze(void)
 {
-    prfmsg(1293, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDSNZ1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1294);
+    prfmsg(WLDSNZ2);
     outprf(usrnum);
     return 0;
 }
@@ -5028,9 +5029,9 @@ int far _loadds command_sneeze(void)
 #pragma option -k-
 int far _loadds command_fuss(void)
 {
-    prfmsg(1295, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDWHM1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1296);
+    prfmsg(WLDWHM2);
     outprf(usrnum);
     return 0;
 }
@@ -5044,9 +5045,9 @@ int far _loadds command_fuss(void)
 #pragma option -k-
 int far _loadds command_smoke(void)
 {
-    prfmsg(1297, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x5a);
+    prfmsg(WLDSMO1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x5a);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1298);
+    prfmsg(WLDSMO2);
     outprf(usrnum);
     return 0;
 }
@@ -5060,9 +5061,9 @@ int far _loadds command_smoke(void)
 #pragma option -k-
 int far _loadds command_spit(void)
 {
-    prfmsg(1299, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDSPI1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1300);
+    prfmsg(WLDSPI2);
     outprf(usrnum);
     return 0;
 }
@@ -5076,9 +5077,9 @@ int far _loadds command_spit(void)
 #pragma option -k-
 int far _loadds command_snicker(void)
 {
-    prfmsg(1301, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x5a);
+    prfmsg(WLDSNK1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x5a);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1302);
+    prfmsg(WLDSNK2);
     outprf(usrnum);
     return 0;
 }
@@ -5092,9 +5093,9 @@ int far _loadds command_snicker(void)
 #pragma option -k-
 int far _loadds command_groan(void)
 {
-    prfmsg(1303, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDGON1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1304);
+    prfmsg(WLDGON2);
     outprf(usrnum);
     return 0;
 }
@@ -5109,9 +5110,9 @@ int far _loadds command_groan(void)
 int far _loadds command_moan(void)
 {
     if (margc == 1) {
-        prfmsg(1305, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+        prfmsg(WLDMON1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
         (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-        prfmsg(1306);
+        prfmsg(WLDMON2);
         outprf(usrnum);
     } else {
         (*(command_direction__p06 *)command_direction)();
@@ -5128,9 +5129,9 @@ int far _loadds command_moan(void)
 #pragma option -k-
 int far _loadds command_belch(void)
 {
-    prfmsg(1307, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDBUR1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1308);
+    prfmsg(WLDBUR2);
     outprf(usrnum);
     return 0;
 }
@@ -5144,9 +5145,9 @@ int far _loadds command_belch(void)
 #pragma option -k-
 int far _loadds command_fart(void)
 {
-    prfmsg(1309, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDFAR1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1310);
+    prfmsg(WLDFAR2);
     outprf(usrnum);
     return 0;
 }
@@ -5160,9 +5161,9 @@ int far _loadds command_fart(void)
 #pragma option -k-
 int far _loadds command_yawn(void)
 {
-    prfmsg(1311, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDYAW1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1312);
+    prfmsg(WLDYAW2);
     outprf(usrnum);
     return 0;
 }
@@ -5176,9 +5177,9 @@ int far _loadds command_yawn(void)
 #pragma option -k-
 int far _loadds command_redeyes(void)
 {
-    prfmsg(1313, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDRED1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1314);
+    prfmsg(WLDRED2);
     outprf(usrnum);
     return 0;
 }
@@ -5192,9 +5193,9 @@ int far _loadds command_redeyes(void)
 #pragma option -k-
 int far _loadds command_nod(void)
 {
-    prfmsg(1315, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
+    prfmsg(WLDNOD1, (*(char far * near *)&(*(wld_current_player__p06 *)&wld_current_player)) + 0x32);
     (*(broadcast_current_02_d09e_p06 *)broadcast_current_location)();
-    prfmsg(1316);
+    prfmsg(WLDNOD2);
     outprf(usrnum);
     return 0;
 }
@@ -5208,9 +5209,9 @@ int far _loadds command_nod(void)
 #pragma option -k-
 int far _loadds command_bet(void)
 {
-    prfmsg(1317, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDGAM1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1318);
+    prfmsg(WLDGAM2);
     outprf(usrnum);
     return 0;
 }
@@ -5224,9 +5225,9 @@ int far _loadds command_bet(void)
 #pragma option -k-
 int far _loadds command_buy(void)
 {
-    prfmsg(1319, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDTRD1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1320);
+    prfmsg(WLDTRD2);
     outprf(usrnum);
     return 0;
 }
@@ -5240,9 +5241,9 @@ int far _loadds command_buy(void)
 #pragma option -k-
 int far _loadds command_commune(void)
 {
-    prfmsg(1321, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDPRA1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1322);
+    prfmsg(WLDPRA2);
     outprf(usrnum);
     return 0;
 }
@@ -5256,9 +5257,9 @@ int far _loadds command_commune(void)
 #pragma option -k-
 int far _loadds command_act(void)
 {
-    prfmsg(1323, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDANY1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1324);
+    prfmsg(WLDANY2);
     outprf(usrnum);
     return 0;
 }
@@ -5272,9 +5273,9 @@ int far _loadds command_act(void)
 #pragma option -k-
 int far _loadds command_barf(void)
 {
-    prfmsg(1325, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDSIC1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1326);
+    prfmsg(WLDSIC2);
     outprf(usrnum);
     return 0;
 }
@@ -5288,9 +5289,9 @@ int far _loadds command_barf(void)
 #pragma option -k-
 int far _loadds command_stomp(void)
 {
-    prfmsg(1327, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDSTM1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1328);
+    prfmsg(WLDSTM2);
     outprf(usrnum);
     return 0;
 }
@@ -5305,9 +5306,9 @@ int far _loadds command_stomp(void)
 int far _loadds command_bawl(void)
 {
     if (margc == 1) {
-    prfmsg(1329, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDCRY1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1330);
+    prfmsg(WLDCRY2);
     outprf(usrnum);
     } else {
         (*(command_bellow__p07 *)command_bellow)();
@@ -5324,9 +5325,9 @@ int far _loadds command_bawl(void)
 #pragma option -k-
 int far _loadds command_cough(void)
 {
-    prfmsg(1331, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDCOU1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1332);
+    prfmsg(WLDCOU2);
     outprf(usrnum);
     return 0;
 }
@@ -5340,9 +5341,9 @@ int far _loadds command_cough(void)
 #pragma option -k-
 int far _loadds command_chuckle(void)
 {
-    prfmsg(1333, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
+    prfmsg(WLDCHU1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1334);
+    prfmsg(WLDCHU2);
     outprf(usrnum);
     return 0;
 }
@@ -5356,9 +5357,9 @@ int far _loadds command_chuckle(void)
 #pragma option -k-
 int far _loadds command_whistle(void)
 {
-    prfmsg(1335, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDWIS1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1336);
+    prfmsg(WLDWIS2);
     outprf(usrnum);
     return 0;
 }
@@ -5372,9 +5373,9 @@ int far _loadds command_whistle(void)
 #pragma option -k-
 int far _loadds command_hum(void)
 {
-    prfmsg(1337, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDHUM1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1338);
+    prfmsg(WLDHUM2);
     outprf(usrnum);
     return 0;
 }
@@ -5388,9 +5389,9 @@ int far _loadds command_hum(void)
 #pragma option -k-
 int far _loadds command_blink(void)
 {
-    prfmsg(1339, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
+    prfmsg(WLDBLK1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1340);
+    prfmsg(WLDBLK2);
     outprf(usrnum);
     return 0;
 }
@@ -5405,9 +5406,9 @@ int far _loadds command_blink(void)
 int far _loadds command_sniff(void)
 {
     if (margc == 1) {
-    prfmsg(1341, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDSNF1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1342);
+    prfmsg(WLDSNF2);
     outprf(usrnum);
     } else {
         (*(command_direction__p07 *)command_direction)();
@@ -5424,9 +5425,9 @@ int far _loadds command_sniff(void)
 #pragma option -k-
 int far _loadds command_snore(void)
 {
-    prfmsg(1343, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
+    prfmsg(WLDSNO1, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
-    prfmsg(1344);
+    prfmsg(WLDSNO2);
     outprf(usrnum);
     return 0;
 }
@@ -5440,11 +5441,11 @@ int far _loadds command_snore(void)
 #pragma option -k-
 int far _loadds command_list(void)
 {
-    if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x101)))==5) prfmsg(949);
-    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x101)))==3) prfmsg(950);
-    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x101)))==6) prfmsg(951);
-    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x101)))==1) prfmsg(952);
-    else prfmsg(953);
+    if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x101)))==5) prfmsg(CLRCSPL);
+    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x101)))==3) prfmsg(MAGSPL);
+    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x101)))==6) prfmsg(DRDSPL);
+    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x101)))==1) prfmsg(RNGSPL);
+    else prfmsg(NOSPELLS);
     outprf(usrnum);
     return 0;
 }
@@ -5458,105 +5459,105 @@ int far _loadds command_list(void)
 #pragma option -k-
 int far _loadds command_help(void)
 {
-    if (margc < 2) { prfmsg(25); outprf(usrnum); }
+    if (margc < 2) { prfmsg(HELP); outprf(usrnum); }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_attack_1eb7__p07 *)&text_attack_1eb7))))) {
-            prfmsg(26);
+            prfmsg(ATTHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_bank_1ebe__p07 *)&text_bank_1ebe))))) {
-            prfmsg(35);
+            prfmsg(BANKHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_casino_1ec3__p07 *)&text_casino_1ec3))))) {
-            prfmsg(46);
+            prfmsg(HLPCSNO);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_classes_1eca__p07 *)&text_classes_1eca))))) {
-            prfmsg(37);
+            prfmsg(CLASSHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_cleric_1ed2__p07 *)&text_cleric_1ed2))))) {
-            prfmsg(38);
+            prfmsg(CLRCHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_commands_1ed9__p07 *)&text_commands_1ed9))))) {
-            prfmsg(27);
+            prfmsg(CMDHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_death_1ee2__p07 *)&text_death_1ee2))))) {
-            prfmsg(34);
+            prfmsg(DEATHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_druid_1ee8__p07 *)&text_druid_1ee8))))) {
-            prfmsg(43);
+            prfmsg(DRDHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_gods_1eee__p07 *)&text_gods_1eee))))) {
-            prfmsg(31);
+            prfmsg(GODHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_history_1ef3__p07 *)&text_history_1ef3))))) {
-            prfmsg(22);
+            prfmsg(INTRO2);
             outprf(usrnum);
             usrptr->substt = 4;
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_info_1efb__p07 *)&text_info_1efb))))) {
-            prfmsg(28);
+            prfmsg(INFHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_jo_1d0e__p07 *)&text_jo_1d0e))))) {
-            prfmsg(45);
+            prfmsg(HLPJOIN);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_library_1f00__p07 *)&text_library_1f00))))) {
-            prfmsg(36);
+            prfmsg(LIBHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_list_1f08__p07 *)&text_list_1f08))))) {
-            prfmsg(48);
+            prfmsg(LSTHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_magician_1f0d__p07 *)&text_magician_1f0d))))) {
-            prfmsg(40);
+            prfmsg(MAGEHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_player_1f16__p07 *)&text_player_1f16))))) {
-            prfmsg(29);
+            prfmsg(PLYHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_ranger_1f1d__p07 *)&text_ranger_1f1d))))) {
-            prfmsg(42);
+            prfmsg(RNGHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_shops_1f24__p07 *)&text_shops_1f24))))) {
-            prfmsg(33);
+            prfmsg(HLPSHPS);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_spells_1f2a__p07 *)&text_spells_1f2a))))) {
-            prfmsg(30);
+            prfmsg(SPLHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_teleport_1f31__p07 *)&text_teleport_1f31))))) {
-            prfmsg(44);
+            prfmsg(TELEHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_thief_1f3a__p07 *)&text_thief_1f3a))))) {
-            prfmsg(39);
+            prfmsg(THFHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_training_1f40__p07 *)&text_training_1f40))))) {
-            prfmsg(47);
+            prfmsg(TRNHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_warrior_1f49__p07 *)&text_warrior_1f49))))) {
-            prfmsg(41);
+            prfmsg(WARHLP);
             outprf(usrnum);
         }
         else if (sameas(margv[1], ((char far *)MK_FP(_DS,(*(text_weapons_1f51__p07 *)&text_weapons_1f51))))) {
-            prfmsg(32);
+            prfmsg(WPNHLP);
             outprf(usrnum);
         }
-        else { prfmsg(25); outprf(usrnum); }
+        else { prfmsg(HELP); outprf(usrnum); }
     return 0;
 }
 
@@ -5570,7 +5571,7 @@ int far _loadds command_help(void)
 int far _loadds command_brief(void)
 {
     (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x56))) |= 1;
-    prfmsg(1345);
+    prfmsg(WLDBRF);
     outprf(usrnum);
     return 0;
 }
@@ -5585,7 +5586,7 @@ int far _loadds command_brief(void)
 int far _loadds command_full(void)
 {
     (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x56))) &= ~1;
-    prfmsg(1346);
+    prfmsg(WLDLON);
     outprf(usrnum);
     return 0;
 }
@@ -5599,7 +5600,7 @@ int far _loadds command_full(void)
 #pragma option -k-
 int far _loadds command_exp(void)
 {
-    prfmsg(1405, spr(((char far *)MK_FP(_DS,(*(text_empty_1f59__p07 *)&text_empty_1f59))), (*(long far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0xbe)))));
+    prfmsg(EXPER, spr(((char far *)MK_FP(_DS,(*(text_empty_1f59__p07 *)&text_empty_1f59))), (*(long far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0xbe)))));
     outprf(usrnum);
     return 0;
 }
@@ -5613,9 +5614,9 @@ int far _loadds command_exp(void)
 #pragma option -k-
 int far _loadds command_gold(void)
 {
-    prfmsg(1468, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x7e))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x80))));
+    prfmsg(GOLD1, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x7e))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x80))));
     outprf(usrnum);
-    prfmsg(1469, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
+    prfmsg(GOLD2, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
     return 0;
 }
@@ -5629,9 +5630,9 @@ int far _loadds command_gold(void)
 #pragma option -k-
 int far _loadds command_hits(void)
 {
-    prfmsg(1401, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x62))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x64))));
+    prfmsg(HITS, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x62))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x64))));
     outprf(usrnum);
-    prfmsg(1517, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
+    prfmsg(QMSIM226, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
     return 0;
 }
@@ -5645,22 +5646,22 @@ int far _loadds command_hits(void)
 #pragma option -k-
 int far _loadds command_statistics(void)
 {
-    prfmsg(1402, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xc2, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xcb, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xe8);
-    prfmsg(1404, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x72))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x74))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x76))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x78))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x7a))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x7c))));
-    prfmsg(1401, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x62))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x64))));
-    prfmsg(1405, spr(((char far *)MK_FP(_DS,(*(text_empty_1f59__p07 *)&text_empty_1f59))), (*(long far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0xbe)))));
-    prfmsg(1403, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xda);
-    prfmsg(1406, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x7e))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x80))));
-    prfmsg(1407, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x127);
-    prfmsg(1408, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x113);
-    if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))>0 && (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))<20) prfmsg(1409, ((char far *)MK_FP(_DS,(*(text_lawful_1f5d__p07 *)&text_lawful_1f5d))));
-    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))>19 && (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))<40) prfmsg(1409, ((char far *)MK_FP(_DS,(*(text_lawful_1f64__p07 *)&text_lawful_1f64))));
-    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))>39 && (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))<60) prfmsg(1409, ((char far *)MK_FP(_DS,(*(text_neutral_1f6b__p07 *)&text_neutral_1f6b))));
-    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))>59 && (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))<80) prfmsg(1409, ((char far *)MK_FP(_DS,(*(text_chaotic_neutral_1f73__p07 *)&text_chaotic_neutral_1f73))));
-    else prfmsg(1409, ((char far *)MK_FP(_DS,(*(text_chaotic_1f83__p07 *)&text_chaotic_1f83))));
-    prfmsg(1410, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x88))));
+    prfmsg(RACE, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xc2, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xcb, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xe8);
+    prfmsg(STATS, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x72))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x74))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x76))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x78))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x7a))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x7c))));
+    prfmsg(HITS, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x62))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x64))));
+    prfmsg(EXPER, spr(((char far *)MK_FP(_DS,(*(text_empty_1f59__p07 *)&text_empty_1f59))), (*(long far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0xbe)))));
+    prfmsg(GODS, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0xda);
+    prfmsg(GOLD, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x7e))), (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x80))));
+    prfmsg(ARMOR, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x127);
+    prfmsg(WEAPON, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x113);
+    if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))>0 && (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))<20) prfmsg(ALIGN, ((char far *)MK_FP(_DS,(*(text_lawful_1f5d__p07 *)&text_lawful_1f5d))));
+    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))>19 && (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))<40) prfmsg(ALIGN, ((char far *)MK_FP(_DS,(*(text_lawful_1f64__p07 *)&text_lawful_1f64))));
+    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))>39 && (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))<60) prfmsg(ALIGN, ((char far *)MK_FP(_DS,(*(text_neutral_1f6b__p07 *)&text_neutral_1f6b))));
+    else if ((*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))>59 && (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x86)))<80) prfmsg(ALIGN, ((char far *)MK_FP(_DS,(*(text_chaotic_neutral_1f73__p07 *)&text_chaotic_neutral_1f73))));
+    else prfmsg(ALIGN, ((char far *)MK_FP(_DS,(*(text_chaotic_1f83__p07 *)&text_chaotic_1f83))));
+    prfmsg(ULEVEL, (*(int far *)((*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+(0x88))));
     outprf(usrnum);
-    prfmsg(1517, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
+    prfmsg(QMSIM226, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x32, (*(unsigned char far * near *)&(*(wld_current_player__p07 *)&wld_current_player))+0x5a);
     (*(broadcast_current_02_d09e_p07 *)broadcast_current_location)();
     return 0;
 }
@@ -5680,18 +5681,18 @@ int far _loadds command_heavens(void)
     if((*(p08_current__p08 *)&wld_current_player)->at5e->at24==8 || (*(p08_current__p08 *)&wld_current_player)->at5e->at24==9 ||
        (*(p08_current__p08 *)&wld_current_player)->at5e->at24==10 || (*(p08_current__p08 *)&wld_current_player)->at5e->at24==11 ||
        (*(p08_current__p08 *)&wld_current_player)->at5e->at24==1) {
-        prfmsg(1422);outprf(usrnum);
+        prfmsg(CANTSEE);outprf(usrnum);
     } else {
-        prfmsg(1411);
+        prfmsg(LOOKHEAV);
         if(t.ti_hour>=4) {
-            if(t.ti_hour<6) prfmsg(1414);
-            else if(t.ti_hour<12) prfmsg(1416);
-            else if(t.ti_hour<16) prfmsg(1417);
-            else if(t.ti_hour<19) prfmsg(1418);
-            else if(t.ti_hour<22) prfmsg(1415);
-            else prfmsg(1413);
-        } else prfmsg(1413);
-        outprf(usrnum);prfmsg(1412,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+            if(t.ti_hour<6) prfmsg(MOON2);
+            else if(t.ti_hour<12) prfmsg(SUN1);
+            else if(t.ti_hour<16) prfmsg(SUN2);
+            else if(t.ti_hour<19) prfmsg(SUN3);
+            else if(t.ti_hour<22) prfmsg(MOON3);
+            else prfmsg(MOON1);
+        } else prfmsg(MOON1);
+        outprf(usrnum);prfmsg(HEAVENS,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     }
     return 0;
 }
@@ -5719,20 +5720,20 @@ int far _loadds command_ready(void)
             if(sameas(margv[1],(*(p08_table__p08 *)&wld_item_catalog)[i].at00)) {
                 found=1;
                 if((*(p08_current__p08 *)&wld_current_player)->at101==5 && (cmd->at12&4)) {
-                    prfmsg(1395);outprf(usrnum);
+                    prfmsg(STPCLR);outprf(usrnum);
                 } else if((*(p08_current__p08 *)&wld_current_player)->at101==3 && !(cmd->at12&8)) {
-                    prfmsg(1396);outprf(usrnum);
+                    prfmsg(STPMAG);outprf(usrnum);
                 } else if((*(p08_table__p08 *)&wld_item_catalog)[i].at16==1) {
                     strcpy((*(p08_current__p08 *)&wld_current_player)->at113,(*(p08_table__p08 *)&wld_item_catalog)[i].at00);
                     (*(p08_current__p08 *)&wld_current_player)->atf7=(*(p08_table__p08 *)&wld_item_catalog)[i].at14;
-                    prfmsg(1479);outprf(usrnum);
-                    prfmsg(1485,(*(p08_current__p08 *)&wld_current_player)->at1e,(*(p08_current__p08 *)&wld_current_player)->at5a,(*(p08_current__p08 *)&wld_current_player)->at113);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
-                } else {prfmsg(1480);outprf(usrnum);}
+                    prfmsg(ITMREADY);outprf(usrnum);
+                    prfmsg(JUSTRDY,(*(p08_current__p08 *)&wld_current_player)->at1e,(*(p08_current__p08 *)&wld_current_player)->at5a,(*(p08_current__p08 *)&wld_current_player)->at113);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+                } else {prfmsg(NOREADY);outprf(usrnum);}
             }
             i++;
         } while(i<48);
-        if(!found) {prfmsg(1481,margv[1]);outprf(usrnum);}
-    } else {prfmsg(1482);outprf(usrnum);}
+        if(!found) {prfmsg(NOCAR,margv[1]);outprf(usrnum);}
+    } else {prfmsg(YARIGHT);outprf(usrnum);}
     return 0;
 }
 
@@ -5747,12 +5748,12 @@ int far _loadds command_ready(void)
 int far _loadds command_disarm(void)
 {
     if (sameas((*(p08_current__p08 *)&wld_current_player)->at113, ((char far *)MK_FP(_DS,(*(text_hand_1b0b__p08 *)&text_hand_1b0b))))) {
-        prfmsg(1483); outprf(usrnum);
+        prfmsg(ALREADY); outprf(usrnum);
     } else {
         strcpy((*(p08_current__p08 *)&wld_current_player)->at113, ((char far *)MK_FP(_DS,(*(text_hand_1b0b__p08 *)&text_hand_1b0b))));
         (*(p08_current__p08 *)&wld_current_player)->atf7=0;
-        prfmsg(1484); outprf(usrnum);
-        prfmsg(1486,(*(p08_current__p08 *)&wld_current_player)->at1e,(*(p08_current__p08 *)&wld_current_player)->at5a,(*(p08_current__p08 *)&wld_current_player)->at113);
+        prfmsg(DISARM); outprf(usrnum);
+        prfmsg(DISARMED,(*(p08_current__p08 *)&wld_current_player)->at1e,(*(p08_current__p08 *)&wld_current_player)->at5a,(*(p08_current__p08 *)&wld_current_player)->at113);
         (*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     }
     return 0;
@@ -5781,20 +5782,20 @@ int far _loadds command_wear(void)
             if(sameas(margv[1],(*(p08_table__p08 *)&wld_item_catalog)[i].at00)) {
                 found=1;
                 if((*(p08_current__p08 *)&wld_current_player)->at101==3 && (*(p08_table__p08 *)&wld_item_catalog)[i].at16==2 && !sameto(margv[1],((char far *)MK_FP(_DS,(*(text_robes_1f8b__p08 *)&text_robes_1f8b))))) {
-                    prfmsg(1397);outprf(usrnum);
+                    prfmsg(MAGCNT);outprf(usrnum);
                 } else if((*(p08_current__p08 *)&wld_current_player)->at101==2 && !sameas((*(p08_table__p08 *)&wld_item_catalog)[i].at00,((char far *)MK_FP(_DS,(*(text_leathermail_1f91__p08 *)&text_leathermail_1f91)))) && (*(p08_table__p08 *)&wld_item_catalog)[i].at16==2) {
-                    prfmsg(1398);outprf(usrnum);
+                    prfmsg(THVCNT);outprf(usrnum);
                 } else if((*(p08_table__p08 *)&wld_item_catalog)[i].at16==2) {
                     strcpy((*(p08_current__p08 *)&wld_current_player)->at127,(*(p08_table__p08 *)&wld_item_catalog)[i].at00);
                     (*(p08_current__p08 *)&wld_current_player)->atf9=(*(p08_table__p08 *)&wld_item_catalog)[i].at14;
-                    prfmsg(1487);outprf(usrnum);
-                    prfmsg(1488,(*(p08_current__p08 *)&wld_current_player)->at1e,(*(p08_current__p08 *)&wld_current_player)->at5a);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
-                } else if((*(p08_table__p08 *)&wld_item_catalog)[i].at16==2) {prfmsg(1489);outprf(usrnum);}
+                    prfmsg(ARMRON);outprf(usrnum);
+                    prfmsg(JPARMR,(*(p08_current__p08 *)&wld_current_player)->at1e,(*(p08_current__p08 *)&wld_current_player)->at5a);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+                } else if((*(p08_table__p08 *)&wld_item_catalog)[i].at16==2) {prfmsg(NOWEAR);outprf(usrnum);}
             }
             i++;
         } while(i<48);
-        if(!found) {prfmsg(1481,margv[1]);outprf(usrnum);}
-    } else {prfmsg(1490);outprf(usrnum);}
+        if(!found) {prfmsg(NOCAR,margv[1]);outprf(usrnum);}
+    } else {prfmsg(NHAVE);outprf(usrnum);}
     return 0;
 }
 
@@ -5809,12 +5810,12 @@ int far _loadds command_wear(void)
 int far _loadds command_remove(void)
 {
     if (sameas((*(p08_current__p08 *)&wld_current_player)->at127,((char far *)MK_FP(_DS,(*(text_clothes_1b11__p08 *)&text_clothes_1b11))))) {
-        prfmsg(1491); outprf(usrnum);
+        prfmsg(NWEAR); outprf(usrnum);
     } else {
         strcpy((*(p08_current__p08 *)&wld_current_player)->at127,((char far *)MK_FP(_DS,(*(text_clothes_1b11__p08 *)&text_clothes_1b11))));
         (*(p08_current__p08 *)&wld_current_player)->atf9=0;
-        prfmsg(1492); outprf(usrnum);
-        prfmsg(1493,(*(p08_current__p08 *)&wld_current_player)->at1e,(*(p08_current__p08 *)&wld_current_player)->at5a);
+        prfmsg(REMOVE); outprf(usrnum);
+        prfmsg(JRMOVD,(*(p08_current__p08 *)&wld_current_player)->at1e,(*(p08_current__p08 *)&wld_current_player)->at5a);
         (*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     }
     return 0;
@@ -5843,13 +5844,13 @@ int far _loadds command_conjure(void)
             i=0;do {
                 if(sameto(margv[1],(*(p08_table__p08 *)&wld_item_catalog)[i].at00)) {
                     (*(remove_inventory_item__p08 *)remove_inventory_item)((*(p08_current__p08 *)&wld_current_player),(p08_P08_COMMAND far *)&(*(p08_table__p08 *)&wld_item_catalog)[i]);
-                    prfmsg(1565);outprf(usrnum);return 0;
+                    prfmsg(TAKEN);outprf(usrnum);return 0;
                 }
                 i++;
             }while(i<48);
-            prfmsg(1566);
-        } else prfmsg(1567);
-    } else prfmsg(1568);
+            prfmsg(COJ1);
+        } else prfmsg(COJ2);
+    } else prfmsg(COJ3);
     outprf(usrnum);return 0;
 }
 
@@ -5865,9 +5866,9 @@ void far _loadds command_destroy(void)
 {
     if((*(find_location_monster__p08 *)find_location_monster)((*(p08_current__p08 *)&wld_current_player)->at5e,margv[1])) {
         (*(find_and_remove_lo_02_e167_p08 *)find_and_remove_locati_02_e167)((*(p08_current__p08 *)&wld_current_player)->at5e,margv[1]);
-        prfmsg(1500);outprf(usrnum);
-        prfmsg(1502,(*(p08_current__p08 *)&wld_current_player)->at1e);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
-    } else {prfmsg(1501);outprf(usrnum);}
+        prfmsg(MNSTREM);outprf(usrnum);
+        prfmsg(ZOIKS,(*(p08_current__p08 *)&wld_current_player)->at1e);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+    } else {prfmsg(TMINH);outprf(usrnum);}
 }
 
 /*
@@ -5882,11 +5883,11 @@ int far _loadds command_make(void)
 {
     int value,valid;
     valid=1;value=(int)atol(margv[1]);
-    if(margc!=2) {prfmsg(1511);outprf(usrnum);valid=0;}
-    if(value<0 || value>51) {prfmsg(1512);outprf(usrnum);valid=0;}
-    if((*(p08_current__p08 *)&wld_current_player)->at5e->at38==6) {prfmsg(1513);outprf(usrnum);valid=0;}
+    if(margc!=2) {prfmsg(NOEDATA);outprf(usrnum);valid=0;}
+    if(value<0 || value>51) {prfmsg(MDNEX);outprf(usrnum);valid=0;}
+    if((*(p08_current__p08 *)&wld_current_player)->at5e->at38==6) {prfmsg(TOOMNY);outprf(usrnum);valid=0;}
     if(valid) {
-        prfmsg(1510);outprf(usrnum);
+        prfmsg(MNSTCR);outprf(usrnum);
         (*(remove_location_monster__p08 *)remove_location_monster)((*(p08_current__p08 *)&wld_current_player)->at5e,value,(*(p08_table34__p08 *)&wld_monster_catalog)[value].at0a);
     }
     return 0;
@@ -5903,8 +5904,8 @@ int far _loadds command_make(void)
 int far _loadds command_god(void)
 {
     (*(shift_command_left__p08 *)shift_command_left)();
-    prfmsg(1569); outprf(usrnum);
-    prfmsg(1003); prfmsg(1570, margv[1]);
+    prfmsg(GODSPK1); outprf(usrnum);
+    prfmsg(GODSPEAK); prfmsg(GODSPK2, margv[1]);
     (*(broadcast_online_players__p08 *)broadcast_online_players)(); return 0;
 }
 
@@ -5918,8 +5919,8 @@ int far _loadds command_god(void)
 #pragma option -Ob
 int far _loadds command_quake(void)
 {
-    prfmsg(1571); outprf(usrnum);
-    prfmsg(1028); (*(broadcast_online_players__p08 *)broadcast_online_players)(); return 0;
+    prfmsg(QUAKE); outprf(usrnum);
+    prfmsg(EARTHQ); (*(broadcast_online_players__p08 *)broadcast_online_players)(); return 0;
 }
 
 /*
@@ -5932,8 +5933,8 @@ int far _loadds command_quake(void)
 #pragma option -Ob
 int far _loadds command_broadcast(void)
 {
-    (*(shift_command_left__p08 *)shift_command_left)(); prfmsg(1572); outprf(usrnum);
-    prfmsg(1573, margv[1]); (*(broadcast_online_players__p08 *)broadcast_online_players)(); return 0;
+    (*(shift_command_left__p08 *)shift_command_left)(); prfmsg(BCAST1); outprf(usrnum);
+    prfmsg(BCAST2, margv[1]); (*(broadcast_online_players__p08 *)broadcast_online_players)(); return 0;
 }
 
 /*
@@ -5947,9 +5948,9 @@ int far _loadds command_broadcast(void)
 int far _loadds command_fairy(void)
 {
     if(((*(p08_other__p08 *)&wld_target_player)=(*(find_online_player__p08 *)find_online_player)(margv[1]))!=0) {
-        rstrin();prfmsg(1071,margv[2]);outprf(*(int far *)((char far *)(*(p08_other__p08 *)&wld_target_player)+0x54));
-        prfmsg(1574);
-    } else prfmsg(1575,(*(capitalize_command_text__p08 *)capitalize_command_text)(margv[1]));
+        rstrin();prfmsg(FAIRYMSG,margv[2]);outprf(*(int far *)((char far *)(*(p08_other__p08 *)&wld_target_player)+0x54));
+        prfmsg(FAIRY1);
+    } else prfmsg(FAIRY2,(*(capitalize_command_text__p08 *)capitalize_command_text)(margv[1]));
     outprf(usrnum);return 0;
 }
 
@@ -5965,9 +5966,9 @@ int far _loadds command_bless(void)
 {
     if(((*(p08_other__p08 *)&wld_target_player)=(*(find_online_player__p08 *)find_online_player)(margv[1]))!=0) {
         (*(p08_other__p08 *)&wld_target_player)->at64=(*(p08_other__p08 *)&wld_target_player)->at64+roll_dice(3,5);
-        prfmsg(939,(*(p08_other__p08 *)&wld_target_player)->at32);outprf(usrnum);
-        prfmsg(940);outprf(*(int far *)((char far *)(*(p08_other__p08 *)&wld_target_player)+0x54));
-    } else {prfmsg(941);outprf(usrnum);}
+        prfmsg(UBLESS,(*(p08_other__p08 *)&wld_target_player)->at32);outprf(usrnum);
+        prfmsg(BLSSGOD);outprf(*(int far *)((char far *)(*(p08_other__p08 *)&wld_target_player)+0x54));
+    } else {prfmsg(TUINH);outprf(usrnum);}
     return 0;
 }
 
@@ -5982,9 +5983,9 @@ int far _loadds command_bless(void)
 int far _loadds command_vision(void)
 {
     if(((*(p08_other__p08 *)&wld_target_player)=(*(find_online_player__p08 *)find_online_player)(margv[1]))!=0) {
-        rstrin();prfmsg(1070,margv[2]);outprf(*(int far *)((char far *)(*(p08_other__p08 *)&wld_target_player)+0x54));
-        prfmsg(1576);
-    } else prfmsg(1577,(*(capitalize_command_text__p08 *)capitalize_command_text)(margv[1]));
+        rstrin();prfmsg(VISOMSG,margv[2]);outprf(*(int far *)((char far *)(*(p08_other__p08 *)&wld_target_player)+0x54));
+        prfmsg(VISION1);
+    } else prfmsg(VISION2,(*(capitalize_command_text__p08 *)capitalize_command_text)(margv[1]));
     outprf(usrnum);return 0;
 }
 
@@ -6036,33 +6037,33 @@ int far _loadds handle_player_interaction(void)
        ((*(p08_other__p08 *)&wld_target_player)=(*(find_online_player__p08 *)find_online_player)(margv[1]))!=0) {
         if((*(p08_other__p08 *)&wld_target_player)->atba&0x40000L) {
             if((*(advance_command_ra_02_eb03_p08 *)advance_command_random_state)()&14) {
-                prfmsg(1026);outprf(usrnum);
-                prfmsg(1027,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();return 0;
+                prfmsg(NOSCRY);outprf(usrnum);
+                prfmsg(GOTONE,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();return 0;
             }
-            prfmsg(1065);outprf(usrnum);
-            (*(remove_player_from_02_d492_p08 *)remove_player_from_location)((*(p08_current__p08 *)&wld_current_player),getmsg(1578));
-            (*(move_player_to_location__p08 *)move_player_to_location)((*(p08_current__p08 *)&wld_current_player),&(*(p08_seg4_3032__p08 *)((char far *)&rooms_in_forest_c1fe + 12338)),getmsg(1579));return 0;
+            prfmsg(OHSHT);outprf(usrnum);
+            (*(remove_player_from_02_d492_p08 *)remove_player_from_location)((*(p08_current__p08 *)&wld_current_player),getmsg(ORBROU1));
+            (*(move_player_to_location__p08 *)move_player_to_location)((*(p08_current__p08 *)&wld_current_player),&(*(p08_seg4_3032__p08 *)((char far *)&rooms_in_forest_c1fe + 12338)),getmsg(ORBROU2));return 0;
         }
-        prfmsg(992,(*(p08_other__p08 *)&wld_target_player)->at1e);
+        prfmsg(ORBTHK,(*(p08_other__p08 *)&wld_target_player)->at1e);
         prfmsg(*(int far *)((char far *)(*(p08_other__p08 *)&wld_target_player)->at5e+4));
-        prfmsg(993);outprf(usrnum);
-        prfmsg(994);outprf(*(int far *)((char far *)(*(p08_other__p08 *)&wld_target_player)+0x54));
-        prfmsg(995,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_except_player__p08 *)broadcast_except_player)((*(p08_other__p08 *)&wld_target_player));return 0;
+        prfmsg(ORBFIN);outprf(usrnum);
+        prfmsg(SCRYING);outprf(*(int far *)((char far *)(*(p08_other__p08 *)&wld_target_player)+0x54));
+        prfmsg(SCRY,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_except_player__p08 *)broadcast_except_player)((*(p08_other__p08 *)&wld_target_player));return 0;
     }
     if(sameas(margv[0],((char far *)MK_FP(_DS,(*(text_rub_1fb7__p08 *)&text_rub_1fb7)))) && sameas(margv[1],((char far *)MK_FP(_DS,(*(text_orb_1fbb__p08 *)&text_orb_1fbb))))) {
-        prfmsg(996);(*(broadcast_location__p08 *)broadcast_location)(&(*(p08_seg4_064c__p08 *)((char far *)&rooms_in_forest_c1fe + 1612)));prfmsg(997);outprf(usrnum);
-        prfmsg(998,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();return 0;
+        prfmsg(ORBMSG);(*(broadcast_location__p08 *)broadcast_location)(&(*(p08_seg4_064c__p08 *)((char far *)&rooms_in_forest_c1fe + 1612)));prfmsg(USEORB);outprf(usrnum);
+        prfmsg(ORBOTH,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();return 0;
     }
     if(is_interaction_verb()) {
         (*(strip_command_articles__p08 *)strip_command_articles)();(*(strip_command_prep_02_e60d_p08 *)strip_command_prepositions)();
         if(sameas(margv[1],((char far *)MK_FP(_DS,(*(text_orb_1fbb__p08 *)&text_orb_1fbb))))) {
-            prfmsg(1067);outprf(usrnum);
-            prfmsg(1580,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();return 0;
+            prfmsg(LKORB);outprf(usrnum);
+            prfmsg(ORBROU3,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();return 0;
         }
     }
     if(margc>1 && (sameas(margv[1],((char far *)MK_FP(_DS,(*(text_orb_1fbb__p08 *)&text_orb_1fbb)))) || sameas(margv[2],((char far *)MK_FP(_DS,(*(text_orb_1fbb__p08 *)&text_orb_1fbb)))))) {
-        prfmsg(1581);outprf(usrnum);
-        prfmsg(1582,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();return 0;
+        prfmsg(ORBROU4);outprf(usrnum);
+        prfmsg(ORBROU5,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();return 0;
     }
     return 1;
 }
@@ -6080,10 +6081,10 @@ int far _loadds command_rub(void)
     p08_P08_COMMAND far *cmd;
     (*(strip_command_articles__p08 *)strip_command_articles)();
     if(margc<2) {
-        prfmsg(1518);outprf(usrnum);prfmsg(1519,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+        prfmsg(RUB1);outprf(usrnum);prfmsg(RUB2,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     } else if((cmd=(*(find_inventory_item__p08 *)find_inventory_item)((*(p08_current__p08 *)&wld_current_player),margv[1]))==0) {
-        prfmsg(1520,(*(format_indefinite_text__p08 *)format_indefinite_text)(margv[1]));outprf(usrnum);
-        prfmsg(1521,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+        prfmsg(RUB3,(*(format_indefinite_text__p08 *)format_indefinite_text)(margv[1]));outprf(usrnum);
+        prfmsg(RUB4,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     } else {
         (*(remove_inventory_item__p08 *)remove_inventory_item)((*(p08_current__p08 *)&wld_current_player),cmd);
         if(!(cmd->at12&0x20)) (*(command_charm__p08 *)command_charm)();else cmd->at06();
@@ -6104,12 +6105,12 @@ int far _loadds command_concentrate(void)
     p08_P08_COMMAND far *cmd;
     (*(strip_command_articles__p08 *)strip_command_articles)();(*(strip_command_prep_02_e60d_p08 *)strip_command_prepositions)();
     if(margc<2) {
-        prfmsg(1522,(*(capitalize_command_text__p08 *)capitalize_command_text)(margv[0]));outprf(usrnum);
-        prfmsg(1523,(*(p08_current__p08 *)&wld_current_player)->at32,margv[0]);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+        prfmsg(THNK1,(*(capitalize_command_text__p08 *)capitalize_command_text)(margv[0]));outprf(usrnum);
+        prfmsg(THNK2,(*(p08_current__p08 *)&wld_current_player)->at32,margv[0]);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     } else if((cmd=(*(select_target_player__p08 *)select_target_player)(margv[1]))==0) {
-        prfmsg(1524);outprf(usrnum);prfmsg(1525,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+        prfmsg(THNK3);outprf(usrnum);prfmsg(THNK4,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     } else if(!(cmd->at12&0x40)) {
-        prfmsg(1526,cmd->at00);outprf(usrnum);prfmsg(1527,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+        prfmsg(THNK5,cmd->at00);outprf(usrnum);prfmsg(THNK6,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     } else cmd->at0e();
     return 0;
 }
@@ -6127,13 +6128,13 @@ int far _loadds command_aim(void)
     p08_P08_COMMAND far *cmd;
     (*(strip_command_articles__p08 *)strip_command_articles)();(*(strip_command_prep_02_e60d_p08 *)strip_command_prepositions)();
     if(margc<2) {
-        prfmsg(1528,(*(capitalize_command_text__p08 *)capitalize_command_text)(margv[0]));outprf(usrnum);prfmsg(1529,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+        prfmsg(AIM1,(*(capitalize_command_text__p08 *)capitalize_command_text)(margv[0]));outprf(usrnum);prfmsg(AIM2,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     } else if((cmd=(*(select_target_player__p08 *)select_target_player)(margv[1]))==0) {
-        prfmsg(1530,(*(format_indefinite_text__p08 *)format_indefinite_text)(margv[1]));outprf(usrnum);
-        prfmsg(1531,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+        prfmsg(AIM3,(*(format_indefinite_text__p08 *)format_indefinite_text)(margv[1]));outprf(usrnum);
+        prfmsg(AIM4,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     } else if(!(cmd->at12&0x80)) {
-        prfmsg(1532);outprf(usrnum);
-        prfmsg(1533,(*(p08_current__p08 *)&wld_current_player)->at32,(*(p08_current__p08 *)&wld_current_player)->at5a,cmd->at00);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+        prfmsg(AIM5);outprf(usrnum);
+        prfmsg(AIM6,(*(p08_current__p08 *)&wld_current_player)->at32,(*(p08_current__p08 *)&wld_current_player)->at5a,cmd->at00);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     } else cmd->at0a();
     return 0;
 }
@@ -6149,11 +6150,11 @@ int far _loadds command_aim(void)
 int far _loadds visit_ruby_ring(void)
 {
     if((*(p08_current__p08 *)&wld_current_player)->at68>0) {
-        prfmsg(1534);outprf(usrnum);
-        prfmsg(1535,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+        prfmsg(RINV1);outprf(usrnum);
+        prfmsg(RINV2,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
     } else {
-        prfmsg(970);outprf(usrnum);
-        prfmsg(971,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+        prfmsg(UGOINV1);outprf(usrnum);
+        prfmsg(GOINV1,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
         (*(p08_current__p08 *)&wld_current_player)->at68=120;(*(p08_current__p08 *)&wld_current_player)->atba|=4L;
         strcpy((*(p08_current__p08 *)&wld_current_player)->at32,((char far *)MK_FP(_DS,(*(text_some_invisibl_03_1fbf_p08 *)&text_some_invisible_pr_03_1fbf))));
         strcpy((*(p08_current__p08 *)&wld_current_player)->at5a,((char far *)MK_FP(_DS,(*(text_its_1c63__p08 *)&text_its_1c63))));
@@ -6172,15 +6173,15 @@ int far _loadds visit_ruby_ring(void)
 int far _loadds command_hide(void)
 {
     if((*(p08_current__p08 *)&wld_current_player)->at101==2 || (*(p08_current__p08 *)&wld_current_player)->at101==6) {
-        if((*(p08_current__p08 *)&wld_current_player)->at68>0) {prfmsg(972);outprf(usrnum);}
+        if((*(p08_current__p08 *)&wld_current_player)->at68>0) {prfmsg(ALRDINV);outprf(usrnum);}
         else {
-            prfmsg(973);outprf(usrnum);
-            prfmsg(974,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
+            prfmsg(HDSDWS);outprf(usrnum);
+            prfmsg(SLPSDWS,(*(p08_current__p08 *)&wld_current_player)->at32);(*(broadcast_current_02_d09e_p08 *)broadcast_current_location)();
             (*(p08_current__p08 *)&wld_current_player)->at68=120;(*(p08_current__p08 *)&wld_current_player)->atba|=4L;
             strcpy((*(p08_current__p08 *)&wld_current_player)->at32,((char far *)MK_FP(_DS,(*(text_shadowy_prese_03_1fd7_p08 *)&text_shadowy_presence_1fd7))));
             strcpy((*(p08_current__p08 *)&wld_current_player)->at5a,((char far *)MK_FP(_DS,(*(text_its_1c63__p08 *)&text_its_1c63))));
         }
-    } else {prfmsg(975);outprf(usrnum);}
+    } else {prfmsg(NOTABL);outprf(usrnum);}
     return 0;
 }
 
@@ -6196,8 +6197,8 @@ int far _loadds command_unhide(void)
 {
     if ((*(p08_current__p08 *)&wld_current_player)->at68 > 0) {
         (*(p08_current__p08 *)&wld_current_player)->at68 = 1;
-        prfmsg(977);
-    } else prfmsg(976);
+        prfmsg(UNHID);
+    } else prfmsg(URNHID);
     outprf(usrnum); return 0;
 }
 
@@ -6210,8 +6211,8 @@ int far _loadds command_unhide(void)
 #pragma option -k-
 #pragma option -a-
 int far _loadds activate_amulet_first_effect(void) {
- if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(1536); outprf(usrnum); prfmsg(1537,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
- else { prfmsg(984); outprf(usrnum); prfmsg(985,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c=60; (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x80L; } return 0;
+ if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(LIG1); outprf(usrnum); prfmsg(LIG2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ else { prfmsg(UGTALP); outprf(usrnum); prfmsg(OGTALP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c=60; (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x80L; } return 0;
 }
 
 /*
@@ -6223,8 +6224,8 @@ int far _loadds activate_amulet_first_effect(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds command_uneektu(void) {
- if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value101==3) { prfmsg(1001); outprf(usrnum); prfmsg(1002,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
- else { prfmsg(934); outprf(usrnum); } return 0;
+ if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value101==3) { prfmsg(BALLS1); outprf(usrnum); prfmsg(BALLS2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ else { prfmsg(CNTCAST); outprf(usrnum); } return 0;
 }
 
 /*
@@ -6236,7 +6237,7 @@ int far _loadds command_uneektu(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds visit_golden_ring(void) {
- prfmsg(999); outprf(usrnum); prfmsg(1000,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); return 0;
+ prfmsg(COLRIN); outprf(usrnum); prfmsg(COLRINO,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); return 0;
 }
 
 /*
@@ -6248,9 +6249,9 @@ int far _loadds visit_golden_ring(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds visit_orb(void) {
- prfmsg(1004); outprf(usrnum);
- (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(1560));
- (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x516))),getmsg(1555));
+ prfmsg(ORBTLPT); outprf(usrnum);
+ (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(ORB1));
+ (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x516))),getmsg(ORB2));
  return 0;
 }
 
@@ -6263,8 +6264,8 @@ int far _loadds visit_orb(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds activate_amulet_second_effect(void) {
- if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(1538); outprf(usrnum); prfmsg(1539,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
- else { prfmsg(984); outprf(usrnum); prfmsg(985,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c=60; (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x40L; } return 0;
+ if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(ICE1); outprf(usrnum); prfmsg(ICE2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ else { prfmsg(UGTALP); outprf(usrnum); prfmsg(OGTALP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c=60; (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x40L; } return 0;
 }
 
 /*
@@ -6276,9 +6277,9 @@ int far _loadds activate_amulet_second_effect(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds visit_necklace(void) {
- prfmsg(1005); outprf(usrnum);
- (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(1561));
- (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x2e8))),getmsg(1556));
+ prfmsg(PRYTLPT); outprf(usrnum);
+ (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(NTEL1));
+ (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x2e8))),getmsg(NTEL2));
  return 0;
 }
 
@@ -6292,18 +6293,18 @@ int far _loadds visit_necklace(void) {
 #pragma option -a-
 #pragma option -Od -O1 -Z- -Oc -Og -Ob -2
 int far _loadds activate_wand_effect(void) {
- if(margc<3) { prfmsg(1540); outprf(usrnum); prfmsg(1541,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)))+(0x5a))); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ if(margc<3) { prfmsg(WAND1); outprf(usrnum); prfmsg(WAND2,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)))+(0x5a))); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else if(((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player))=(*(find_visible_player__p09 *)find_visible_player)(margv_t1[2]))!=0) {
-  prfmsg(1542,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)))+(0x5a))); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
+  prfmsg(WAND3,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)))+(0x5a))); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
   if((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player))->flags&0x20L) {
-   prfmsg(989,((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)))+(0x1e))); outprf(usrnum); prfmsg(991,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),(*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player))->name); (*(broadcast_except_player__p09 *)broadcast_except_player)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)));
-   prfmsg(990,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32)); outprf((*(int far *)((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)))+(0x54))));
+   prfmsg(FIRPRTC,((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)))+(0x1e))); outprf(usrnum); prfmsg(FPROTH,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),(*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player))->name); (*(broadcast_except_player__p09 *)broadcast_except_player)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)));
+   prfmsg(FPROOP,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32)); outprf((*(int far *)((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)))+(0x54))));
   } else {
-   prfmsg(986); outprf(usrnum); prfmsg(987,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),(char far *)&(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->a[0x5a],((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32)); outprf((*(int far *)((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)))+(0x54))));
-   prfmsg(988,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),(char far *)&(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->a[0x5a],((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),(*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player))->name); (*(broadcast_except_player__p09 *)broadcast_except_player)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)));
+   prfmsg(FIRWND); outprf(usrnum); prfmsg(FRWNDP,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),(char far *)&(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->a[0x5a],((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32)); outprf((*(int far *)((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)))+(0x54))));
+   prfmsg(FRWNDO,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),(char far *)&(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->a[0x5a],((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),(*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player))->name); (*(broadcast_except_player__p09 *)broadcast_except_player)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)));
    damage_target_player(10);
   }
- } else { prfmsg(1543); outprf(usrnum); prfmsg(1544,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)))+(0x5a))); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ } else { prfmsg(WAND4); outprf(usrnum); prfmsg(WAND5,((char far *)MK_FP(FP_SEG((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))),FP_OFF((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))))+0x32),((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)))+(0x5a))); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  return 0;
 }
 
@@ -6316,9 +6317,9 @@ int far _loadds activate_wand_effect(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds activate_locket_effect(void) {
- prfmsg(1020); outprf(usrnum);
- (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(1562));
- (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x2d4a))),getmsg(1557));
+ prfmsg(LCKTLPT); outprf(usrnum);
+ (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(LOCK1));
+ (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x2d4a))),getmsg(LOCK2));
  return 0;
 }
 
@@ -6331,9 +6332,9 @@ int far _loadds activate_locket_effect(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds visit_darken(void) {
- prfmsg(1029); outprf(usrnum);
- (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(1563));
- (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x21e8))),getmsg(1558));
+ prfmsg(TELESTF); outprf(usrnum);
+ (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(STAFF1));
+ (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x21e8))),getmsg(STAFF2));
  return 0;
 }
 
@@ -6346,8 +6347,8 @@ int far _loadds visit_darken(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds activate_medallion_effect(void) {
- if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(1545); outprf(usrnum); prfmsg(1546,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
- else { prfmsg(1017); outprf(usrnum); prfmsg(1018,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
+ if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(MEDAL1); outprf(usrnum); prfmsg(MEDAL2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ else { prfmsg(UGTMDP); outprf(usrnum); prfmsg(OGTMDP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c=90;
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x80L;
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x20L;
@@ -6363,8 +6364,8 @@ int far _loadds activate_medallion_effect(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds activate_darken_effect(void) {
- if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(1547); outprf(usrnum); prfmsg(1548,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
- else { prfmsg(1019); outprf(usrnum); prfmsg(1021,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
+ if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(THKSTF1); outprf(usrnum); prfmsg(THKSTF2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ else { prfmsg(UGTSTP); outprf(usrnum); prfmsg(OGTSTP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c=200;
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x80L;
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x20L;
@@ -6385,8 +6386,8 @@ int far _loadds activate_darken_effect(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds activate_pendant_effect(void) {
- if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(1549); outprf(usrnum); prfmsg(1550,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
- else { prfmsg(1022); outprf(usrnum); prfmsg(1023,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
+ if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(PEND1); outprf(usrnum); prfmsg(PEND2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ else { prfmsg(PENSEY); outprf(usrnum); prfmsg(PENSEO,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6e=120;
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x2L;
  } return 0;
@@ -6401,8 +6402,8 @@ int far _loadds activate_pendant_effect(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds visit_charm(void) {
- if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(1551); outprf(usrnum); prfmsg(1552,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
- else { prfmsg(1024); outprf(usrnum); prfmsg(1025,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
+ if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(CHARM1); outprf(usrnum); prfmsg(CHARM2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ else { prfmsg(UGTCHP); outprf(usrnum); prfmsg(OGTCHP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c=95;
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x40000L;
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x80000L;
@@ -6418,9 +6419,9 @@ int far _loadds visit_charm(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds visit_darkenrod(void) {
- prfmsg(1062); outprf(usrnum);
- (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(1564));
- (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x2fb6))),getmsg(1559));
+ prfmsg(TELEROD); outprf(usrnum);
+ (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),getmsg(RODRUB1));
+ (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player)),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x2fb6))),getmsg(RODRUB2));
  return 0;
 }
 
@@ -6433,8 +6434,8 @@ int far _loadds visit_darkenrod(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds activate_darkenrod_effect(void) {
- if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(1553); outprf(usrnum); prfmsg(1554,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
- else { prfmsg(1063); outprf(usrnum); prfmsg(1064,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
+ if((*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c>0) { prfmsg(THKROD1); outprf(usrnum); prfmsg(THKROD2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ else { prfmsg(UGTRDP); outprf(usrnum); prfmsg(OGTRDP,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->value6c=110;
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x40000L;
  (*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->flags|=0x100L;
@@ -6460,41 +6461,41 @@ void far _loadds advance_world_tick(void) {
   damage=roll_dice(41,1)+565;
   if(((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room]).kind==8 || ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room]).kind==9 || ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room]).kind==10 || ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room]).kind==11) {
    if(((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room])).count)<3) {
-    prfmsg(979); (*(broadcast_location__p09 *)broadcast_location)(&((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room])); i=roll_dice(9,1);
+    prfmsg(MNSTENT); (*(broadcast_location__p09 *)broadcast_location)(&((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room])); i=roll_dice(9,1);
     ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room]).monsters[((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room])).count)++]=i;
     ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room]).health[((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[room])).count)-1]=((*(p09_monsters__p09 *)&wld_monster_catalog_header)[i]).health;
    }
    if(((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[damage])).count)<3) {
-    prfmsg(979); (*(broadcast_location__p09 *)broadcast_location)(&((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[damage])); i=roll_dice(9,1);
+    prfmsg(MNSTENT); (*(broadcast_location__p09 *)broadcast_location)(&((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[damage])); i=roll_dice(9,1);
     ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[damage]).monsters[((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[damage])).count)++]=i;
     ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[damage]).health[((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[damage])).count)-1]=((*(p09_monsters__p09 *)&wld_monster_catalog_header)[i]).health;
    }
   }
  }
  if((*(int near *)&(*(wld_world_event_phase__p09 *)&wld_world_event_phase))<67) (*(int near *)&(*(wld_world_event_phase__p09 *)&wld_world_event_phase))++;
- else { (*(int near *)&(*(wld_world_event_phase__p09 *)&wld_world_event_phase))=0; prfmsg(1583); (*(broadcast_online_players__p09 *)broadcast_online_players)(); }
+ else { (*(int near *)&(*(wld_world_event_phase__p09 *)&wld_world_event_phase))=0; prfmsg(RNDMSG); (*(broadcast_online_players__p09 *)broadcast_online_players)(); }
  if((*(int near *)&(*(wld_world_tick_phase__p09 *)&wld_world_tick_phase))<15) (*(int near *)&(*(wld_world_tick_phase__p09 *)&wld_world_tick_phase))++;
  else {
   (*(int near *)&(*(wld_world_tick_phase__p09 *)&wld_world_tick_phase))=0;
   if(((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[564])).count)<1) {
    ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[564]).monsters[((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[564])).count)++]=34;
    ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[564]).health[((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[564])).count)-1]=240;
-   prfmsg(1584); (*(broadcast_location__p09 *)broadcast_location)(&((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[564]));
+   prfmsg(GLOBE); (*(broadcast_location__p09 *)broadcast_location)(&((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[564]));
   }
   if(((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[743])).count)<2) {
    i=roll_dice(14,1)+34;
    ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[743]).monsters[((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[743])).count)++]=i;
    ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[743]).health[((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[743])).count)-1]=((*(p09_monsters__p09 *)&wld_monster_catalog_header)[i]).health;
-   prfmsg(1659); (*(broadcast_location__p09 *)broadcast_location)(&((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[743]));
+   prfmsg(PORTA); (*(broadcast_location__p09 *)broadcast_location)(&((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[743]));
   }
   if(((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[773])).count)<1) {
    ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[773]).monsters[((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[773])).count)++]=50;
    ((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[773]).health[((((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[773])).count)-1]=((*(p09_monsters__p09 *)&wld_monster_catalog_header)[50]).health;
-   prfmsg(979); (*(broadcast_location__p09 *)broadcast_location)(&((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[773]));
+   prfmsg(MNSTENT); (*(broadcast_location__p09 *)broadcast_location)(&((*(p09_rooms__p09 *)&rooms_in_forest_c1fe)[773]));
   }
  }
  if((*(int near *)&(*(wld_world_tick_count__p09 *)&wld_world_tick_count))<100) (*(int near *)&(*(wld_world_tick_count__p09 *)&wld_world_tick_count))++;
- else { (*(int near *)&(*(wld_world_tick_count__p09 *)&wld_world_tick_count))=0; prfmsg(1585); (*(broadcast_location__p09 *)broadcast_location)((p09_P09_ROOM far *)((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x516)))); }
+ else { (*(int near *)&(*(wld_world_tick_count__p09 *)&wld_world_tick_count))=0; prfmsg(QMSPL103); (*(broadcast_location__p09 *)broadcast_location)((p09_P09_ROOM far *)((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x516)))); }
  for(room=0,(*(p09_current__p09 *)&wld_current_player)=*(p09_P09_RECORD far * near *)&(*(wld_online_players__p09 *)&wld_online_players);room<nterms;room++,(*(p09_WLD_RECORD_OPAQUE far * near *)&(*(wld_current_player_b__p09 *)&wld_current_player))++) {
   if((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x56)))&2) {
    if((*(p09_current__p09 *)&wld_current_player)->value66>0) (*(p09_current__p09 *)&wld_current_player)->value66-=10;
@@ -6503,30 +6504,30 @@ void far _loadds advance_world_tick(void) {
     if(((*(p09_monsters__p09 *)&wld_monster_catalog_header)[(**(p09_P09_ROOM far * far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x5e))).monsters[i]]).kind>2) {
      damage=roll_dice(5,1)+((*(p09_monsters__p09 *)&wld_monster_catalog_header)[(**(p09_P09_ROOM far * far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x5e))).monsters[i]]).damage+((*(p09_monsters__p09 *)&wld_monster_catalog_header)[(**(p09_P09_ROOM far * far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x5e))).monsters[i]]).level/2-(*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0xf9)));
      if(damage>0) {
-      prfmsg(1506,((*(p09_monsters__p09 *)&wld_monster_catalog_header)[(**(p09_P09_ROOM far * far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x5e))).monsters[i]]).name,((*(p09_monsters__p09 *)&wld_monster_catalog_header)[(**(p09_P09_ROOM far * far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x5e))).monsters[i]]).attack,damage); outprf((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x54))));
+      prfmsg(MSTRATTK,((*(p09_monsters__p09 *)&wld_monster_catalog_header)[(**(p09_P09_ROOM far * far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x5e))).monsters[i]]).name,((*(p09_monsters__p09 *)&wld_monster_catalog_header)[(**(p09_P09_ROOM far * far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x5e))).monsters[i]]).attack,damage); outprf((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x54))));
       if(((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x62)))-=damage)<=0) {
-       prfmsg(1435); outprf(usrnum); (*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x7e)))=(*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x80)))=0;
+       prfmsg(DIED); outprf(usrnum); (*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x7e)))=(*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x80)))=0;
        (*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x64)))=(*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x64)))-roll_dice(5,1);
        (*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x62)))=(*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x64)))/2;
-       (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_current__p09 *)&wld_current_player),getmsg(1608)); (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_current__p09 *)&wld_current_player),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x592))),getmsg(1607));
+       (*(remove_player_from_02_d492_p09 *)remove_player_from_location)((*(p09_current__p09 *)&wld_current_player),getmsg(PDIED)); (*(move_player_to_location__p09 *)move_player_to_location)((*(p09_current__p09 *)&wld_current_player),((char far *)((void _seg *)&(*(p09_segment4__p09 *)&rooms_in_forest_c1fe) + (void near *)(0x592))),getmsg(BORNAG));
       }
-     } else { prfmsg(1428,((*(p09_monsters__p09 *)&wld_monster_catalog_header)[(**(p09_P09_ROOM far * far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x5e))).monsters[i]]).name); outprf(usrnum); }
+     } else { prfmsg(MSTMISS,((*(p09_monsters__p09 *)&wld_monster_catalog_header)[(**(p09_P09_ROOM far * far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x5e))).monsters[i]]).name); outprf(usrnum); }
     }
    }
    if((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x68)))>0 && ((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x68)))-=10)<=0) {
-    if((*(p09_current__p09 *)&wld_current_player)->flags&0xc04L) { (*(p09_current__p09 *)&wld_current_player)->flags&=~0xc04L; prfmsg(936); } else prfmsg(937);
+    if((*(p09_current__p09 *)&wld_current_player)->flags&0xc04L) { (*(p09_current__p09 *)&wld_current_player)->flags&=~0xc04L; prfmsg(BVISP); } else prfmsg(BNODRG);
     outprf((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x54)))); strcpy((*(p09_current__p09 *)&wld_current_player)->name,((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x1e)));
     if((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x58)))==0x3d7) (*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x58)))=sameas(((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x5a)),(char far *)MK_FP(_DS,(*(text_his_1ba6__p09 *)&text_his_1ba6)))?7:8;
-    prfmsg(938,(*(p09_current__p09 *)&wld_current_player)->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
+    prfmsg(BVISO2,(*(p09_current__p09 *)&wld_current_player)->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
    }
    if((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x6a)))>0 && ((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x6a)))-=10)<=0) {
-    (*(p09_current__p09 *)&wld_current_player)->flags&=0x2018L; prfmsg(942); outprf((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x54)))); prfmsg(943,(*(p09_current__p09 *)&wld_current_player)->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
+    (*(p09_current__p09 *)&wld_current_player)->flags&=0x2018L; prfmsg(LOSCP); outprf((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x54)))); prfmsg(LOSCO,(*(p09_current__p09 *)&wld_current_player)->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
    }
    if((*(p09_current__p09 *)&wld_current_player)->value6c>0 && ((*(p09_current__p09 *)&wld_current_player)->value6c-=10)<=0) {
-    (*(p09_current__p09 *)&wld_current_player)->flags&=0xfff3fc1fL; prfmsg(944); outprf((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x54)))); prfmsg(945,(*(p09_current__p09 *)&wld_current_player)->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
+    (*(p09_current__p09 *)&wld_current_player)->flags&=0xfff3fc1fL; prfmsg(LOSPP); outprf((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x54)))); prfmsg(LOSPO,(*(p09_current__p09 *)&wld_current_player)->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
    }
    if((*(p09_current__p09 *)&wld_current_player)->value6e>0 && ((*(p09_current__p09 *)&wld_current_player)->value6e-=10)<=0) {
-    (*(p09_current__p09 *)&wld_current_player)->flags&=0xffffeffdL; prfmsg(946); outprf((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x54)))); prfmsg(947,(*(p09_current__p09 *)&wld_current_player)->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
+    (*(p09_current__p09 *)&wld_current_player)->flags&=0xffffeffdL; prfmsg(LOSPWP); outprf((*(int far *)((char far *)((*(p09_current__p09 *)&wld_current_player))+(0x54)))); prfmsg(LOSPWO,(*(p09_current__p09 *)&wld_current_player)->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)();
    }
   }
  }
@@ -6551,7 +6552,7 @@ void far _loadds adjust_player_tick_health(int value) { (*(p09_P09_RECORD far * 
 #pragma pack()
 #pragma option -k-
 #pragma option -a-
-void far _loadds announce_player_tick_event(void) { prfmsg(933,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(932); outprf(usrnum); }
+void far _loadds announce_player_tick_event(void) { prfmsg(NOCAST,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(NOPOWR); outprf(usrnum); }
 
 /*
  * Handle the direction command.
@@ -6562,9 +6563,9 @@ void far _loadds announce_player_tick_event(void) { prfmsg(933,(*(p09_P09_RECORD
 #pragma option -k-
 #pragma option -a-
 int far _loadds command_direction(void) {
- if(margc==1) { prfmsg(1104,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x497); }
- else if(pfnlvl>=2) { prfmsg(1105,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x498); }
- else { (*(shift_command_left__p09 *)shift_command_left)(); prfmsg(1347,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,margv_t1[0],margv_t1[1]); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(1106); (*(reset_location_vis_02_d26a_p09 *)reset_location_visit_search)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x499); }
+ if(margc==1) { prfmsg(UNSURE,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x497); }
+ else if(pfnlvl>=2) { prfmsg(SHADES,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x498); }
+ else { (*(shift_command_left__p09 *)shift_command_left)(); prfmsg(SAY1,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,margv_t1[0],margv_t1[1]); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(NEARBY); (*(reset_location_vis_02_d26a_p09 *)reset_location_visit_search)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x499); }
  return 0;
 }
 
@@ -6577,12 +6578,12 @@ int far _loadds command_direction(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds command_whisper(void) {
- if(margc<3) { prfmsg(1107,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(1348); outprf(usrnum); }
- else if(pfnlvl>=2) { prfmsg(1108,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x49a); }
+ if(margc<3) { prfmsg(LKSTRA,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(WHISPER); outprf(usrnum); }
+ else if(pfnlvl>=2) { prfmsg(BNASTY,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x49a); }
  else if(((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player))=(*(find_visible_player__p09 *)find_visible_player)(margv_t1[2]))!=0) {
-  (*(shift_command_right__p09 *)shift_command_right)(); prfmsg(1109,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,margv_t1[3]); outprf((*(int far *)((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)))+(0x54))));
-  prfmsg(1098,((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)))+(0x1e))); outprf(usrnum); prfmsg(1110,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,(*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player))->name); (*(broadcast_except_player__p09 *)broadcast_except_player)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)));
- } else { prfmsg(1111,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(1096,(*(capitalize_command_text__p09 *)capitalize_command_text)(margv_t1[2])); outprf(usrnum); }
+  (*(shift_command_right__p09 *)shift_command_right)(); prfmsg(WHIS2U,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,margv_t1[3]); outprf((*(int far *)((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)))+(0x54))));
+  prfmsg(HEARSU,((char far *)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)))+(0x1e))); outprf(usrnum); prfmsg(WHIS2S,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,(*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player))->name); (*(broadcast_except_player__p09 *)broadcast_except_player)((*(p09_P09_RECORD far * near *)&(*(wld_target_player__p09 *)&wld_target_player)));
+ } else { prfmsg(LKEXAS,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(SNOTHR,(*(capitalize_command_text__p09 *)capitalize_command_text)(margv_t1[2])); outprf(usrnum); }
  return 0;
 }
 
@@ -6596,10 +6597,10 @@ int far _loadds command_whisper(void) {
 #pragma option -a-
 int far _loadds command_bellow(void) {
  unsigned char far *p;
- if(margc==1) { prfmsg(1112,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,margv_t1[0]); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(1113,margv_t1[0]); (*(reset_location_vis_02_d26a_p09 *)reset_location_visit_search)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x49b); }
- else if(pfnlvl>=2) { prfmsg(1115,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x545); }
+ if(margc==1) { prfmsg(SINGLD,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,margv_t1[0]); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(SINGNR,margv_t1[0]); (*(reset_location_vis_02_d26a_p09 *)reset_location_visit_search)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x49b); }
+ else if(pfnlvl>=2) { prfmsg(BRUDEV,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x545); }
  else { (*(shift_command_left__p09 *)shift_command_left)(); for(p=(unsigned char far *)margv_t1[1];*p;p++) *p=toupper(*p);
-  prfmsg(1350,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,margv_t1[0],margv_t1[1]); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(1351,margv_t1[0],margv_t1[1]); (*(reset_location_vis_02_d26a_p09 *)reset_location_visit_search)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x49c);
+  prfmsg(YELL2,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name,margv_t1[0],margv_t1[1]); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); prfmsg(YELL3,margv_t1[0],margv_t1[1]); (*(reset_location_vis_02_d26a_p09 *)reset_location_visit_search)(); (*(send_catalog_message__p09 *)send_catalog_message)(0x49c);
  } return 0;
 }
 
@@ -6612,14 +6613,14 @@ int far _loadds command_bellow(void) {
 #pragma option -k-
 #pragma option -a-
 int far _loadds command_amble(void) {
- if(margc<2) { (*(send_catalog_message__p09 *)send_catalog_message)(0x49d); prfmsg(1116,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ if(margc<2) { (*(send_catalog_message__p09 *)send_catalog_message)(0x49d); prfmsg(DAYDRM,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  else if(sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_empty_1b5d__p09 *)&text_empty_1b5d)))) || sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_north_1fea__p09 *)&text_north_1fea))))) (*(command_empty_bea9__p09 *)command_empty_bea9)();
  else if(sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_empty_1b0f__p09 *)&text_empty_1b0f)))) || sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_south_1ff0__p09 *)&text_south_1ff0))))) (*(command_empty_bf89__p09 *)command_empty_bf89)();
  else if(sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_empty_1b41__p09 *)&text_empty_1b41)))) || sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_east_1ff6__p09 *)&text_east_1ff6))))) (*(command_empty_c069__p09 *)command_empty_c069)();
  else if(sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_empty_1b47__p09 *)&text_empty_1b47)))) || sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_west_1ffb__p09 *)&text_west_1ffb))))) (*(command_empty_c149__p09 *)command_empty_c149)();
  else if(sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_empty_1c31__p09 *)&text_empty_1c31)))) || sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_up_2000__p09 *)&text_up_2000))))) (*(command_empty_c229__p09 *)command_empty_c229)();
  else if(sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_empty_1bb9__p09 *)&text_empty_1bb9)))) || sameas(margv_t1[1],((char far *)MK_FP(_DS,(*(text_down_2003__p09 *)&text_down_2003))))) (*(command_empty__p09 *)command_empty)();
- else { (*(send_catalog_message__p09 *)send_catalog_message)(0x49e); prfmsg(1117,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
+ else { (*(send_catalog_message__p09 *)send_catalog_message)(0x49e); prfmsg(PONDPS,(*(p09_P09_RECORD far * near *)&(*(wld_current_player__p09 *)&wld_current_player))->name); (*(broadcast_current_02_d09e_p09 *)broadcast_current_location)(); }
  return 0;
 }
 
@@ -7602,16 +7603,16 @@ void far _loadds move_player_to_location(p11_R far *r,p11_L far *l,char far *s) 
  int i,j;
  r->next=l->head;l->head=r;r->location=l;
  prf((*(str_0x220c__p11 *)&text_has_just_220c),r->name,s);broadcast_location_mask(r,player_visibility_mask(r->mask));
- if(r->flags&1) { prfmsg(50); prfmsg(1586,r->location->name); }
- else { prfmsg(50);prfmsg(*(int far *)((char far *)r->location+4)); }
- prfmsg(52);display_location_exits();display_location_players(r);display_location_monsters(r);display_location_items(r);
+ if(r->flags&1) { prfmsg(COLOR1); prfmsg(YOUR,r->location->name); }
+ else { prfmsg(COLOR1);prfmsg(*(int far *)((char far *)r->location+4)); }
+ prfmsg(COLOROFF);display_location_exits();display_location_players(r);display_location_monsters(r);display_location_items(r);
  if(((*(current_record__p11 *)&wld_current_player)->location->kind!=1 || (*(current_record__p11 *)&wld_current_player)->location->kind!=2 || (*(current_record__p11 *)&wld_current_player)->location->kind!=21)
     && (*(current_record__p11 *)&wld_current_player)->location->skill_count>0 && (*(roll_dice__p11 *)roll_dice)(4,1)==1) {
   i=(*(roll_dice__p11 *)roll_dice)((*(current_record__p11 *)&wld_current_player)->location->skill_count,1)-1;
   if((*(skills__p11 *)&wld_monster_catalog_header)[(*(current_record__p11 *)&wld_current_player)->location->skills[i]].strength>2) {
    j=(*(roll_dice__p11 *)roll_dice)(5,1)+(*(skills__p11 *)&wld_monster_catalog_header)[(*(current_record__p11 *)&wld_current_player)->location->skills[i]].bonus+(*(skills__p11 *)&wld_monster_catalog_header)[(*(current_record__p11 *)&wld_current_player)->location->skills[i]].half/2-(*(current_record__p11 *)&wld_current_player)->defense;
-   if(j>0) {prfmsg(1506,(*(skills__p11 *)&wld_monster_catalog_header)[(*(current_record__p11 *)&wld_current_player)->location->skills[i]].name,(*(skills__p11 *)&wld_monster_catalog_header)[(*(current_record__p11 *)&wld_current_player)->location->skills[i]].desc,j);(*(damage_current_player__p11 *)damage_current_player)(j);}
-   else prfmsg(1428,(*(skills__p11 *)&wld_monster_catalog_header)[(*(current_record__p11 *)&wld_current_player)->location->skills[i]].name);
+   if(j>0) {prfmsg(MSTRATTK,(*(skills__p11 *)&wld_monster_catalog_header)[(*(current_record__p11 *)&wld_current_player)->location->skills[i]].name,(*(skills__p11 *)&wld_monster_catalog_header)[(*(current_record__p11 *)&wld_current_player)->location->skills[i]].desc,j);(*(damage_current_player__p11 *)damage_current_player)(j);}
+   else prfmsg(MSTMISS,(*(skills__p11 *)&wld_monster_catalog_header)[(*(current_record__p11 *)&wld_current_player)->location->skills[i]].name);
   }
  }
  if((*(current_record__p11 *)&wld_current_player)->location->skill_count>0 && (*(skills__p11 *)&wld_monster_catalog_header)[(*(current_record__p11 *)&wld_current_player)->location->skills[0]].special==1 && (*(roll_dice__p11 *)roll_dice)(3,1)==1)
@@ -7629,7 +7630,7 @@ void far _loadds move_player_to_location(p11_R far *r,p11_L far *l,char far *s) 
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
 void far _loadds display_location_exits(void) {
- prfmsg(1074);
+ prfmsg(EXITS);
  if((*(current_record__p11 *)&wld_current_player)->location->exits[0]!=255) prf((*(str_0x2221__p11 *)&text_empty_2221));
  if((*(current_record__p11 *)&wld_current_player)->location->exits[1]!=255) prf((*(str_0x2224__p11 *)&text_empty_2224));
  if((*(current_record__p11 *)&wld_current_player)->location->exits[2]!=255) prf((*(str_0x2227__p11 *)&text_empty_2227));
@@ -7657,11 +7658,11 @@ void far _loadds display_location_players(p11_R far *r) {
   p=r->location->items;
   n=r->location->count;
   switch(n) {
-  case 0: prfmsg(1587,text);break;
-  case 1: prfmsg(1588,get_item_name(p[0]),text);break;
-  case 2: prfmsg(1589,get_item_name(p[0]));prfmsg(1590,get_item_name(p[1]),text);break;
-  default: prfmsg(1591);for(i=0;i<n-1;i++) prfmsg(1592,get_item_name(p[i]));
-   prfmsg(1593,get_item_name(p[n-1]),text);break;
+  case 0: prfmsg(ITMLST1,text);break;
+  case 1: prfmsg(ITMLST2,get_item_name(p[0]),text);break;
+  case 2: prfmsg(ITMLST3,get_item_name(p[0]));prfmsg(ITMLST4,get_item_name(p[1]),text);break;
+  default: prfmsg(ITMLST5);for(i=0;i<n-1;i++) prfmsg(ITMLST6,get_item_name(p[i]));
+   prfmsg(ITMLST7,get_item_name(p[n-1]),text);break;
   }
  }
 }
@@ -7689,8 +7690,8 @@ char far * far _loadds get_item_name(int n) {
 #pragma option -Oe -Ol -Ob
 #pragma option -O-bel
 int far _loadds command_empty_da68(void) {
- prfmsg(1594);display_inventory((*(current_record__p11 *)&wld_current_player));outprf(usrnum);
- if((*(current_record__p11 *)&wld_current_player)->flags&2) { prfmsg(1595,(char far *)(*(current_record__p11 *)&wld_current_player)+0x32,(char far *)(*(current_record__p11 *)&wld_current_player)+0x5a);broadcast_location_mask((*(current_record__p11 *)&wld_current_player),16L); }
+ prfmsg(INVPRT1);display_inventory((*(current_record__p11 *)&wld_current_player));outprf(usrnum);
+ if((*(current_record__p11 *)&wld_current_player)->flags&2) { prfmsg(INVPRT2,(char far *)(*(current_record__p11 *)&wld_current_player)+0x32,(char far *)(*(current_record__p11 *)&wld_current_player)+0x5a);broadcast_location_mask((*(current_record__p11 *)&wld_current_player),16L); }
  return 0;
 }
 
@@ -7707,11 +7708,11 @@ void far _loadds display_inventory(p11_R far *r) {
  p11_L far * far *p; int n,last; int i;
  p=r->inventory;
  switch(n=r->count) {
- case 0:prfmsg(1596);break;
- case 1:prfmsg(1597,format_indefinite_item_name(p[0]));break;
- case 2:prfmsg(1598,format_indefinite_item_name(p[0]));prfmsg(1599,format_indefinite_item_name(p[1]));break;
- default:for(i=0;i<(last=n-1);i++) prfmsg(1600,format_indefinite_item_name(p[i]));
-  prfmsg(1601,format_indefinite_item_name(p[last]));break;
+ case 0:prfmsg(INVUTL1);break;
+ case 1:prfmsg(INVUTL2,format_indefinite_item_name(p[0]));break;
+ case 2:prfmsg(INVUTL3,format_indefinite_item_name(p[0]));prfmsg(INVUTL4,format_indefinite_item_name(p[1]));break;
+ default:for(i=0;i<(last=n-1);i++) prfmsg(INVUTL5,format_indefinite_item_name(p[i]));
+  prfmsg(INVUTL6,format_indefinite_item_name(p[last]));break;
  }
 }
 
@@ -7760,10 +7761,10 @@ void far _loadds display_location_items(p11_R far *r) {
  if(r->mask&16L) {
   (*(reset_player_iteration__p11 *)reset_player_iteration)(r);
   switch(n=count_visible_players(r)) {
-  case 1:prfmsg(1602,(*(next_visible_player__p11 *)next_visible_player)(r)+30);break;
-  case 2:prfmsg(1603,(*(next_visible_player__p11 *)next_visible_player)(r)+30,(*(next_visible_player__p11 *)next_visible_player)(r)+30);break;
-  default:prfmsg(1604);for(i=0;i<n-1;i++) prfmsg(1605,(*(next_visible_player__p11 *)next_visible_player)(r)+30);
-   prfmsg(1606,(*(next_visible_player__p11 *)next_visible_player)(r)+50);break;
+  case 1:prfmsg(SEEP1,(*(next_visible_player__p11 *)next_visible_player)(r)+30);break;
+  case 2:prfmsg(SEEP2,(*(next_visible_player__p11 *)next_visible_player)(r)+30,(*(next_visible_player__p11 *)next_visible_player)(r)+30);break;
+  default:prfmsg(SEEP3);for(i=0;i<n-1;i++) prfmsg(SEEP4,(*(next_visible_player__p11 *)next_visible_player)(r)+30);
+   prfmsg(SEEP5,(*(next_visible_player__p11 *)next_visible_player)(r)+50);break;
   case 0:;
   }
  }
@@ -7783,9 +7784,9 @@ void far _loadds display_location_monsters(p11_R far *r) {
  unsigned char far *p; int i,n;
  p=r->location->skills;n=r->location->skill_count;
  switch(n) {
- case 1:prfmsg(1496,get_monster_name(p[0]));break;
- default:prfmsg(1591);for(i=0;i<n-1;i++) prfmsg(1498,get_monster_name(p[i]));
-  prfmsg(1499,get_monster_name(p[n-1]));break;
+ case 1:prfmsg(MON1,get_monster_name(p[0]));break;
+ default:prfmsg(ITMLST5);for(i=0;i<n-1;i++) prfmsg(MON3,get_monster_name(p[i]));
+  prfmsg(MON4,get_monster_name(p[n-1]));break;
  case 0:;
  }
 }
@@ -8147,28 +8148,28 @@ p12_Command far * far _loadds lookup_command(char far *s,p12_Command far *table,
 void far _loadds dispatch_player_command(void) {
  p12_Command far *cmd; char far *p;
  if(margc==0) {
-  if(usrptr->flags&0x8000L) prf((*(str_0x2022__p12 *)&text_empty_2022)); else prfmsg(1095);
+  if(usrptr->flags&0x8000L) prf((*(str_0x2022__p12 *)&text_empty_2022)); else prfmsg(TYHELP);
   outprf(usrnum); return;
  }
  for(p=margv[0];*p;p++) *p=tolower((unsigned char)*p);
  if(!(*(p12_R far * near *)&(*(wld_current_player__p12 *)&wld_current_player))->location->check()) return;
  do {
  if((cmd=lookup_command(margv[0],(*(command_table__p12 *)&wld_command_dispatch_table),0x151))!=0) {
-  if(cmd->permission && !hasmkey(5)) { prfmsg(1094); howbuy(); outprf(usrnum); return; }
+  if(cmd->permission && !hasmkey(5)) { prfmsg(MUSTBL); howbuy(); outprf(usrnum); return; }
   if(cmd->permission==3 && !(usrptr->flags&0x40L)) {
-   prfmsg(1091); break;
+   prfmsg(HEYGIV); break;
   }
   cmd->run(); return;
  }
  switch(margc) {
-  case 1: prfmsg(1091); break;
-  case 2: prfmsg(1090,margv[0],margv[1]); break;
-  case 3: prfmsg(1089); break;
-  case 4: prfmsg(1088,margv[0],margv[1],margv[2],margv[3]); break;
-  default: prfmsg(1087); break;
+  case 1: prfmsg(HEYGIV); break;
+  case 2: prfmsg(WHYTHT,margv[0],margv[1]); break;
+  case 3: prfmsg(WHAGAB); break;
+  case 4: prfmsg(SEREXP,margv[0],margv[1],margv[2],margv[3]); break;
+  default: prfmsg(UHHUH); break;
  }
  } while(0);
- outprf(usrnum); prfmsg(1086,(*(p12_R far * near *)&(*(wld_current_player__p12 *)&wld_current_player))->name+0x14); broadcast_current_location();
+ outprf(usrnum); prfmsg(LOOKCN,(*(p12_R far * near *)&(*(wld_current_player__p12 *)&wld_current_player))->name+0x14); broadcast_current_location();
 }
 
 /*

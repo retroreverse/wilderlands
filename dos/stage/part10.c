@@ -1,3 +1,4 @@
+#include "../WLDMSG.H"
 
 /* WilderLands I, NE 2:af74..d0f9. Address-based analyst names.
  * All 22 routines are structured C. See build/part10/REPORT.md for
@@ -97,7 +98,7 @@ extern void far wld_02_d81c(void);
 int far _loadds wld_02_af74(void)
 {
     wld_02_e807(1183);
-    prfmsg(1118,w10_current->name);
+    prfmsg(ACRUDE,w10_current->name);
     wld_02_d09e();
     return 0;
 }
@@ -117,7 +118,7 @@ int far _loadds wld_02_afee(char far *a,char far *b,char far *c,char far *d,char
     wld_02_e505();
     wld_02_e60d();
     if (margc == 1) {
-        prfmsg(1097,wld_02_e7ae(margv[0]),wld_02_e7ae(margv[0]));
+        prfmsg(SWHOWT,wld_02_e7ae(margv[0]),wld_02_e7ae(margv[0]));
         outprf(usrnum);
         prf(a,w10_current->name);
         wld_02_d09e();
@@ -125,7 +126,7 @@ int far _loadds wld_02_afee(char far *a,char far *b,char far *c,char far *d,char
     }
     if ((item = wld_02_e0c1(w10_current->room,margv[1])) != 0) {
         wld_02_e271(w10_current->room,item);
-        prfmsg(1119,w10_current->name,margv[0],*item);
+        prfmsg(ATTSTS,w10_current->name,margv[0],*item);
         wld_02_d09e();
         prf(b,*item);
         outprf(usrnum);
@@ -133,7 +134,7 @@ int far _loadds wld_02_afee(char far *a,char far *b,char far *c,char far *d,char
     }
     if ((item = (char far * far *)wld_02_e01f(w10_current,margv[1])) != 0) {
         wld_02_e231(w10_current,item);
-        prfmsg(1120,w10_current->name,margv[0],w10_current->label,*item);
+        prfmsg(ATTSSS,w10_current->name,margv[0],w10_current->label,*item);
         wld_02_d09e();
         prf(c,*item);
         outprf(usrnum);
@@ -141,29 +142,29 @@ int far _loadds wld_02_afee(char far *a,char far *b,char far *c,char far *d,char
     }
     if ((w10_target = wld_02_e398(margv[1])) != 0) {
         if (sameas(margv[0],w10_s2149) || sameas(margv[0],w10_s214e)) {
-            prfmsg(1121,w10_current->name,margv[0]);
+            prfmsg(GIVUAS,w10_current->name,margv[0]);
             outprf(w10_target->user);
-            prfmsg(1122,w10_current->name,w10_target->name,margv[0]);
+            prfmsg(GIVSAS,w10_current->name,w10_target->name,margv[0]);
             wld_02_d16a(w10_target);
             wld_02_e807(1184);
             return 0;
         }
-        prfmsg(1123,w10_current->name,w10_current->label,margv[0]);
+        prfmsg(BESTSU,w10_current->name,w10_current->label,margv[0]);
         outprf(w10_target->user);
-        prfmsg(1124,w10_current->name,w10_current->label,margv[0],w10_target->name);
+        prfmsg(BESTSS,w10_current->name,w10_current->label,margv[0],w10_target->name);
         wld_02_d16a(w10_target);
         btuxmt(usrnum,d);
         return 0;
     }
     if ((margc >= 2 && sameas(margv[1],w10_s1e87)) || sameas(margv[1],w10_s2152) || sameas(margv[1],w10_s215c) || sameas(margv[1],w10_s2163) || sameas(margv[1],w10_s216c)) {
         wld_02_e807(1185);
-        prfmsg(1125,w10_current->name);
+        prfmsg(CLUTCH,w10_current->name);
         wld_02_d09e();
         return 0;
     }
     prf(e,w10_current->name);
     wld_02_d09e();
-    prfmsg(1096,wld_02_e7ae(margv[1]));
+    prfmsg(SNOTHR,wld_02_e7ae(margv[1]));
     outprf(usrnum);
     return 0;
 }
@@ -176,7 +177,7 @@ int far _loadds wld_02_b44a(void)
         wld_02_b4fe(margv[3],margv[1]);
     } else {
         wld_02_e807(1186);
-        prfmsg(1126,w10_current->name);
+        prfmsg(FUMBLE,w10_current->name);
         wld_02_d09e();
     }
     return 0;
@@ -194,12 +195,12 @@ int far _loadds wld_02_b4fe(char far *person,char far *thing)
             if (sameto(*item,w10_commands[i].name)) {
                 if (w10_commands[i].kind == 1) {
                     if (!sameto(*item,((char far *)w10_current)+275)) continue;
-                    prfmsg(1494);
+                    prfmsg(BDISA);
                     outprf(usrnum);
                     allowed = 0;
                 } else if (w10_commands[i].kind == 2) {
                     if (!sameto(*item,((char far *)w10_current)+295)) continue;
-                    prfmsg(1495);
+                    prfmsg(BREMOV);
                     outprf(usrnum);
                     allowed = 0;
                 }
@@ -208,16 +209,16 @@ int far _loadds wld_02_b4fe(char far *person,char far *thing)
     }
     if (!allowed) return 0;
     if ((w10_target = wld_02_e398(person)) == 0) {
-        prfmsg(1096,wld_02_e7ae(person));
+        prfmsg(SNOTHR,wld_02_e7ae(person));
         outprf(usrnum);
-        prfmsg(1127,w10_current->name);
+        prfmsg(SEETHN,w10_current->name);
         wld_02_d09e();
         return 0;
     }
     if ((item = (char far * far *)wld_02_e01f(w10_current,thing)) == 0) {
-        prfmsg(1099,wld_02_dc18(thing));
+        prfmsg(ARENTH,wld_02_dc18(thing));
         outprf(usrnum);
-        prfmsg(1128,w10_current->name);
+        prfmsg(LK4SOM,w10_current->name);
         wld_02_d09e();
         return 0;
     }
@@ -225,13 +226,13 @@ int far _loadds wld_02_b4fe(char far *person,char far *thing)
         if (w10_current->room->count >= 12) {
             wld_02_e231(w10_current,item);
             wld_02_e807(1187);
-            prfmsg(1129,w10_current->name);
+            prfmsg(WRSMYS,w10_current->name);
             wld_02_d09e();
             return 0;
         }
         if (wld_02_eb03() & 1) {
             wld_02_e271(w10_current->room,item);
-            prfmsg(1130,w10_current->name,w10_current->label,*item);
+            prfmsg(DROPSS,w10_current->name,w10_current->label,*item);
             wld_02_d09e();
             wld_02_e807(1188);
             return 0;
@@ -239,18 +240,18 @@ int far _loadds wld_02_b4fe(char far *person,char far *thing)
         other = (char far * far *)wld_02_e01f(w10_target,*w10_target->equipped);
         wld_02_e271(w10_current->room,other);
         wld_02_e231(w10_target,item);
-        prfmsg(1131,w10_current->name,wld_02_dc18(*item),*other);
+        prfmsg(GIVUDP,w10_current->name,wld_02_dc18(*item),*other);
         outprf(w10_target->user);
-        prfmsg(1132,w10_current->name,w10_target->name,wld_02_dc18(*item),w10_target->name,w10_target->label,*other);
+        prfmsg(GIVSDP,w10_current->name,w10_target->name,wld_02_dc18(*item),w10_target->name,w10_target->label,*other);
         wld_02_d16a(w10_target);
-        prfmsg(1103,w10_target->name,w10_target->label,*other);
+        prfmsg(UMADED,w10_target->name,w10_target->label,*other);
         outprf(usrnum);
         return 0;
     }
     wld_02_e231(w10_target,item);
-    prfmsg(1133,w10_current->name,wld_02_dc18(*item));
+    prfmsg(GIVEUS,w10_current->name,wld_02_dc18(*item));
     outprf(w10_target->user);
-    prfmsg(1134,w10_current->name,w10_target->name,wld_02_dc18(*item));
+    prfmsg(GIVESS,w10_current->name,w10_target->name,wld_02_dc18(*item));
     wld_02_d16a(w10_target);
     wld_02_e807(1189);
     return 0;
@@ -273,11 +274,11 @@ int far _loadds wld_02_b950(void)
             return 0;
         }
         wld_02_e807(1190);
-        prfmsg(1137,w10_current->name);
+        prfmsg(SFREAK,w10_current->name);
         wld_02_d09e();
         return 0;
     }
-    prfmsg(975);
+    prfmsg(NOTABL);
     outprf(usrnum);
     return 0;
 }
@@ -285,49 +286,49 @@ int far _loadds wld_02_ba86(char far *person,char far *thing)
 {
     char far * far *item;
     if ((w10_target = wld_02_e398(person)) == 0) {
-        prfmsg(1096,wld_02_e7ae(person));
+        prfmsg(SNOTHR,wld_02_e7ae(person));
         outprf(usrnum);
-        prfmsg(1138,w10_current->name);
+        prfmsg(SSEEIN,w10_current->name);
         wld_02_d09e();
         return 0;
     }
     if ((item = (char far * far *)wld_02_e01f(w10_target,thing)) == 0) {
-        prfmsg(1102,w10_target->name,wld_02_dc18(thing));
+        prfmsg(SNOTHL,w10_target->name,wld_02_dc18(thing));
         outprf(usrnum);
-        prfmsg(1139,w10_current->name);
+        prfmsg(LKSUSP,w10_current->name);
         wld_02_d09e();
         return 0;
     }
     if (w10_current->level >= 12) {
         wld_02_e231(w10_target,item);
         wld_02_e807(1191);
-        prfmsg(1140,w10_current->name,w10_current->label);
+        prfmsg(FUMBIT,w10_current->name,w10_current->label);
         wld_02_d09e();
         return 0;
     }
     if (w10_target->flags & 0x80000L) {
         wld_02_e231(w10_target,item);
         wld_02_e807(1192);
-        prfmsg(1141,w10_current->name);
+        prfmsg(KYPURB,w10_current->name);
         outprf(w10_target->user);
-        prfmsg(1142,w10_target->name,w10_current->name);
+        prfmsg(KYPSRB,w10_target->name,w10_current->name);
         wld_02_d09e();
         return 0;
     }
     if (sameas(*item,((char far *)w10_current)+0x113) || sameas(*item,((char far *)w10_current)+0x127)) {
         wld_02_e231(w10_target,item);
-        if (*(int far *)((char far *)item+22) == 1) prfmsg(1135);
-        else prfmsg(1136);
+        if (*(int far *)((char far *)item+22) == 1) prfmsg(CNTSTW);
+        else prfmsg(CNTSTA);
         outprf(usrnum);
-        prfmsg(1139,w10_current->name);
+        prfmsg(LKSUSP,w10_current->name);
         wld_02_d09e();
         return 0;
     }
     if (wld_02_eb03() & 14) {
         wld_02_e231(w10_target,item);
-        prfmsg(1143,w10_current->name,*item);
+        prfmsg(STEALU,w10_current->name,*item);
         outprf(w10_target->user);
-        prfmsg(1144,w10_current->name,w10_target->name,*item);
+        prfmsg(STEALS,w10_current->name,w10_target->name,*item);
         wld_02_d16a(w10_target);
         wld_02_e807(1193);
         if (w10_current->state <= 0) return 0;
@@ -335,9 +336,9 @@ int far _loadds wld_02_ba86(char far *person,char far *thing)
         return 0;
     }
     wld_02_e231(w10_current,item);
-    prfmsg(1145,w10_current->name,*item);
+    prfmsg(STOLEU,w10_current->name,*item);
     outprf(w10_target->user);
-    prfmsg(1146,w10_current->name,w10_target->name,*item);
+    prfmsg(STOLES,w10_current->name,w10_target->name,*item);
     wld_02_d16a(w10_target);
     wld_02_e807(1194);
     return 0;
@@ -347,15 +348,15 @@ int far _loadds wld_02_bdc7(char far *s)
     char far * far *item;
     if ((item = wld_02_e0c1(w10_current->room,s)) == 0) {
         wld_02_e807(1195);
-        prfmsg(1147,w10_current->name);
+        prfmsg(BYHELP,w10_current->name);
     } else if (w10_current->level >= 12) {
         wld_02_e271(w10_current->room,item);
         wld_02_e807(1196);
-        prfmsg(1148,w10_current->name,w10_current->label);
+        prfmsg(GGLINT,w10_current->name,w10_current->label);
     } else {
         wld_02_e231(w10_current,item);
         wld_02_e807(1197);
-        prfmsg(1149,w10_current->name,*item);
+        prfmsg(STOOKS,w10_current->name,*item);
     }
     wld_02_d09e();
     return 0;
@@ -363,15 +364,15 @@ int far _loadds wld_02_bdc7(char far *s)
 int far _loadds wld_02_bea9(void)
 {
     if (w10_current->room->slot[0] > 32767U) {
-        prfmsg(1092);
+        prfmsg(ENTKEY);
         outprf(usrnum);
         w10_current->pending = w10_current->room->slot[3] - 32767;
         usrptr->substt = 10;
     } else if (w10_current->room->slot[0] != 255) {
-        wld_02_d492(w10_current,getmsg(1365));
-        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[0]],getmsg(1357));
+        wld_02_d492(w10_current,getmsg(LNORTH));
+        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[0]],getmsg(ESOUTH));
     } else {
-        prfmsg(1150,w10_current->name);
+        prfmsg(BLUNDR,w10_current->name);
         wld_02_d09e();
         wld_02_e807(1198);
     }
@@ -380,15 +381,15 @@ int far _loadds wld_02_bea9(void)
 int far _loadds wld_02_bf89(void)
 {
     if (w10_current->room->slot[1] > 32767U) {
-        prfmsg(1092);
+        prfmsg(ENTKEY);
         outprf(usrnum);
         w10_current->pending = w10_current->room->slot[3] - 32767;
         usrptr->substt = 10;
     } else if (w10_current->room->slot[1] != 255) {
-        wld_02_d492(w10_current,getmsg(1366));
-        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[1]],getmsg(1358));
+        wld_02_d492(w10_current,getmsg(LSOUTH));
+        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[1]],getmsg(ENORTH));
     } else {
-        prfmsg(1150,w10_current->name);
+        prfmsg(BLUNDR,w10_current->name);
         wld_02_d09e();
         wld_02_e807(1199);
     }
@@ -397,15 +398,15 @@ int far _loadds wld_02_bf89(void)
 int far _loadds wld_02_c069(void)
 {
     if (w10_current->room->slot[2] > 32767U) {
-        prfmsg(1092);
+        prfmsg(ENTKEY);
         outprf(usrnum);
         w10_current->pending = w10_current->room->slot[3] - 32767;
         usrptr->substt = 10;
     } else if (w10_current->room->slot[2] != 255) {
-        wld_02_d492(w10_current,getmsg(1367));
-        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[2]],getmsg(1359));
+        wld_02_d492(w10_current,getmsg(LEAST));
+        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[2]],getmsg(EWEST));
     } else {
-        prfmsg(1150,w10_current->name);
+        prfmsg(BLUNDR,w10_current->name);
         wld_02_d09e();
         wld_02_e807(1200);
     }
@@ -414,15 +415,15 @@ int far _loadds wld_02_c069(void)
 int far _loadds wld_02_c149(void)
 {
     if (w10_current->room->slot[3] > 32767U) {
-        prfmsg(1092);
+        prfmsg(ENTKEY);
         outprf(usrnum);
         w10_current->pending = w10_current->room->slot[3] - 32767;
         usrptr->substt = 10;
     } else if (w10_current->room->slot[3] != 255) {
-        wld_02_d492(w10_current,getmsg(1368));
-        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[3]],getmsg(1360));
+        wld_02_d492(w10_current,getmsg(LWEST));
+        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[3]],getmsg(EEAST));
     } else {
-        prfmsg(1150,w10_current->name);
+        prfmsg(BLUNDR,w10_current->name);
         wld_02_d09e();
         wld_02_e807(1201);
     }
@@ -431,15 +432,15 @@ int far _loadds wld_02_c149(void)
 int far _loadds wld_02_c229(void)
 {
     if (w10_current->room->slot[4] > 32767U) {
-        prfmsg(1092);
+        prfmsg(ENTKEY);
         outprf(usrnum);
         w10_current->pending = w10_current->room->slot[3] - 32767;
         usrptr->substt = 10;
     } else if (w10_current->room->slot[4] != 255) {
-        wld_02_d492(w10_current,getmsg(1362));
-        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[4]],getmsg(1371));
+        wld_02_d492(w10_current,getmsg(WENTUP));
+        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[4]],getmsg(CAMEUP));
     } else {
-        prfmsg(1150,w10_current->name);
+        prfmsg(BLUNDR,w10_current->name);
         wld_02_d09e();
         wld_02_e807(1202);
     }
@@ -448,15 +449,15 @@ int far _loadds wld_02_c229(void)
 int far _loadds wld_02_c309(void)
 {
     if (w10_current->room->slot[5] > 32767U) {
-        prfmsg(1092);
+        prfmsg(ENTKEY);
         outprf(usrnum);
         w10_current->pending = w10_current->room->slot[3] - 32767;
         usrptr->substt = 10;
     } else if (w10_current->room->slot[5] != 255) {
-        wld_02_d492(w10_current,getmsg(1363));
-        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[5]],getmsg(1372));
+        wld_02_d492(w10_current,getmsg(WENTDWN));
+        wld_02_d52a(w10_current,&w10_items[w10_current->room->slot[5]],getmsg(CAMEDWN));
     } else {
-        prfmsg(1150,w10_current->name);
+        prfmsg(BLUNDR,w10_current->name);
         wld_02_d09e();
         wld_02_e807(1203);
     }
@@ -485,7 +486,7 @@ int far _loadds wld_02_c3e9(void)
         else if (w10_current->room->creature_hp[slot] < hp/w10_d219b) strcpy(text,w10_s21a3);
         else if (w10_current->room->creature_hp[slot] < creature->hp) strcpy(text,w10_s2193);
         else strcpy(text,w10_s21b6);
-        prfmsg(1632,creature->name,text);
+        prfmsg(MNHURT,creature->name,text);
         outprf(usrnum);
         return 0;
     }
@@ -493,7 +494,7 @@ int far _loadds wld_02_c3e9(void)
         wld_02_e271(w10_current->room,item);
         prfmsg(*(int far *)((char far *)item+4));
         outprf(usrnum);
-        prfmsg(1151,w10_current->name,*item);
+        prfmsg(SEXMTS,w10_current->name,*item);
         wld_02_d09e();
         return 0;
     }
@@ -501,49 +502,49 @@ int far _loadds wld_02_c3e9(void)
         wld_02_e231(w10_current,item);
         prfmsg(*(int far *)((char far *)item+4));
         outprf(usrnum);
-        prfmsg(1152,w10_current->name,w10_current->label,*item);
+        prfmsg(SEXMSS,w10_current->name,w10_current->label,*item);
         wld_02_d09e();
         return 0;
     }
     if (margc >= 2 && (w10_target = wld_02_e398(margv[1])) != 0) {
         prfmsg(*(int far *)((char far *)w10_target+88),((char far *)w10_target)+30);
-        prfmsg(931,((char far *)w10_target)+30,((char far *)w10_target)+194,((char far *)w10_target)+218);
-        prfmsg(1352,wld_02_e7ae(w10_target->label));
+        prfmsg(DECENT,((char far *)w10_target)+30,((char far *)w10_target)+194,((char far *)w10_target)+218);
+        prfmsg(POSESS,wld_02_e7ae(w10_target->label));
         wld_02_dadb(w10_target);
         outprf(usrnum);
-        prfmsg(1153,w10_current->name);
+        prfmsg(LKUCAR,w10_current->name);
         outprf(w10_target->user);
-        prfmsg(1154,w10_current->name,w10_target->name);
+        prfmsg(SEXAMS,w10_current->name,w10_target->name);
         wld_02_d16a(w10_target);
         return 0;
     }
     if (margc >= 2 && sameto(margv[1],w10_s21bd)) {
-        prfmsg(50);
-        prfmsg(1353,w10_current->room->name);
-        prfmsg(52);
+        prfmsg(COLOR1);
+        prfmsg(BRFDES1,w10_current->room->name);
+        prfmsg(COLOROFF);
         wld_02_d8e1(w10_current);
         wld_02_dd82(w10_current);
         wld_02_dc91(w10_current);
         outprf(usrnum);
-        prfmsg(1157,w10_current->name);
+        prfmsg(GLIMPS,w10_current->name);
         wld_02_d09e();
         return 0;
     }
     if ((margc >= 2 && sameas(margv[1],w10_s1e87)) || sameas(margv[1],w10_s2152) || sameas(margv[1],w10_s215c) || sameas(margv[1],w10_s2163) || sameas(margv[1],w10_s216c)) {
         wld_02_e807(1204);
-        prfmsg(1158,((char far *)w10_current)+30);
+        prfmsg(STARTA,((char far *)w10_current)+30);
         wld_02_d09e();
         return 0;
     }
-    prfmsg(50);
+    prfmsg(COLOR1);
     prfmsg(w10_current->room->message);
-    prfmsg(52);
+    prfmsg(COLOROFF);
     wld_02_d81c();
     wld_02_d8e1(w10_current);
     wld_02_dd82(w10_current);
     wld_02_dc91(w10_current);
     outprf(usrnum);
-    prfmsg(1159,w10_current->name);
+    prfmsg(SCARFI,w10_current->name);
     wld_02_d09e();
     return 0;
 }
@@ -557,22 +558,22 @@ int far _loadds wld_02_c990(void)
             if (sameto(margv[2],w10_s1ff0) && wld_02_cbd2(w10_s21cd,w10_s1ff0,&w10_items[w10_current->room->slot[1]],w10_current->room->slot[1])) return 0;
             if (sameto(margv[2],w10_s1ff6) && wld_02_cbd2(w10_s21d7,w10_s1ff6,&w10_items[w10_current->room->slot[2]],w10_current->room->slot[2])) return 0;
             if (sameto(margv[2],w10_s1ffb) && wld_02_cbd2(w10_s21e0,w10_s1ffb,&w10_items[w10_current->room->slot[3]],w10_current->room->slot[3])) return 0;
-            prfmsg(1160,w10_current->name);
+            prfmsg(HAVHAL,w10_current->name);
             wld_02_d09e();
-            prfmsg(1100,margv[2]);
+            prfmsg(NOEXIT,margv[2]);
             outprf(usrnum);
             return 0;
         }
         {
-            prfmsg(1138,w10_current->name);
+            prfmsg(SSEEIN,w10_current->name);
             wld_02_d09e();
-            prfmsg(1096,margv[1]);
+            prfmsg(SNOTHR,margv[1]);
             outprf(usrnum);
             return 0;
         }
     }
     {
-        prfmsg(1161,w10_current->name);
+        prfmsg(MEDEMR,w10_current->name);
         wld_02_d09e();
         wld_02_e807(1205);
     }
@@ -581,10 +582,10 @@ int far _loadds wld_02_c990(void)
 int far _loadds wld_02_cbd2(char far *a,char far *b,W10Item far *item,unsigned v)
 {
     if (item == &w10_items[255] || v > 30000U) return 0;
-    prfmsg(1101,((char far *)w10_target)+30);
+    prfmsg(CAUGHT,((char far *)w10_target)+30);
     outprf(usrnum);
     wld_02_d492(w10_target,spr(w10_s21e9,b));
-    prfmsg(1162,w10_current->name,b);
+    prfmsg(SHOVUS,w10_current->name,b);
     outprf(w10_target->user);
     wld_02_d52a(w10_target,item,spr(w10_s21f8,a));
     return 1;
@@ -603,12 +604,12 @@ int far _loadds wld_02_cc99(void)
             if (sameto(*item,w10_commands[i].name)) {
                 if (w10_commands[i].kind == 1) {
                     if (!sameto(*item,((char far *)w10_current)+275)) continue;
-                    prfmsg(1494);
+                    prfmsg(BDISA);
                     outprf(usrnum);
                     allowed = 0;
                 } else if (w10_commands[i].kind == 2) {
                     if (!sameto(*item,((char far *)w10_current)+295)) continue;
-                    prfmsg(1495);
+                    prfmsg(BREMOV);
                     outprf(usrnum);
                     allowed = 0;
                 }
@@ -621,23 +622,23 @@ int far _loadds wld_02_cc99(void)
             if (w10_current->room->count >= 6) {
                 wld_02_e231(w10_current,item);
                 wld_02_e807(1206);
-                prfmsg(1163,w10_current->name);
+                prfmsg(GRAPAF,w10_current->name);
                 wld_02_d09e();
                 return 0;
             }
             wld_02_e271(w10_current->room,item);
             wld_02_e807(1207);
-            prfmsg(1164,w10_current->name,w10_current->label,*item);
+            prfmsg(SDROPS,w10_current->name,w10_current->label,*item);
             wld_02_d09e();
             return 0;
         }
         wld_02_e807(1208);
-        prfmsg(1165,w10_current->name);
+        prfmsg(ACTODD,w10_current->name);
         wld_02_d09e();
         return 0;
     }
     wld_02_e807(1209);
-    prfmsg(1166,w10_current->name);
+    prfmsg(LILQUR,w10_current->name);
     wld_02_d09e();
     return 0;
 }
@@ -646,19 +647,19 @@ int far _loadds wld_02_cecc(void)
     wld_02_e60d();
     wld_02_e505();
     if (margc == 1) {
-        prfmsg(1354);
+        prfmsg(WINK);
         outprf(usrnum);
-        prfmsg(1167,w10_current->name);
+        prfmsg(WINKGR,w10_current->name);
         wld_02_d09e();
     } else if ((w10_target = wld_02_e398(margv[1])) != 0) {
         wld_02_e807(1210);
-        prfmsg(1168,w10_current->name);
+        prfmsg(WINKSL,w10_current->name);
         outprf(w10_target->user);
-        prfmsg(1169,w10_current->name,w10_target->name);
+        prfmsg(WINKSS,w10_current->name,w10_target->name);
         wld_02_d16a(w10_target);
     } else {
         wld_02_e807(1211);
-        prfmsg(1170,w10_current->name);
+        prfmsg(FLBLUE,w10_current->name);
         wld_02_d09e();
     }
     return 0;
@@ -669,17 +670,17 @@ int far _loadds wld_02_cfbd(void)
     wld_02_e505();
     if (margc == 1) {
         wld_02_e807(1212);
-        prfmsg(1171,w10_current->name);
+        prfmsg(GLARAN,w10_current->name);
         wld_02_d09e();
     } else if ((w10_target = wld_02_e398(margv[1])) != 0) {
         wld_02_e807(1213);
-        prfmsg(1172,w10_current->name);
+        prfmsg(GLARUR,w10_current->name);
         outprf(w10_target->user);
-        prfmsg(1173,w10_current->name,w10_target->name);
+        prfmsg(GLARSA,w10_current->name,w10_target->name);
         wld_02_d16a(w10_target);
     } else {
         wld_02_e807(1214);
-        prfmsg(1174,w10_current->name);
+        prfmsg(AGLINT,w10_current->name);
         wld_02_d09e();
     }
     return 0;

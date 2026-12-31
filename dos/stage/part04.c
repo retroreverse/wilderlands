@@ -1,5 +1,6 @@
 #include "gcomm.h"
 #include "majorbbs.h"
+#include "../WLDMSG.H"
 #pragma option -k-
 #pragma option -O1 -Z-
 /* Address-based reconstruction of NE 2:6127..6eae. Borland C 3.1.
@@ -122,14 +123,14 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
         if ((item = wld_02_e01f((RECORD04 far *)(*(WLD_RECORD far * near *)&abs_03_1add),((char far *)((void _seg *)_DS + (void near *)(abs_03_1bbb))))) != (void far *)0)
             wld_02_e231((RECORD04 far *)(*(WLD_RECORD far * near *)&abs_03_1add),(char far *)item);
         else {
-            prfmsg(978);
+            prfmsg(MSTUNHID);
             outprf(imp_usrnum);
             enabled = 0;
         }
     } else if ((*(WLD_RECORD far * near *)&abs_03_1add)->location->type == 1 ||
                (*(WLD_RECORD far * near *)&abs_03_1add)->location->type == 2 ||
                (*(WLD_RECORD far * near *)&abs_03_1add)->location->type == 21) {
-        prfmsg(1437);
+        prfmsg(NOFIGHT);
         outprf(imp_usrnum);
         enabled = 0;
     }
@@ -146,27 +147,27 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
             damage = damage + wld_02_4411((*(int far *)((char far *)((*(WLD_RECORD far * near *)&abs_03_1add))+(0x88))),1) - monster->armor;
             if (damage > 0) {
                 (*(long far *)((char far *)((*(WLD_RECORD far * near *)&abs_03_1add))+(0xbe))) = (*(long far *)((char far *)((*(WLD_RECORD far * near *)&abs_03_1add))+(0xbe))) + damage/2;
-                prfmsg(1503,monster->name,damage);
+                prfmsg(HITMNST,monster->name,damage);
             } else
-                prfmsg(1426,monster->name);
+                prfmsg(YAMISS1,monster->name);
             outprf(imp_usrnum);
-            prfmsg(1507,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032,monster->name);
+            prfmsg(WJATM,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032,monster->name);
             wld_02_d09e();
             if ((*(WLD_RECORD far * near *)&abs_03_1add)->location->hp[slot] - damage <= 0) {
-                prfmsg(1504,monster->name);
+                prfmsg(KILLMNST,monster->name);
                 wld_02_4630(monster->gold,monster->silver);
-                prfmsg(1505,(*(WLD_RECORD far * near *)&abs_03_1add)->s001e,monster->name);
+                prfmsg(DEADMNST,(*(WLD_RECORD far * near *)&abs_03_1add)->s001e,monster->name);
                 wld_02_d09e();
                 wld_02_e167((*(WLD_RECORD far * near *)&abs_03_1add)->location,monster->name);
             } else {
                 (*(WLD_RECORD far * near *)&abs_03_1add)->location->hp[slot] = (*(WLD_RECORD far * near *)&abs_03_1add)->location->hp[slot] - damage;
                 damage = wld_02_4411(5,1) + monster->attack + monster->level/2 - (*(int far *)((char far *)((*(WLD_RECORD far * near *)&abs_03_1add))+(0xf9)));
                 if (damage > 0) {
-                    prfmsg(1506,monster->name,monster->weapon,damage);
+                    prfmsg(MSTRATTK,monster->name,monster->weapon,damage);
                     outprf(imp_usrnum);
                     wld_02_2710(damage);
                 } else {
-                    prfmsg(1428,monster->name);
+                    prfmsg(MSTMISS,monster->name);
                     outprf(imp_usrnum);
                 }
             }
@@ -177,29 +178,29 @@ void far _loadds wld_02_20bd(int input, char far *weapon)
                     if (damage > 0) {
                         (*(long far *)((char far *)((*(WLD_RECORD far * near *)&abs_03_1add))+(0xbe))) = (*(long far *)((char far *)((*(WLD_RECORD far * near *)&abs_03_1add))+(0xbe))) + damage/2;
                         wld_02_25f1(damage);
-                        prfmsg(1423,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s0032,weapon,damage);
+                        prfmsg(ATTACK,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s0032,weapon,damage);
                         outprf(imp_usrnum);
-                        prfmsg(1424,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032,(*(WLD_RECORD far * near *)&abs_03_1add)->s005a,weapon,damage);
+                        prfmsg(ATTACKU,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032,(*(WLD_RECORD far * near *)&abs_03_1add)->s005a,weapon,damage);
                         outprf((*(int far *)((char far *)((*(WLD_RECORD far * near *)&abs_03_1ad9))+(0x54))));
                     } else {
-                        prfmsg(1427,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s0032);
+                        prfmsg(YAMISS2,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s0032);
                         outprf(imp_usrnum);
-                        prfmsg(1429,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032);
+                        prfmsg(HJATATK,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032);
                         outprf((*(int far *)((char far *)((*(WLD_RECORD far * near *)&abs_03_1ad9))+(0x54))));
                         clrprf();
                     }
-                    prfmsg(1425,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s0032,(*(WLD_RECORD far * near *)&abs_03_1add)->s005a,weapon);
+                    prfmsg(ATTACKED,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s0032,(*(WLD_RECORD far * near *)&abs_03_1add)->s005a,weapon);
                 } else {
-                    prfmsg(1430,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s001e,weapon,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s001e);
+                    prfmsg(SHIELD,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s001e,weapon,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s001e);
                     outprf(imp_usrnum);
-                    prfmsg(1431,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032,(*(WLD_RECORD far * near *)&abs_03_1add)->s005a,weapon);
+                    prfmsg(USHIELD,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032,(*(WLD_RECORD far * near *)&abs_03_1add)->s005a,weapon);
                     outprf((*(int far *)((char far *)((*(WLD_RECORD far * near *)&abs_03_1ad9))+(0x54))));
                     clrprf();
-                    prfmsg(1432,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s0032,(*(WLD_RECORD far * near *)&abs_03_1add)->s005a,weapon,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s0032);
+                    prfmsg(SHIELDED,(*(WLD_RECORD far * near *)&abs_03_1add)->s0032,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s0032,(*(WLD_RECORD far * near *)&abs_03_1add)->s005a,weapon,(*(WLD_RECORD far * near *)&abs_03_1ad9)->s0032);
                 }
                 wld_02_d16a((*(WLD_RECORD far * near *)&abs_03_1ad9));
             } else {
-                prfmsg(1433,wld_02_e7ae(imp_margv[1]));
+                prfmsg(NOTHERE,wld_02_e7ae(imp_margv[1]));
                 outprf(imp_usrnum);
             }
         }
@@ -231,27 +232,27 @@ extern char near abs_03_1e41[];
 int far _loadds wld_02_6127(void)
 {
  if(imp_margc==2 && sameas(imp_margv[0],((char far *)((void _seg *)_DS + (void near *)(abs_03_1db8)))) && sameto(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1e41))))) {
-  prfmsg(847); outprf(imp_usrnum);
-  wld_02_d492((*(RECORD04 far * near *)&abs_03_1add_b),getmsg(1367));
-  wld_02_d52a((*(RECORD04 far * near *)&abs_03_1add_b),((void (far *)(void))cb_04_be1e),getmsg(1359));
+  prfmsg(PBOOK); outprf(imp_usrnum);
+  wld_02_d492((*(RECORD04 far * near *)&abs_03_1add_b),getmsg(LEAST));
+  wld_02_d52a((*(RECORD04 far * near *)&abs_03_1add_b),((void (far *)(void))cb_04_be1e),getmsg(EWEST));
   return 0;
  }
  return 1;
 }
 int far _loadds wld_02_61d9(void)
 {
- prfmsg(1656); outprf(imp_usrnum);
+ prfmsg(OKSAVED); outprf(imp_usrnum);
  return 0;
 }
 int far _loadds wld_02_61fc(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==1) {
   if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
-   wld_02_a9b6(15); prfmsg(981); outprf(imp_usrnum);
-   prfmsg(982,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x1e);
+   wld_02_a9b6(15); prfmsg(FINDFOO); outprf(imp_usrnum);
+   prfmsg(FORAGE,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x1e);
    wld_02_e231((*(RECORD04 far * near *)&abs_03_1add_b),string_03_17ad); wld_02_d09e();
-  } else { prfmsg(980); outprf(imp_usrnum); }
- } else { prfmsg(975); outprf(imp_usrnum); }
+  } else { prfmsg(NODONOW); outprf(imp_usrnum); }
+ } else { prfmsg(NOTABL); outprf(imp_usrnum); }
  return 0;
 }
 extern char near abs_03_1e46[];
@@ -262,8 +263,8 @@ int far _loadds wld_02_628f(void)
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(30); wld_02_20bd(15,((char far *)((void _seg *)_DS + (void near *)(abs_03_1e46))));
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 extern char near abs_03_1e52[];
@@ -274,8 +275,8 @@ int far _loadds wld_02_62f8(void)
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(30); wld_02_20bd(15,((char far *)((void _seg *)_DS + (void near *)(abs_03_1e52))));
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 extern char near abs_03_1e5b[];
@@ -286,8 +287,8 @@ int far _loadds wld_02_6361(void)
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(30); wld_02_20bd(25,((char far *)((void _seg *)_DS + (void near *)(abs_03_1e5b))));
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 extern char near abs_03_1e68[];
@@ -298,8 +299,8 @@ int far _loadds wld_02_63ca(void)
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(30); wld_02_20bd(15,((char far *)((void _seg *)_DS + (void near *)(abs_03_1e68))));
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_6433(void)
@@ -309,8 +310,8 @@ int far _loadds wld_02_6433(void)
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(30); wld_02_6521(20+wld_02_4411((*(RECORD04 far * near *)&abs_03_1add_b)->level,1));
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_64aa(void)
@@ -320,8 +321,8 @@ int far _loadds wld_02_64aa(void)
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(35); wld_02_6521(30+wld_02_4411((*(RECORD04 far * near *)&abs_03_1add_b)->level,1));
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 extern RECORD04 far * near abs_03_1ad9_b;
@@ -339,7 +340,7 @@ int far _loadds wld_02_6521(register int amount)
     ((unsigned far *)(*(RECORD04 far * near *)&abs_03_1add_b))[0x31]=(cap1+=0);
    } else (*(RECORD04 far * near *)&abs_03_1add_b)->hp=sum;
   }
-  prfmsg(964); outprf(imp_usrnum);
+  prfmsg(YERHEAL); outprf(imp_usrnum);
  }
  if(imp_margc==2) {
   if(((*(RECORD04 far * near *)&abs_03_1ad9_b)=wld_02_e398(imp_margv[1]))!=0) {
@@ -351,9 +352,9 @@ int far _loadds wld_02_6521(register int amount)
      ((unsigned far *)(*(RECORD04 far * near *)&abs_03_1ad9_b))[0x31]=(cap2+=0);
     } else (*(RECORD04 far * near *)&abs_03_1ad9_b)->hp=sum;
    }
-   prfmsg(965,(char far *)(*(RECORD04 far * near *)&abs_03_1ad9_b)+0x1e); outprf(imp_usrnum);
-   prfmsg(966,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x1e); outprf((*(RECORD04 far * near *)&abs_03_1ad9_b)->channel);
-  } else { prfmsg(1433,wld_02_e7ae(imp_margv[1])); outprf(imp_usrnum); }
+   prfmsg(HEALED,(char far *)(*(RECORD04 far * near *)&abs_03_1ad9_b)+0x1e); outprf(imp_usrnum);
+   prfmsg(HEALU,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x1e); outprf((*(RECORD04 far * near *)&abs_03_1ad9_b)->channel);
+  } else { prfmsg(NOTHERE,wld_02_e7ae(imp_margv[1])); outprf(imp_usrnum); }
  }
  return 0;
 }
@@ -364,14 +365,14 @@ int far _loadds wld_02_6663(void)
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==3) {
   if((*(RECORD04 far * near *)&abs_03_1add_b)->level>=8) {
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
-    prfmsg(970); outprf(imp_usrnum);
-    prfmsg(971,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x32); wld_02_d09e();
+    prfmsg(UGOINV1); outprf(imp_usrnum);
+    prfmsg(GOINV1,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x32); wld_02_d09e();
     wld_02_a9b6(60); (*(RECORD04 far * near *)&abs_03_1add_b)->timer68=120; (*(RECORD04 far * near *)&abs_03_1add_b)->flags|=4L;
     strcpy((char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x32,((char far *)((void _seg *)_DS + (void near *)(abs_03_1e78))));
     strcpy((char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x5a,((char far *)((void _seg *)_DS + (void near *)(abs_03_1c63))));
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_6744(void)
@@ -380,10 +381,10 @@ int far _loadds wld_02_6744(void)
   if((*(RECORD04 far * near *)&abs_03_1add_b)->level>=4) {
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(20); (*(RECORD04 far * near *)&abs_03_1add_b)->timer6c=200; (*(RECORD04 far * near *)&abs_03_1add_b)->flags|=0x200L;
-    prfmsg(969); outprf(imp_usrnum);
+    prfmsg(NOCURSE); outprf(imp_usrnum);
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_67be(void)
@@ -393,12 +394,12 @@ int far _loadds wld_02_67be(void)
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     if(((*(RECORD04 far * near *)&abs_03_1ad9_b)=wld_02_e4a4(imp_margv[1]))!=0) {
      wld_02_a9b6(20); rstrin();
-     prfmsg(963,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x1e,imp_margv[2]); outprf((*(RECORD04 far * near *)&abs_03_1ad9_b)->channel);
-     prfmsg(968,(char far *)(*(RECORD04 far * near *)&abs_03_1ad9_b)+0x1e); outprf(imp_usrnum);
-    } else { prfmsg(967); outprf(imp_usrnum); }
+     prfmsg(TELEPA1,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x1e,imp_margv[2]); outprf((*(RECORD04 far * near *)&abs_03_1ad9_b)->channel);
+     prfmsg(CONTACT,(char far *)(*(RECORD04 far * near *)&abs_03_1ad9_b)+0x1e); outprf(imp_usrnum);
+    } else { prfmsg(NOCONTA); outprf(imp_usrnum); }
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_6898(void)
@@ -407,10 +408,10 @@ int far _loadds wld_02_6898(void)
   if((*(RECORD04 far * near *)&abs_03_1add_b)->level>=2) {
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(15); (*(RECORD04 far * near *)&abs_03_1add_b)->timer6c=60; (*(RECORD04 far * near *)&abs_03_1add_b)->flags|=0x20L;
-    prfmsg(955); outprf(imp_usrnum);
+    prfmsg(PROFIRE); outprf(imp_usrnum);
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_6911(void)
@@ -419,10 +420,10 @@ int far _loadds wld_02_6911(void)
   if((*(RECORD04 far * near *)&abs_03_1add_b)->level>=4) {
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(15); (*(RECORD04 far * near *)&abs_03_1add_b)->timer6c=60; (*(RECORD04 far * near *)&abs_03_1add_b)->flags|=0x40L;
-    prfmsg(956); outprf(imp_usrnum);
+    prfmsg(PROICE); outprf(imp_usrnum);
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_698a(void)
@@ -431,10 +432,10 @@ int far _loadds wld_02_698a(void)
   if((*(RECORD04 far * near *)&abs_03_1add_b)->level>=3) {
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(15); (*(RECORD04 far * near *)&abs_03_1add_b)->timer6c=60; (*(RECORD04 far * near *)&abs_03_1add_b)->flags|=0x80000L;
-    prfmsg(957); outprf(imp_usrnum);
+    prfmsg(THEFT1); outprf(imp_usrnum);
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_6a03(void)
@@ -443,14 +444,14 @@ int far _loadds wld_02_6a03(void)
   if((*(RECORD04 far * near *)&abs_03_1add_b)->level>=4) {
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
     wld_02_a9b6(10);
-    if((*(RECORD04 far * near *)&abs_03_1add_b)->location->flags&1) prfmsg(958);
-    else if((*(RECORD04 far * near *)&abs_03_1add_b)->location->flags&4) prfmsg(960);
-    else if((*(RECORD04 far * near *)&abs_03_1add_b)->location->flags&2) prfmsg(961);
-    else prfmsg(959);
+    if((*(RECORD04 far * near *)&abs_03_1add_b)->location->flags&1) prfmsg(RMMGC);
+    else if((*(RECORD04 far * near *)&abs_03_1add_b)->location->flags&4) prfmsg(GMJC);
+    else if((*(RECORD04 far * near *)&abs_03_1add_b)->location->flags&2) prfmsg(EMJC);
+    else prfmsg(NMGCR);
     outprf(imp_usrnum);
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_6aa7(void)
@@ -458,10 +459,10 @@ int far _loadds wld_02_6aa7(void)
  if((*(RECORD04 far * near *)&abs_03_1add_b)->class101==3) {
   if((*(RECORD04 far * near *)&abs_03_1add_b)->level>=2) {
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
-    wld_02_a9b6(30); (*(RECORD04 far * near *)&abs_03_1add_b)->fieldf9=2; prfmsg(954); outprf(imp_usrnum);
+    wld_02_a9b6(30); (*(RECORD04 far * near *)&abs_03_1add_b)->fieldf9=2; prfmsg(UPROT); outprf(imp_usrnum);
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 extern char near abs_03_1e90[];
@@ -470,12 +471,12 @@ int far _loadds wld_02_6b11(void)
 {
  if(sameas(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1e90)))) || sameas(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1e97))))) {
   if(wld_02_e01f((*(RECORD04 far * near *)&abs_03_1add_b),imp_margv[1])) {
-   prfmsg(1445); outprf(imp_usrnum);
-   prfmsg(1444,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x32); wld_02_d09e();
+   prfmsg(YUMMY); outprf(imp_usrnum);
+   prfmsg(EAT,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x32); wld_02_d09e();
    if(sameas(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1e90))))) wld_02_45f1(10);
    if(sameas(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1e97))))) wld_02_45f1(100);
-  } else { prfmsg(1446); outprf(imp_usrnum); }
- } else { prfmsg(1447); outprf(imp_usrnum); }
+  } else { prfmsg(NORATION); outprf(imp_usrnum); }
+ } else { prfmsg(EATWHAT); outprf(imp_usrnum); }
  return 0;
 }
 extern char near abs_03_1ea3[];
@@ -483,12 +484,12 @@ int far _loadds wld_02_6c21(void)
 {
  if(sameas(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1ea3))))) {
   if(wld_02_e01f((*(RECORD04 far * near *)&abs_03_1add_b),imp_margv[1])) {
-   prfmsg(1055); outprf(imp_usrnum);
-   prfmsg(1056,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x1e); wld_02_d09e();
+   prfmsg(DRINKPOT); outprf(imp_usrnum);
+   prfmsg(DRINKOTH,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x1e); wld_02_d09e();
    (*(RECORD04 far * near *)&abs_03_1add_b)->stat72++; (*(RECORD04 far * near *)&abs_03_1add_b)->stat74++; (*(RECORD04 far * near *)&abs_03_1add_b)->stat76++;
    (*(RECORD04 far * near *)&abs_03_1add_b)->stat78++; (*(RECORD04 far * near *)&abs_03_1add_b)->stat7a++; (*(RECORD04 far * near *)&abs_03_1add_b)->stat7c++;
-  } else { prfmsg(1057); outprf(imp_usrnum); }
- } else { prfmsg(1058); outprf(imp_usrnum); }
+  } else { prfmsg(NOPOTION); outprf(imp_usrnum); }
+ } else { prfmsg(DRNKWHT); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_6cf4(void)
@@ -497,29 +498,29 @@ int far _loadds wld_02_6cf4(void)
   if((*(RECORD04 far * near *)&abs_03_1add_b)->level>=6) {
    if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0 && (*(RECORD04 far * near *)&abs_03_1add_b)->timer6e<=0) {
     wld_02_a9b6(30); (*(RECORD04 far * near *)&abs_03_1add_b)->timer6e=60; (*(RECORD04 far * near *)&abs_03_1add_b)->flags|=2L;
-    prfmsg(962); outprf(imp_usrnum);
+    prfmsg(UCINV); outprf(imp_usrnum);
    } else wld_02_a9cd();
-  } else { prfmsg(935); outprf(imp_usrnum); }
- } else { prfmsg(934); outprf(imp_usrnum); }
+  } else { prfmsg(NHLEV); outprf(imp_usrnum); }
+ } else { prfmsg(CNTCAST); outprf(imp_usrnum); }
  return 0;
 }
 int far _loadds wld_02_6d78(void)
 {
  if((*(RECORD04 far * near *)&abs_03_1add_b)->cooldown<=0) {
-  prfmsg(1514); outprf(imp_usrnum);
-  prfmsg(1515,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x32); wld_02_d09e();
+  prfmsg(RESTED); outprf(imp_usrnum);
+  prfmsg(RESTING,(char far *)(*(RECORD04 far * near *)&abs_03_1add_b)+0x32); wld_02_d09e();
   wld_02_45f1(5); wld_02_a9b6(30);
- } else { prfmsg(1516); outprf(imp_usrnum); }
+ } else { prfmsg(NOREST); outprf(imp_usrnum); }
  return 0;
 }
 extern char near abs_03_1eaf[];
 int far _loadds wld_02_6dea(void)
 {
  if(sameas(imp_margv[1],((char far *)((void _seg *)_DS + (void near *)(abs_03_1eaf))))) {
-  prfmsg(1436); outprf(imp_usrnum);
-  wld_02_d492((*(RECORD04 far * near *)&abs_03_1add_b),getmsg(1608));
-  wld_02_d52a((*(RECORD04 far * near *)&abs_03_1add_b),((void (far *)(void))cb_04_b430),getmsg(1223));
-  prfmsg(1638); outprf(imp_usrnum); imp_usrptr->substt=15;
- } else { prfmsg(1438); outprf(imp_usrnum); }
+  prfmsg(SUICIDE); outprf(imp_usrnum);
+  wld_02_d492((*(RECORD04 far * near *)&abs_03_1add_b),getmsg(PDIED));
+  wld_02_d52a((*(RECORD04 far * near *)&abs_03_1add_b),((void (far *)(void))cb_04_b430),getmsg(ENTR7));
+  prfmsg(HITENTR); outprf(imp_usrnum); imp_usrptr->substt=15;
+ } else { prfmsg(COMMIT); outprf(imp_usrnum); }
  return 0;
 }

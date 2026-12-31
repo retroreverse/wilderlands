@@ -1,5 +1,6 @@
 #include <dos.h>
 #include <stddef.h>
+#include "../WLDMSG.H"
 /* Address-based reconstruction of NE segment 2:32d0..4be9.
  * Compile twice: PART02_SHOP selects the shop translation unit; the default
  * selects all remaining functions. See build/part02/verify02.py.
@@ -100,7 +101,7 @@ int far _loadds wld_02_3709(void)
  if(wld_02_904b()) {
   wld_02_e505(); wld_02_e60d();
   if(sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1c9a)))) {
-   prfmsg(61); outprf(usrnum); return 0;
+   prfmsg(TELELOC); outprf(usrnum); return 0;
   }
  }
  if(sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1c9f))) && sameas(margv[2],((char far *)MK_FP(_DS,abs_03_1ca5))) && sameas(margv[3],((char far *)MK_FP(_DS,abs_03_1ca8)))) item=0xe8;
@@ -115,8 +116,8 @@ int far _loadds wld_02_3709(void)
  else if(sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1cfd)))) item=0x13e;
  else found=0;
  if(found) {
-  wld_02_d492((*(RECORD02 far * near *)&abs_03_1add),getmsg(1226));
-  wld_02_d52a((*(RECORD02 far * near *)&abs_03_1add),&wld_04_0000[item],getmsg(1373));
+  wld_02_d492((*(RECORD02 far * near *)&abs_03_1add),getmsg(TELEP));
+  wld_02_d52a((*(RECORD02 far * near *)&abs_03_1add),&wld_04_0000[item],getmsg(TELPRT));
   return 0;
  }
  return 1;
@@ -126,8 +127,8 @@ extern char near abs_03_1d07[];
 int far _loadds wld_02_3a1b(void)
 {
  if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1d07)))) {
-  wld_02_d492((*(RECORD02 far * near *)&abs_03_1add),getmsg(1374));
-  wld_02_d52a((*(RECORD02 far * near *)&abs_03_1add),&wld_04_0000[3],getmsg(1373));
+  wld_02_d492((*(RECORD02 far * near *)&abs_03_1add),getmsg(TELPRT1));
+  wld_02_d52a((*(RECORD02 far * near *)&abs_03_1add),&wld_04_0000[3],getmsg(TELPRT));
   return 0;
  }
  return 1;
@@ -190,7 +191,7 @@ int far _loadds wld_02_3b27(int choice)
  /* The original leaves this local unset unless a threshold passes. */
  register int eligible;
  if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1d0e))) && sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1d13)))) {
-  if((*(RECORD02 far * near *)&abs_03_1add)->state>1) {prfmsg(1400);outprf(usrnum);return 0;}
+  if((*(RECORD02 far * near *)&abs_03_1add)->state>1) {prfmsg(ALRDYCH);outprf(usrnum);return 0;}
   if(choice==1) {
    (*(RECORD02 far * near *)&abs_03_1add)->avatar=usaptr->sex=='M'?19:20;
    strcpy((*(RECORD02 far * near *)&abs_03_1add)->title,((char far *)MK_FP(_DS,abs_03_1d19)));
@@ -205,7 +206,7 @@ int far _loadds wld_02_3b27(int choice)
    (*(RECORD02 far * near *)&abs_03_1add)->avatar=usaptr->sex=='M'?17:18;
    strcpy((*(RECORD02 far * near *)&abs_03_1add)->title,((char far *)MK_FP(_DS,abs_03_1d26)));
    (*(RECORD02 far * near *)&abs_03_1add)->state=1; (*(RECORD02 far * near *)&abs_03_1add)->kind=3;
-   prfmsg(1419);outprf(usrnum);
+   prfmsg(INCANT);outprf(usrnum);
   }
   if(choice==4) {
    (*(RECORD02 far * near *)&abs_03_1add)->avatar=usaptr->sex=='M'?15:16;
@@ -222,7 +223,7 @@ int far _loadds wld_02_3b27(int choice)
    strcpy((*(RECORD02 far * near *)&abs_03_1add)->title,((char far *)MK_FP(_DS,abs_03_1d3e)));
    (*(RECORD02 far * near *)&abs_03_1add)->state=1; (*(RECORD02 far * near *)&abs_03_1add)->kind=6;
   }
-  prfmsg(1399,(*(RECORD02 far * near *)&abs_03_1add)->title);outprf(usrnum);return 0;
+  prfmsg(ACCEPT,(*(RECORD02 far * near *)&abs_03_1add)->title);outprf(usrnum);return 0;
  }
  if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1d44))) && sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1d4a)))) {
   if((*(RECORD02 far * near *)&abs_03_1add)->state==2 && (*(RECORD02 far * near *)&abs_03_1add)->xp>=500UL) eligible=1;
@@ -266,9 +267,9 @@ int far _loadds wld_02_3b27(int choice)
   if(eligible==1 && (*(RECORD02 far * near *)&abs_03_1add)->kind==choice) {
    (*(RECORD02 far * near *)&abs_03_1add)->state++;
    (*(RECORD02 far * near *)&abs_03_1add)->maxhp= (*(RECORD02 far * near *)&abs_03_1add)->maxhp+wld_02_4411(3,5);
-   prfmsg(1420,(*(RECORD02 far * near *)&abs_03_1add)->state);outprf(usrnum);return 0;
+   prfmsg(UPLEVEL,(*(RECORD02 far * near *)&abs_03_1add)->state);outprf(usrnum);return 0;
   }
-  prfmsg(1421);outprf(usrnum);return 0;
+  prfmsg(NOUPLVL);outprf(usrnum);return 0;
  }
  return 1;
 }
@@ -334,18 +335,18 @@ void far _loadds wld_02_45f1(int amount)
 #pragma option -k
 int far _loadds wld_02_4630(int gold,int item)
 {
- if(gold==0 && item==0) {prfmsg(1508);}
+ if(gold==0 && item==0) {prfmsg(NOTHING);}
  else {
   if(item>0) {
-   if((*(RECORD02 far * near *)&abs_03_1add)->classptr->level>=6) prfmsg(1441);
+   if((*(RECORD02 far * near *)&abs_03_1add)->classptr->level>=6) prfmsg(MNOHOLD);
    else {
     wld_02_e271((*(RECORD02 far * near *)&abs_03_1add)->classptr,&wld_03_14dd[item]);
-    prfmsg(1440,wld_03_14dd[item].name);
+    prfmsg(MNDRP,wld_03_14dd[item].name);
    }
   }
   if(gold>0) {
    item=wld_02_4411(gold,1);
-   prfmsg(1509,item);
+   prfmsg(FOUNDGLD,item);
    wld_02_4581(item,0);
   }
  }
@@ -357,7 +358,7 @@ int far _loadds wld_02_46ef(void)
  if(wld_02_904b()) {
   wld_02_e505(); wld_02_e60d();
   if(sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1c9a)))) {
-   prfmsg(930); outprf(usrnum); return 0;
+   prfmsg(ISLSGN); outprf(usrnum); return 0;
   }
  }
  return 1;
@@ -385,12 +386,12 @@ int far _loadds wld_02_4791(int first,int second,int third)
  if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1d4d))) && sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1d51)))) {
   if((item=wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1]))!=0) {
    wld_02_e231((*(RECORD02 far * near *)&abs_03_1add),item);
-   prfmsg(1156); outprf(usrnum);
+   prfmsg(USEROPE); outprf(usrnum);
    wld_02_d492((*(RECORD02 far * near *)&abs_03_1add),getmsg(first));
    wld_02_d52a((*(RECORD02 far * near *)&abs_03_1add),&wld_04_0000[third],getmsg(second));
    return 0;
   }
-  prfmsg(1155); outprf(usrnum); return 0;
+  prfmsg(NOHAVE); outprf(usrnum); return 0;
  }
  return 1;
 }
@@ -404,15 +405,15 @@ int far _loadds wld_02_489f(void)
   wld_02_e505(); wld_02_e60d();
   if(wld_02_904b() ) {
    if(!sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1d5b)))) return 1;
-   prfmsg(1077); outprf(usrnum); return 0;
+   prfmsg(ALTAR1); outprf(usrnum); return 0;
   } else if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1d61))) &&
       sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1d67))) && (*(RECORD02 far * near *)&abs_03_1add)->state==1) {
     if(wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1])) {
      if((*(RECORD02 far * near *)&abs_03_1add)->kind==2) {
-      prfmsg(1085); outprf(usrnum); (*(RECORD02 far * near *)&abs_03_1add)->state++; return 0;
+      prfmsg(SOLVED); outprf(usrnum); (*(RECORD02 far * near *)&abs_03_1add)->state++; return 0;
      }
-     prfmsg(1084); outprf(usrnum); return 0;
-    } else {prfmsg(1083); outprf(usrnum); return 0;}
+     prfmsg(WRNGALT); outprf(usrnum); return 0;
+    } else {prfmsg(NOSTONE); outprf(usrnum); return 0;}
    }
  }
  return 1;
@@ -423,16 +424,16 @@ int far _loadds wld_02_49ba(void)
  if(margc>1) {
   wld_02_e505(); wld_02_e60d();
   if(wld_02_904b() && sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1d5b)))) {
-    prfmsg(1078); outprf(usrnum); return 0;
+    prfmsg(ALTAR2); outprf(usrnum); return 0;
   }
    if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1d61))) &&
       sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1d67))) && (*(RECORD02 far * near *)&abs_03_1add)->state==1) {
     if(wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1])) {
      if((*(RECORD02 far * near *)&abs_03_1add)->kind==5) {
-      prfmsg(1085); outprf(usrnum); (*(RECORD02 far * near *)&abs_03_1add)->state++; return 0;
+      prfmsg(SOLVED); outprf(usrnum); (*(RECORD02 far * near *)&abs_03_1add)->state++; return 0;
      }
-     prfmsg(1084); outprf(usrnum); return 0;
-    } else {prfmsg(1083); outprf(usrnum); return 0;}
+     prfmsg(WRNGALT); outprf(usrnum); return 0;
+    } else {prfmsg(NOSTONE); outprf(usrnum); return 0;}
    }
  }
  return 1;
@@ -443,16 +444,16 @@ int far _loadds wld_02_4ad2(void)
  if(margc>1) {
   wld_02_e505(); wld_02_e60d();
   if(wld_02_904b() && sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1d5b)))) {
-    prfmsg(1079); outprf(usrnum); return 0;
+    prfmsg(ALTAR3); outprf(usrnum); return 0;
   }
    if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1d61))) &&
       sameas(margv[1],((char far *)MK_FP(_DS,abs_03_1d67))) && (*(RECORD02 far * near *)&abs_03_1add)->state==1) {
     if(wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1])) {
      if((*(RECORD02 far * near *)&abs_03_1add)->kind==3) {
-      prfmsg(1085); outprf(usrnum); (*(RECORD02 far * near *)&abs_03_1add)->state++; return 0;
+      prfmsg(SOLVED); outprf(usrnum); (*(RECORD02 far * near *)&abs_03_1add)->state++; return 0;
      }
-     prfmsg(1084); outprf(usrnum); return 0;
-    } else {prfmsg(1083); outprf(usrnum); return 0;}
+     prfmsg(WRNGALT); outprf(usrnum); return 0;
+    } else {prfmsg(NOSTONE); outprf(usrnum); return 0;}
    }
  }
  return 1;

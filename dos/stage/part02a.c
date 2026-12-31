@@ -1,5 +1,6 @@
 #include <dos.h>
 #include <stddef.h>
+#include "../WLDMSG.H"
 /* Address-based reconstruction of NE segment 2:32d0..4be9.
  * Compile twice: PART02_SHOP selects the shop translation unit; the default
  * selects all remaining functions. See build/part02/verify02.py.
@@ -92,23 +93,23 @@ int far _loadds wld_02_32d0(int choice)
     if(sameas(margv[1],wld_03_14dd[i].name)) {
      int result;
      result=wld_02_445e(wld_03_14dd[i].gold,wld_03_14dd[i].silver);
-     if(result==0) {prfmsg(1473);outprf(usrnum);return 0;}
+     if(result==0) {prfmsg(NOGOLD);outprf(usrnum);return 0;}
      if(result==1) {
       if(wld_03_14dd[i].quantity>0) {
-       prfmsg(1475);outprf(usrnum);
+       prfmsg(SOLD);outprf(usrnum);
        wld_02_44dc(wld_03_14dd[i].gold,wld_03_14dd[i].silver);
        wld_03_14dd[i].quantity=wld_03_14dd[i].quantity-1;
        wld_02_e231((*(RECORD02 far * near *)&abs_03_1add),&wld_03_14dd[i]);
        return 0;
       }
-      prfmsg(1474);outprf(usrnum);return 0;
+      prfmsg(NOSTOCK);outprf(usrnum);return 0;
      }
     }
     i++;
    } while(i<48);
-   prfmsg(1566);outprf(usrnum);return 0;
+   prfmsg(COJ1);outprf(usrnum);return 0;
   }
-  prfmsg(1567);outprf(usrnum);return 0;
+  prfmsg(COJ2);outprf(usrnum);return 0;
  }
  if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1c8f)))) {
   if((object=wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1]))!=0) {
@@ -117,11 +118,11 @@ int far _loadds wld_02_32d0(int choice)
     if(sameas(*(char far * far *)object,wld_03_14dd[i].name) && wld_03_14dd[i].type==choice) {
      if(wld_03_14dd[i].type==1) {
       if(sameas(*(char far * far *)object,(*(RECORD02 far * near *)&abs_03_1add)->weapon)) {
-       prfmsg(1494);outprf(usrnum);return 0;
+       prfmsg(BDISA);outprf(usrnum);return 0;
       }
      } else if(wld_03_14dd[i].type==2) {
       if(sameas(*(char far * far *)object,(*(RECORD02 far * near *)&abs_03_1add)->armor)) {
-       prfmsg(1495);outprf(usrnum);return 0;
+       prfmsg(BREMOV);outprf(usrnum);return 0;
       }
      }
     }
@@ -131,22 +132,22 @@ int far _loadds wld_02_32d0(int choice)
   do {
    if(sameas(margv[1],wld_03_14dd[i].name) && wld_03_14dd[i].type==choice) {
     wld_02_e505();wld_02_e60d();
-    if(!wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1])) {prfmsg(1478);outprf(usrnum);return 0;}
+    if(!wld_02_e01f((*(RECORD02 far * near *)&abs_03_1add),margv[1])) {prfmsg(YOUDONT);outprf(usrnum);return 0;}
     wld_03_14dd[i].quantity=wld_03_14dd[i].quantity+1;
     wld_02_4581(wld_03_14dd[i].gold/2,wld_03_14dd[i].silver/2);
-    prfmsg(1477);outprf(usrnum);return 0;
+    prfmsg(SELL);outprf(usrnum);return 0;
    }
    i++;
   }while(i<48);
-  prfmsg(1476);outprf(usrnum);return 0;
+  prfmsg(NOPRICE);outprf(usrnum);return 0;
  }
  if(sameas(margv[0],((char far *)MK_FP(_DS,abs_03_1c94)))) {
   btupmt(usrnum,0);
-  prfmsg(1471);outprf(usrnum);
+  prfmsg(STOCKHDR);outprf(usrnum);
   i=0;
   do {
    if(wld_03_14dd[i].type==choice && wld_03_14dd[i].quantity>0) {
-    prfmsg(1472,wld_02_e7ae(wld_03_14dd[i].name),wld_03_14dd[i].quantity,wld_03_14dd[i].gold,wld_03_14dd[i].silver);
+    prfmsg(STOCKMSG,wld_02_e7ae(wld_03_14dd[i].name),wld_03_14dd[i].quantity,wld_03_14dd[i].gold,wld_03_14dd[i].silver);
     outprf(usrnum);
    }
    i++;

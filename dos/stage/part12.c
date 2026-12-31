@@ -2,6 +2,7 @@
 #include "majorbbs.h"
 #include <ctype.h>
 #include <dos.h>
+#include "../WLDMSG.H"
 /* Partial shared ABI. Unrecovered fields intentionally remain opaque.
  * Address labels are analyst names, not original symbols. */
 typedef char wld_int_must_be_16[(sizeof(int)==2)?1:-1];
@@ -190,28 +191,28 @@ extern Command near command_table[];
 void far _loadds wld_02_e911(void) {
  Command far *cmd; char far *p;
  if(margc==0) {
-  if(usrptr->flags&0x8000L) prf(str_0x2022); else prfmsg(1095);
+  if(usrptr->flags&0x8000L) prf(str_0x2022); else prfmsg(TYHELP);
   outprf(usrnum); return;
  }
  for(p=margv[0];*p;p++) *p=tolower((unsigned char)*p);
  if(!(*(R far * near *)&abs_03_1add)->location->check()) return;
  do {
  if((cmd=wld_02_e830(margv[0],command_table,337))!=0) {
-  if(cmd->permission && !hasmkey(5)) { prfmsg(1094); howbuy(); outprf(usrnum); return; }
+  if(cmd->permission && !hasmkey(5)) { prfmsg(MUSTBL); howbuy(); outprf(usrnum); return; }
   if(cmd->permission==3 && !(usrptr->flags&0x40L)) {
-   prfmsg(1091); break;
+   prfmsg(HEYGIV); break;
   }
   cmd->run(); return;
  }
  switch(margc) {
-  case 1: prfmsg(1091); break;
-  case 2: prfmsg(1090,margv[0],margv[1]); break;
-  case 3: prfmsg(1089); break;
-  case 4: prfmsg(1088,margv[0],margv[1],margv[2],margv[3]); break;
-  default: prfmsg(1087); break;
+  case 1: prfmsg(HEYGIV); break;
+  case 2: prfmsg(WHYTHT,margv[0],margv[1]); break;
+  case 3: prfmsg(WHAGAB); break;
+  case 4: prfmsg(SEREXP,margv[0],margv[1],margv[2],margv[3]); break;
+  default: prfmsg(UHHUH); break;
  }
  } while(0);
- outprf(usrnum); prfmsg(1086,(*(R far * near *)&abs_03_1add)->name+0x14); wld_02_d09e();
+ outprf(usrnum); prfmsg(LOOKCN,(*(R far * near *)&abs_03_1add)->name+0x14); wld_02_d09e();
 }
 #pragma option -k-
 extern unsigned near abs_03_0df3;
