@@ -1395,7 +1395,6 @@ extern usrptr__p10 usrptr_t3;
 
 /*
  * Initialize wilderlands.
- * Original address: 02:0000.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -1418,7 +1417,6 @@ void far _loadds initialize_wilderlands()
 
 /*
  * Process player input. The repeated state test follows the original (sic).
- * Original address: 02:00BF.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -1886,7 +1884,6 @@ int far _loadds process_player_input()
 
 /*
  * Create player record.
- * Original address: 02:1483.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -1930,7 +1927,6 @@ int far _loadds create_player_record(int user)
 
 /*
  * Load player record.
- * Original address: 02:1648.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -1970,7 +1966,6 @@ int far _loadds load_player_record(register int user)
 
 /*
  * Save departing player.
- * Original address: 02:17B0.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -1997,7 +1992,6 @@ void far _loadds save_departing_player()
 
 /*
  * Count player item weight.
- * Original address: 02:1876.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2018,7 +2012,6 @@ int far _loadds count_player_item_weight()
 
 /*
  * Count location items.
- * Original address: 02:18F2.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2039,7 +2032,6 @@ int far _loadds count_location_items()
 
 /*
  * Delete player record.
- * Original address: 02:1954.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2058,7 +2050,6 @@ void far _loadds delete_player_record(void far *key)
 
 /*
  * Close wilderlands.
- * Original address: 02:198F.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2076,7 +2067,6 @@ void far _loadds close_wilderlands()
 
 /*
  * Announce wilderlands login.
- * Original address: 02:19B7.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2096,7 +2086,6 @@ int far _loadds announce_wld_login()
 
 /*
  * Handle the attack command. The constant-false loop preserves the compiler cleanup boundary (sic).
- * Original address: 02:19EA.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2207,7 +2196,6 @@ int far _loadds command_attack()
 
 /*
  * Handle the follow command.
- * Original address: 02:1FB7.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2245,7 +2233,6 @@ int far _loadds command_follow()
 
 /*
  * Resolve weapon attack.
- * Original address: 02:20BD.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2358,7 +2345,6 @@ void far _loadds resolve_weapon_attack(int input, char far *weapon)
 
 /*
  * Damage target player.
- * Original address: 02:25F1.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2393,7 +2379,6 @@ void far _loadds damage_target_player(int damage)
 
 /*
  * Damage current player.
- * Original address: 02:2710.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2422,7 +2407,6 @@ void far _loadds damage_current_player(int damage)
 
 /*
  * Run the in the library encounter.
- * Original address: 02:27C7.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2472,7 +2456,6 @@ int far _loadds visit_in_the_library()
 
 /*
  * Run the inside the boars tusk inn encounter.
- * Original address: 02:28D9.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2544,7 +2527,6 @@ int far _loadds visit_inside_the_boars_02_28d9()
 
 /*
  * Run the in the pub encounter.
- * Original address: 02:2BD0.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2606,7 +2588,6 @@ int far _loadds visit_in_the_pub()
 
 /*
  * Run the in the bank of alcabeth encounter.
- * Original address: 02:2E33.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2680,7 +2661,6 @@ int far _loadds visit_in_the_bank_of_alcabeth()
 
 /*
  * Run the in the spell shoppe encounter.
- * Original address: 02:3264.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2703,7 +2683,6 @@ int far _loadds visit_in_the_spell_shoppe(void)
 
 /*
  * Run the in the general store encounter.
- * Original address: 02:327F.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2726,7 +2705,6 @@ int far _loadds visit_in_the_general_store(void)
 
 /*
  * Run the in the armory encounter.
- * Original address: 02:329A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2749,7 +2727,6 @@ int far _loadds visit_in_the_armory(void)
 
 /*
  * Run the in the weaponry encounter.
- * Original address: 02:32B5.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2772,7 +2749,6 @@ int far _loadds visit_in_the_weaponry(void)
 
 /*
  * Handle shop transaction.
- * Original address: 02:32D0.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2854,7 +2830,6 @@ int far _loadds handle_shop_transaction(int choice)
 
 /*
  * Run the in the city teleport shop encounter.
- * Original address: 02:3709.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2890,7 +2865,6 @@ int far _loadds visit_in_the_city_tele_02_3709(void)
 
 /*
  * Run the at some old ruins encounter.
- * Original address: 02:3A1B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2907,7 +2881,6 @@ int far _loadds visit_at_some_old_ruins(void)
 
 /*
  * Run the in the northern rangers hall encounter.
- * Original address: 02:3A85.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2922,7 +2895,6 @@ int far _loadds visit_in_the_northern_02_3a85(void)
 
 /*
  * Run the in the northern thieves hall encounter.
- * Original address: 02:3AA0.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2937,7 +2909,6 @@ int far _loadds visit_in_the_northern_02_3aa0(void)
 
 /*
  * Run the in the eastern mages hall encounter.
- * Original address: 02:3ABB.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2952,7 +2923,6 @@ int far _loadds visit_in_the_eastern_m_02_3abb(void)
 
 /*
  * Run the in the western warriors hall encounter.
- * Original address: 02:3AD6.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2967,7 +2937,6 @@ int far _loadds visit_in_the_western_w_02_3ad6(void)
 
 /*
  * Run the in the southern clerical temple encounter.
- * Original address: 02:3AF1.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2982,7 +2951,6 @@ int far _loadds visit_in_the_southern_02_3af1(void)
 
 /*
  * Run the in the eastern druidic hall encounter.
- * Original address: 02:3B0C.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -2997,7 +2965,6 @@ int far _loadds visit_in_the_eastern_d_02_3b0c(void)
 
 /*
  * Handle character creation.
- * Original address: 02:3B27.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3093,7 +3060,6 @@ int far _loadds handle_character_creation(int choice)
 
 /*
  * Roll dice.
- * Original address: 02:4411.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3118,7 +3084,6 @@ int far _loadds roll_dice(int sides, int count)
 
 /*
  * Can afford price.
- * Original address: 02:445E.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3140,7 +3105,6 @@ int far _loadds can_afford_price(int gold, int silver)
 
 /*
  * Spend player money.
- * Original address: 02:44DC.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3163,7 +3127,6 @@ void far _loadds spend_player_money(int gold, int silver)
 
 /*
  * Award player money.
- * Original address: 02:4581.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3179,7 +3142,6 @@ void far _loadds award_player_money(int gold, int silver)
 
 /*
  * Restore player health.
- * Original address: 02:45F1.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3192,7 +3154,6 @@ void far _loadds restore_player_health(int amount)
 
 /*
  * Check purchase level.
- * Original address: 02:4630.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3220,7 +3181,6 @@ int far _loadds check_purchase_level(int gold,int item)
 
 /*
  * Run the on an island encounter.
- * Original address: 02:46EF.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3240,7 +3200,6 @@ int far _loadds visit_on_an_island(void)
 
 /*
  * Run the by cliff encounter.
- * Original address: 02:4749.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3257,7 +3216,6 @@ int far _loadds visit_by_cliff(void)
 
 /*
  * Run the at the bottom of cliff encounter.
- * Original address: 02:476D.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3274,7 +3232,6 @@ int far _loadds visit_at_the_bottom_of_cliff(void)
 
 /*
  * Match shop request.
- * Original address: 02:4791.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3300,7 +3257,6 @@ int far _loadds match_shop_request(int first,int second,int third)
 
 /*
  * Run the by an altar encounter.
- * Original address: 02:489F.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3331,7 +3287,6 @@ int far _loadds visit_by_an_altar_489f(void)
 
 /*
  * Run the by an altar encounter.
- * Original address: 02:49BA.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3362,7 +3317,6 @@ int far _loadds visit_by_an_altar_49ba(void)
 
 /*
  * Run the by an altar encounter.
- * Original address: 02:4AD2.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3393,7 +3347,6 @@ int far _loadds visit_by_an_altar_4ad2(void)
 
 /*
  * Run the by an altar encounter.
- * Original address: 02:4BEA.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3430,7 +3383,6 @@ int far _loadds visit_by_an_altar(void)
 
 /*
  * Run the by an altar encounter.
- * Original address: 02:4D02.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3467,7 +3419,6 @@ int far _loadds visit_by_an_altar_4d02(void)
 
 /*
  * Run the by an altar encounter.
- * Original address: 02:4E1A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3504,7 +3455,6 @@ int far _loadds visit_by_an_altar_4e1a(void)
 
 /*
  * Run the in park encounter.
- * Original address: 02:4F32.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3523,7 +3473,6 @@ int far _loadds visit_in_park(void)
 
 /*
  * Run the in the casino encounter.
- * Original address: 02:4FD2.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3558,7 +3507,6 @@ int far _loadds visit_in_the_casino(void)
 
 /*
  * Run the in corridor encounter.
- * Original address: 02:5118.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3583,7 +3531,6 @@ int far _loadds visit_in_corridor(void)
 
 /*
  * Run the at dead end encounter.
- * Original address: 02:5219.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3603,7 +3550,6 @@ int far _loadds visit_at_dead_end(void)
 
 /*
  * Run the on ship encounter.
- * Original address: 02:52B3.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3628,7 +3574,6 @@ int far _loadds visit_on_ship(void)
 
 /*
  * Run the by small altar encounter.
- * Original address: 02:53A4.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3651,7 +3596,6 @@ int far _loadds visit_by_small_altar(void)
 
 /*
  * Run the by portcullis encounter.
- * Original address: 02:54D6.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3670,7 +3614,6 @@ int far _loadds visit_by_portcullis(void)
 
 /*
  * Run the in courtyard encounter.
- * Original address: 02:5588.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3689,7 +3632,6 @@ int far _loadds visit_in_courtyard(void)
 
 /*
  * Run the in octagonal room encounter.
- * Original address: 02:563A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3715,7 +3657,6 @@ int far _loadds visit_in_octagonal_room(void)
 
 /*
  * Run the on rock outcropping encounter.
- * Original address: 02:5771.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3746,7 +3687,6 @@ int far _loadds visit_on_rock_outcropping(void)
 
 /*
  * Run the in strange room encounter.
- * Original address: 02:5936.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3776,7 +3716,6 @@ int far _loadds visit_in_strange_room(void)
 
 /*
  * Run the by fountain encounter.
- * Original address: 02:5AAB.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3805,7 +3744,6 @@ int far _loadds visit_by_fountain(void)
 
 /*
  * Run the in misty forest encounter.
- * Original address: 02:5BBA.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3829,7 +3767,6 @@ int far _loadds visit_in_misty_forest(void)
 
 /*
  * Run the in tunnel encounter.
- * Original address: 02:5CA0.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3848,7 +3785,6 @@ int far _loadds visit_in_tunnel(void)
 
 /*
  * Run the near large tree encounter.
- * Original address: 02:5D52.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3865,7 +3801,6 @@ int far _loadds visit_near_large_tree(void)
 
 /*
  * Run the in passageway encounter.
- * Original address: 02:5DE8.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3882,7 +3817,6 @@ int far _loadds visit_in_passageway(void)
 
 /*
  * Run the in mansion encounter.
- * Original address: 02:5E7E.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3904,7 +3838,6 @@ int far _loadds visit_in_mansion(void)
 
 /*
  * Run the in mansion encounter.
- * Original address: 02:5F5C.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3923,7 +3856,6 @@ int far _loadds visit_in_mansion_5f5c(void)
 
 /*
  * Run the in dark room encounter.
- * Original address: 02:600E.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3944,7 +3876,6 @@ int far _loadds visit_in_dark_room(void)
 
 /*
  * Run the on porch encounter.
- * Original address: 02:6075.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3963,7 +3894,6 @@ int far _loadds visit_on_porch(void)
 
 /*
  * Run the in small library encounter.
- * Original address: 02:6127.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3982,7 +3912,6 @@ int far _loadds visit_in_small_library(void)
 
 /*
  * Handle the save command.
- * Original address: 02:61D9.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -3996,7 +3925,6 @@ int far _loadds command_save(void)
 
 /*
  * Handle the forage command.
- * Original address: 02:61FC.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4016,7 +3944,6 @@ int far _loadds command_forage(void)
 
 /*
  * Handle the halastrom command.
- * Original address: 02:628F.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4036,7 +3963,6 @@ int far _loadds command_halastrom(void)
 
 /*
  * Handle the raetem command.
- * Original address: 02:62F8.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4056,7 +3982,6 @@ int far _loadds command_raetem(void)
 
 /*
  * Handle the kadasim command.
- * Original address: 02:6361.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4076,7 +4001,6 @@ int far _loadds command_kadasim(void)
 
 /*
  * Handle the taverse command.
- * Original address: 02:63CA.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4096,7 +4020,6 @@ int far _loadds command_taverse(void)
 
 /*
  * Handle the dienve command.
- * Original address: 02:6433.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4116,7 +4039,6 @@ int far _loadds command_dienve(void)
 
 /*
  * Handle the dothyel command.
- * Original address: 02:64AA.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4136,7 +4058,6 @@ int far _loadds command_dothyel(void)
 
 /*
  * Cast healing spell.
- * Original address: 02:6521.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4177,7 +4098,6 @@ int far _loadds cast_healing_spell(register int amount)
 
 /*
  * Handle the besod command.
- * Original address: 02:6663.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4201,7 +4121,6 @@ int far _loadds command_besod(void)
 
 /*
  * Handle the uthvas command.
- * Original address: 02:6744.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4222,7 +4141,6 @@ int far _loadds command_uthvas(void)
 
 /*
  * Handle the nathrak command.
- * Original address: 02:67BE.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4246,7 +4164,6 @@ int far _loadds command_nathrak(void)
 
 /*
  * Handle the wubwah command.
- * Original address: 02:6898.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4267,7 +4184,6 @@ int far _loadds command_wubwah(void)
 
 /*
  * Handle the septu command.
- * Original address: 02:6911.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4288,7 +4204,6 @@ int far _loadds command_septu(void)
 
 /*
  * Handle the thoram command.
- * Original address: 02:698A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4309,7 +4224,6 @@ int far _loadds command_thoram(void)
 
 /*
  * Handle the kasha command.
- * Original address: 02:6A03.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4334,7 +4248,6 @@ int far _loadds command_kasha(void)
 
 /*
  * Handle the panosal command.
- * Original address: 02:6AA7.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4354,7 +4267,6 @@ int far _loadds command_panosal(void)
 
 /*
  * Handle the eat command.
- * Original address: 02:6B11.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4375,7 +4287,6 @@ int far _loadds command_eat(void)
 
 /*
  * Handle the drink command.
- * Original address: 02:6C21.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4396,7 +4307,6 @@ int far _loadds command_drink(void)
 
 /*
  * Handle the sotol command.
- * Original address: 02:6CF4.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4417,7 +4327,6 @@ int far _loadds command_sotol(void)
 
 /*
  * Handle the rest command.
- * Original address: 02:6D78.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4435,7 +4344,6 @@ int far _loadds command_rest(void)
 
 /*
  * Handle the commit command.
- * Original address: 02:6DEA.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4454,7 +4362,6 @@ int far _loadds command_commit(void)
 
 /*
  * Handle the applaud command.
- * Original address: 02:6EAF.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4470,7 +4377,6 @@ int far _loadds command_applaud(void)
 
 /*
  * Handle the giggle command.
- * Original address: 02:6EF8.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4486,7 +4392,6 @@ int far _loadds command_giggle(void)
 
 /*
  * Handle the jump command.
- * Original address: 02:6F36.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4502,7 +4407,6 @@ int far _loadds command_jump(void)
 
 /*
  * Handle the laugh command.
- * Original address: 02:6F74.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4518,7 +4422,6 @@ int far _loadds command_laugh(void)
 
 /*
  * Handle the shrug command.
- * Original address: 02:6FB2.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4534,7 +4437,6 @@ int far _loadds command_shrug(void)
 
 /*
  * Handle the lie command.
- * Original address: 02:6FFB.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4550,7 +4452,6 @@ int far _loadds command_lie(void)
 
 /*
  * Handle the choke command.
- * Original address: 02:7039.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4566,7 +4467,6 @@ int far _loadds command_choke(void)
 
 /*
  * Handle the sit command.
- * Original address: 02:7077.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4582,7 +4482,6 @@ int far _loadds command_sit(void)
 
 /*
  * Handle the grovel command.
- * Original address: 02:70B5.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4598,7 +4497,6 @@ int far _loadds command_grovel(void)
 
 /*
  * Handle the sneer command.
- * Original address: 02:70FE.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4614,7 +4512,6 @@ int far _loadds command_sneer(void)
 
 /*
  * Handle the cackle command.
- * Original address: 02:713C.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4630,7 +4527,6 @@ int far _loadds command_cackle(void)
 
 /*
  * Handle the curse command.
- * Original address: 02:717A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4650,7 +4546,6 @@ int far _loadds command_curse(void)
 
 /*
  * Handle the chortle command.
- * Original address: 02:71D7.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4670,7 +4565,6 @@ int far _loadds command_chortle(void)
 
 /*
  * Handle the beg command.
- * Original address: 02:7229.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4690,7 +4584,6 @@ int far _loadds command_beg(void)
 
 /*
  * Handle the cheer command.
- * Original address: 02:727B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4710,7 +4603,6 @@ int far _loadds command_cheer(void)
 
 /*
  * Handle the blush command.
- * Original address: 02:72CD.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4726,7 +4618,6 @@ int far _loadds command_blush(void)
 
 /*
  * Handle the gasp command.
- * Original address: 02:730B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4742,7 +4633,6 @@ int far _loadds command_gasp(void)
 
 /*
  * Handle the cower command.
- * Original address: 02:7349.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4758,7 +4648,6 @@ int far _loadds command_cower(void)
 
 /*
  * Handle the bow command.
- * Original address: 02:7387.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4774,7 +4663,6 @@ int far _loadds command_bow(void)
 
 /*
  * Handle the smirk command.
- * Original address: 02:73C5.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4790,7 +4678,6 @@ int far _loadds command_smirk(void)
 
 /*
  * Handle the chivalry command.
- * Original address: 02:740E.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4806,7 +4693,6 @@ int far _loadds command_chivalry(void)
 
 /*
  * Handle the boo command.
- * Original address: 02:744C.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4822,7 +4708,6 @@ int far _loadds command_boo(void)
 
 /*
  * Handle the hiss command.
- * Original address: 02:748A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4838,7 +4723,6 @@ int far _loadds command_hiss(void)
 
 /*
  * Handle the frown command.
- * Original address: 02:74C8.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4854,7 +4738,6 @@ int far _loadds command_frown(void)
 
 /*
  * Handle the snarl command.
- * Original address: 02:7506.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4874,7 +4757,6 @@ int far _loadds command_snarl(void)
 
 /*
  * Handle the pout command.
- * Original address: 02:7558.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4894,7 +4776,6 @@ int far _loadds command_pout(void)
 
 /*
  * Handle the growl command.
- * Original address: 02:75AA.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4910,7 +4791,6 @@ int far _loadds command_growl(void)
 
 /*
  * Handle the grunt command.
- * Original address: 02:75E8.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4926,7 +4806,6 @@ int far _loadds command_grunt(void)
 
 /*
  * Handle the smile command.
- * Original address: 02:7626.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4942,7 +4821,6 @@ int far _loadds command_smile(void)
 
 /*
  * Handle the grin command.
- * Original address: 02:7664.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4958,7 +4836,6 @@ int far _loadds command_grin(void)
 
 /*
  * Handle the dance command.
- * Original address: 02:76AD.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4974,7 +4851,6 @@ int far _loadds command_dance(void)
 
 /*
  * Handle the sigh command.
- * Original address: 02:76EB.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -4990,7 +4866,6 @@ int far _loadds command_sigh(void)
 
 /*
  * Handle the sing command.
- * Original address: 02:7729.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5006,7 +4881,6 @@ int far _loadds command_sing(void)
 
 /*
  * Handle the sneeze command.
- * Original address: 02:7767.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5022,7 +4896,6 @@ int far _loadds command_sneeze(void)
 
 /*
  * Handle the fuss command.
- * Original address: 02:77A5.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5038,7 +4911,6 @@ int far _loadds command_fuss(void)
 
 /*
  * Handle the smoke command.
- * Original address: 02:77E3.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5054,7 +4926,6 @@ int far _loadds command_smoke(void)
 
 /*
  * Handle the spit command.
- * Original address: 02:782C.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5070,7 +4941,6 @@ int far _loadds command_spit(void)
 
 /*
  * Handle the snicker command.
- * Original address: 02:786A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5086,7 +4956,6 @@ int far _loadds command_snicker(void)
 
 /*
  * Handle the groan command.
- * Original address: 02:78B3.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5102,7 +4971,6 @@ int far _loadds command_groan(void)
 
 /*
  * Handle the moan command.
- * Original address: 02:78F1.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5122,7 +4990,6 @@ int far _loadds command_moan(void)
 
 /*
  * Handle the belch command.
- * Original address: 02:7943.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5138,7 +5005,6 @@ int far _loadds command_belch(void)
 
 /*
  * Handle the fart command.
- * Original address: 02:7981.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5154,7 +5020,6 @@ int far _loadds command_fart(void)
 
 /*
  * Handle the yawn command.
- * Original address: 02:79BF.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5170,7 +5035,6 @@ int far _loadds command_yawn(void)
 
 /*
  * Handle the redeyes command.
- * Original address: 02:79FD.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5186,7 +5050,6 @@ int far _loadds command_redeyes(void)
 
 /*
  * Handle the nod command.
- * Original address: 02:7A3B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5202,7 +5065,6 @@ int far _loadds command_nod(void)
 
 /*
  * Handle the bet command.
- * Original address: 02:7A79.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5218,7 +5080,6 @@ int far _loadds command_bet(void)
 
 /*
  * Handle the buy command.
- * Original address: 02:7AB7.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5234,7 +5095,6 @@ int far _loadds command_buy(void)
 
 /*
  * Handle the commune command.
- * Original address: 02:7AF5.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5250,7 +5110,6 @@ int far _loadds command_commune(void)
 
 /*
  * Handle the act command.
- * Original address: 02:7B33.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5266,7 +5125,6 @@ int far _loadds command_act(void)
 
 /*
  * Handle the barf command.
- * Original address: 02:7B71.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5282,7 +5140,6 @@ int far _loadds command_barf(void)
 
 /*
  * Handle the stomp command.
- * Original address: 02:7BAF.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5298,7 +5155,6 @@ int far _loadds command_stomp(void)
 
 /*
  * Handle the bawl command.
- * Original address: 02:7BED.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5318,7 +5174,6 @@ int far _loadds command_bawl(void)
 
 /*
  * Handle the cough command.
- * Original address: 02:7C3F.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5334,7 +5189,6 @@ int far _loadds command_cough(void)
 
 /*
  * Handle the chuckle command.
- * Original address: 02:7C7D.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5350,7 +5204,6 @@ int far _loadds command_chuckle(void)
 
 /*
  * Handle the whistle command.
- * Original address: 02:7CC6.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5366,7 +5219,6 @@ int far _loadds command_whistle(void)
 
 /*
  * Handle the hum command.
- * Original address: 02:7D04.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5382,7 +5234,6 @@ int far _loadds command_hum(void)
 
 /*
  * Handle the blink command.
- * Original address: 02:7D42.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5398,7 +5249,6 @@ int far _loadds command_blink(void)
 
 /*
  * Handle the sniff command.
- * Original address: 02:7D8B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5418,7 +5268,6 @@ int far _loadds command_sniff(void)
 
 /*
  * Handle the snore command.
- * Original address: 02:7DDD.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5434,7 +5283,6 @@ int far _loadds command_snore(void)
 
 /*
  * Handle the list command.
- * Original address: 02:7E1B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5452,7 +5300,6 @@ int far _loadds command_list(void)
 
 /*
  * Handle the help command.
- * Original address: 02:7E82.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5563,7 +5410,6 @@ int far _loadds command_help(void)
 
 /*
  * Handle the brief command.
- * Original address: 02:8236.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5578,7 +5424,6 @@ int far _loadds command_brief(void)
 
 /*
  * Handle the full command.
- * Original address: 02:8262.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5593,7 +5438,6 @@ int far _loadds command_full(void)
 
 /*
  * Handle the exp command.
- * Original address: 02:828E.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5607,7 +5451,6 @@ int far _loadds command_exp(void)
 
 /*
  * Handle the gold command.
- * Original address: 02:82CF.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5623,7 +5466,6 @@ int far _loadds command_gold(void)
 
 /*
  * Handle the hits command.
- * Original address: 02:832B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5639,7 +5481,6 @@ int far _loadds command_hits(void)
 
 /*
  * Handle the statistics command.
- * Original address: 02:8386.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5668,7 +5509,6 @@ int far _loadds command_statistics(void)
 
 /*
  * Handle the heavens command.
- * Original address: 02:8568.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5699,7 +5539,6 @@ int far _loadds command_heavens(void)
 
 /*
  * Handle the ready command.
- * Original address: 02:8664.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5739,7 +5578,6 @@ int far _loadds command_ready(void)
 
 /*
  * Handle the disarm command.
- * Original address: 02:8828.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5761,7 +5599,6 @@ int far _loadds command_disarm(void)
 
 /*
  * Handle the wear command.
- * Original address: 02:88D4.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5801,7 +5638,6 @@ int far _loadds command_wear(void)
 
 /*
  * Handle the remove command.
- * Original address: 02:8AEB.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5823,7 +5659,6 @@ int far _loadds command_remove(void)
 
 /*
  * Handle the conjure command.
- * Original address: 02:8B8C.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5856,7 +5691,6 @@ int far _loadds command_conjure(void)
 
 /*
  * Handle the destroy command.
- * Original address: 02:8C2B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5873,7 +5707,6 @@ void far _loadds command_destroy(void)
 
 /*
  * Handle the make command.
- * Original address: 02:8CCC.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5895,7 +5728,6 @@ int far _loadds command_make(void)
 
 /*
  * Handle the god command.
- * Original address: 02:8DAD.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5911,7 +5743,6 @@ int far _loadds command_god(void)
 
 /*
  * Handle the quake command.
- * Original address: 02:8DFD.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5925,7 +5756,6 @@ int far _loadds command_quake(void)
 
 /*
  * Handle the broadcast command.
- * Original address: 02:8E2E.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5939,7 +5769,6 @@ int far _loadds command_broadcast(void)
 
 /*
  * Handle the fairy command.
- * Original address: 02:8E75.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5956,7 +5785,6 @@ int far _loadds command_fairy(void)
 
 /*
  * Handle the bless command.
- * Original address: 02:8F0D.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5974,7 +5802,6 @@ int far _loadds command_bless(void)
 
 /*
  * Handle the vision command.
- * Original address: 02:8FA8.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -5991,7 +5818,6 @@ int far _loadds command_vision(void)
 
 /*
  * Allow default action.
- * Original address: 02:9040.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6001,7 +5827,6 @@ int far _loadds allow_default_action(void) { return 1; }
 
 /*
  * Is interaction verb.
- * Original address: 02:904B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6018,7 +5843,6 @@ int far _loadds is_interaction_verb(void)
 
 /*
  * Handle player interaction.
- * Original address: 02:90D6.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6070,7 +5894,6 @@ int far _loadds handle_player_interaction(void)
 
 /*
  * Handle the rub command.
- * Original address: 02:93A7.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6094,7 +5917,6 @@ int far _loadds command_rub(void)
 
 /*
  * Handle the concentrate command.
- * Original address: 02:949B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6117,7 +5939,6 @@ int far _loadds command_concentrate(void)
 
 /*
  * Handle the aim command.
- * Original address: 02:95BC.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6141,7 +5962,6 @@ int far _loadds command_aim(void)
 
 /*
  * Run the ruby ring encounter.
- * Original address: 02:96F2.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6164,7 +5984,6 @@ int far _loadds visit_ruby_ring(void)
 
 /*
  * Handle the hide command.
- * Original address: 02:97B9.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6187,7 +6006,6 @@ int far _loadds command_hide(void)
 
 /*
  * Handle the unhide command.
- * Original address: 02:9886.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6204,7 +6022,6 @@ int far _loadds command_unhide(void)
 
 /*
  * Activate amulet first effect.
- * Original address: 02:98C3.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6217,7 +6034,6 @@ int far _loadds activate_amulet_first_effect(void) {
 
 /*
  * Handle the uneektu command.
- * Original address: 02:995D.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6230,7 +6046,6 @@ int far _loadds command_uneektu(void) {
 
 /*
  * Run the golden ring encounter.
- * Original address: 02:99C2.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6242,7 +6057,6 @@ int far _loadds visit_golden_ring(void) {
 
 /*
  * Run the orb encounter.
- * Original address: 02:9A00.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6257,7 +6071,6 @@ int far _loadds visit_orb(void) {
 
 /*
  * Activate amulet second effect.
- * Original address: 02:9A5F.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6270,7 +6083,6 @@ int far _loadds activate_amulet_second_effect(void) {
 
 /*
  * Run the necklace encounter.
- * Original address: 02:9AF8.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6285,7 +6097,6 @@ int far _loadds visit_necklace(void) {
 
 /*
  * Activate wand effect.
- * Original address: 02:9B57.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6310,7 +6121,6 @@ int far _loadds activate_wand_effect(void) {
 
 /*
  * Activate locket effect.
- * Original address: 02:9D57.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6325,7 +6135,6 @@ int far _loadds activate_locket_effect(void) {
 
 /*
  * Run the darken encounter.
- * Original address: 02:9DB6.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6340,7 +6149,6 @@ int far _loadds visit_darken(void) {
 
 /*
  * Activate medallion effect.
- * Original address: 02:9E15.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6357,7 +6165,6 @@ int far _loadds activate_medallion_effect(void) {
 
 /*
  * Activate darken effect.
- * Original address: 02:9EBF.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6379,7 +6186,6 @@ int far _loadds activate_darken_effect(void) {
 
 /*
  * Activate pendant effect.
- * Original address: 02:9FBC.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6395,7 +6201,6 @@ int far _loadds activate_pendant_effect(void) {
 
 /*
  * Run the charm encounter.
- * Original address: 02:A055.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6412,7 +6217,6 @@ int far _loadds visit_charm(void) {
 
 /*
  * Run the darkenrod encounter.
- * Original address: 02:A0FE.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6427,7 +6231,6 @@ int far _loadds visit_darkenrod(void) {
 
 /*
  * Activate darkenrod effect.
- * Original address: 02:A15D.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6444,7 +6247,6 @@ int far _loadds activate_darkenrod_effect(void) {
 
 /*
  * Advance world tick.
- * Original address: 02:A207.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6536,7 +6338,6 @@ void far _loadds advance_world_tick(void) {
 
 /*
  * Adjust player tick health.
- * Original address: 02:A9B6.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6546,7 +6347,6 @@ void far _loadds adjust_player_tick_health(int value) { (*(p09_P09_RECORD far * 
 
 /*
  * Announce player tick event.
- * Original address: 02:A9CD.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6556,7 +6356,6 @@ void far _loadds announce_player_tick_event(void) { prfmsg(NOCAST,(*(p09_P09_REC
 
 /*
  * Handle the direction command.
- * Original address: 02:AA09.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6571,7 +6370,6 @@ int far _loadds command_direction(void) {
 
 /*
  * Handle the whisper command.
- * Original address: 02:AAC2.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6589,7 +6387,6 @@ int far _loadds command_whisper(void) {
 
 /*
  * Handle the bellow command.
- * Original address: 02:AC38.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6606,7 +6403,6 @@ int far _loadds command_bellow(void) {
 
 /*
  * Handle the amble command.
- * Original address: 02:AD7D.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6626,7 +6422,6 @@ int far _loadds command_amble(void) {
 
 /*
  * Handle the ass command.
- * Original address: 02:AF74.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6643,7 +6438,6 @@ int far _loadds command_ass(void)
 
 /*
  * Handle the charm command.
- * Original address: 02:AFA2.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6658,7 +6452,6 @@ int far _loadds command_charm(void)
 
 /*
  * Handle the abuse command.
- * Original address: 02:AFC8.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6673,7 +6466,6 @@ int far _loadds command_abuse(void)
 
 /*
  * Perform social action.
- * Original address: 02:AFEE.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6739,7 +6531,6 @@ int far _loadds perform_social_action(char far *a,char far *b,char far *c,char f
 
 /*
  * Handle the give command.
- * Original address: 02:B44A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6763,7 +6554,6 @@ int far _loadds command_give(void)
 
 /*
  * Give inventory item.
- * Original address: 02:B4FE.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6847,7 +6637,6 @@ int far _loadds give_inventory_item(char far *person,char far *thing)
 
 /*
  * Handle the get command.
- * Original address: 02:B950.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6883,7 +6672,6 @@ int far _loadds command_get(void)
 
 /*
  * Take player item.
- * Original address: 02:BA86.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6954,7 +6742,6 @@ int far _loadds take_player_item(char far *person,char far *thing)
 
 /*
  * Take location item.
- * Original address: 02:BDC7.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -6982,7 +6769,6 @@ int far _loadds take_location_item(char far *s)
 
 /*
  * Handle the empty command.
- * Original address: 02:BEA9.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7009,7 +6795,6 @@ int far _loadds command_empty_bea9(void)
 
 /*
  * Handle the empty command.
- * Original address: 02:BF89.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7036,7 +6821,6 @@ int far _loadds command_empty_bf89(void)
 
 /*
  * Handle the empty command.
- * Original address: 02:C069.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7063,7 +6847,6 @@ int far _loadds command_empty_c069(void)
 
 /*
  * Handle the empty command.
- * Original address: 02:C149.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7090,7 +6873,6 @@ int far _loadds command_empty_c149(void)
 
 /*
  * Handle the empty command.
- * Original address: 02:C229.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7117,7 +6899,6 @@ int far _loadds command_empty_c229(void)
 
 /*
  * Handle the empty command.
- * Original address: 02:C309.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7144,7 +6925,6 @@ int far _loadds command_empty(void)
 
 /*
  * Handle the examine command.
- * Original address: 02:C3E9.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7239,7 +7019,6 @@ int far _loadds command_examine(void)
 
 /*
  * Handle the push command.
- * Original address: 02:C990.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7280,7 +7059,6 @@ int far _loadds command_push(void)
 
 /*
  * Transport target player.
- * Original address: 02:CBD2.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7301,7 +7079,6 @@ int far _loadds transport_target_player(char far *a,char far *b,p10_W10Item far 
 
 /*
  * Handle the drop command.
- * Original address: 02:CC99.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7363,7 +7140,6 @@ int far _loadds command_drop(void)
 
 /*
  * Handle the wink command.
- * Original address: 02:CECC.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7395,7 +7171,6 @@ int far _loadds command_wink(void)
 
 /*
  * Handle the glare command.
- * Original address: 02:CFBD.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7426,7 +7201,6 @@ int far _loadds command_glare(void)
 
 /*
  * Broadcast current location.
- * Original address: 02:D09E.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7444,7 +7218,6 @@ void far _loadds broadcast_current_location(void)
 
 /*
  * Broadcast location mask.
- * Original address: 02:D0FA.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7458,7 +7231,6 @@ void far _loadds broadcast_location_mask(p11_R far *r, long mask) {
 
 /*
  * Broadcast except player.
- * Original address: 02:D16A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7472,7 +7244,6 @@ void far _loadds broadcast_except_player(p11_R far *r) {
 
 /*
  * Broadcast location.
- * Original address: 02:D1D6.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7485,7 +7256,6 @@ void far _loadds broadcast_location(p11_L far *l) {
 
 /*
  * Broadcast online players.
- * Original address: 02:D21B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7498,7 +7268,6 @@ void far _loadds broadcast_online_players(void) {
 
 /*
  * Reset location visit search.
- * Original address: 02:D26A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7509,7 +7278,6 @@ void far _loadds reset_location_visit_search(void) {
 
 /*
  * Open current location exits.
- * Original address: 02:D29F.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7523,7 +7291,6 @@ void far _loadds open_current_location_exits(void) {
 
 /*
  * Close location exits.
- * Original address: 02:D31F.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7539,7 +7306,6 @@ void far _loadds close_location_exits(p11_L far *l) {
 
 /*
  * Find visited location.
- * Original address: 02:D3BC.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7557,7 +7323,6 @@ int far _loadds find_visited_location(p11_L far *l,unsigned n) {
 
 /*
  * Player visibility mask.
- * Original address: 02:D430.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7575,7 +7340,6 @@ long far _loadds player_visibility_mask(long flags) {
 
 /*
  * Remove player from location.
- * Original address: 02:D492.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7592,7 +7356,6 @@ void far _loadds remove_player_from_location(p11_R far *r, char far *s) {
 
 /*
  * Move player to location.
- * Original address: 02:D52A.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7622,7 +7385,6 @@ void far _loadds move_player_to_location(p11_R far *r,p11_L far *l,char far *s) 
 
 /*
  * Display location exits.
- * Original address: 02:D81C.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7642,7 +7404,6 @@ void far _loadds display_location_exits(void) {
 
 /*
  * Display location players.
- * Original address: 02:D8E1.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7669,7 +7430,6 @@ void far _loadds display_location_players(p11_R far *r) {
 
 /*
  * Get item name.
- * Original address: 02:DA47.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7682,7 +7442,6 @@ char far * far _loadds get_item_name(int n) {
 
 /*
  * Handle the empty command.
- * Original address: 02:DA68.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7697,7 +7456,6 @@ int far _loadds command_empty_da68(void) {
 
 /*
  * Display inventory.
- * Original address: 02:DADB.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7718,7 +7476,6 @@ void far _loadds display_inventory(p11_R far *r) {
 
 /*
  * Format indefinite item name.
- * Original address: 02:DBD0.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7732,7 +7489,6 @@ char far * far _loadds format_indefinite_item_name(void far *v) {
 
 /*
  * Format indefinite text.
- * Original address: 02:DC18.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7749,7 +7505,6 @@ char far * far _loadds format_indefinite_text(char far *s) {
 
 /*
  * Display location items.
- * Original address: 02:DC91.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7772,7 +7527,6 @@ void far _loadds display_location_items(p11_R far *r) {
 
 /*
  * Display location monsters.
- * Original address: 02:DD82.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7793,7 +7547,6 @@ void far _loadds display_location_monsters(p11_R far *r) {
 
 /*
  * Get monster name.
- * Original address: 02:DE23.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7808,7 +7561,6 @@ char far * far _loadds get_monster_name(int n) {
 
 /*
  * Format possessive item name.
- * Original address: 02:DE44.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7823,7 +7575,6 @@ char far * far _loadds format_possessive_item_name(void far *v) {
 
 /*
  * Count visible players.
- * Original address: 02:DE7B.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7841,7 +7592,6 @@ int far _loadds count_visible_players(p11_R far *r) {
 
 /*
  * Reset player iteration.
- * Original address: 02:DEED.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7849,7 +7599,6 @@ void far _loadds reset_player_iteration(p12_R far *r) { (*(p12_R far * near *)&(
 
 /*
  * Next visible player.
- * Original address: 02:DF0F.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7864,7 +7613,6 @@ p12_R far * far _loadds next_visible_player(p12_R far *r) {
 
 /*
  * Count location players.
- * Original address: 02:DF83.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7876,7 +7624,6 @@ int far _loadds count_location_players(p12_L far *l) {
 
 /*
  * Shift command left.
- * Original address: 02:DFC1.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7885,7 +7632,6 @@ void far _loadds shift_command_left(void) { int i; for(i=1;i<margc-1;i++) *margn
 
 /*
  * Shift command right.
- * Original address: 02:DFF0.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7894,7 +7640,6 @@ void far _loadds shift_command_right(void) { int i; for(i=3;i<margc-1;i++) *marg
 
 /*
  * Find inventory item.
- * Original address: 02:E01F.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7912,7 +7657,6 @@ p12_L far * far _loadds find_inventory_item(p12_R far *r,char far *s) {
 
 /*
  * Find location item.
- * Original address: 02:E0C1.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7930,7 +7674,6 @@ p12_Item far * far _loadds find_location_item(p12_L far *l,char far *s) {
 
 /*
  * Find and remove location monster.
- * Original address: 02:E167.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7949,7 +7692,6 @@ p12_Skill far * far _loadds find_and_remove_locati_02_e167(p12_L far *l,char far
 
 /*
  * Remove inventory item.
- * Original address: 02:E231.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7962,7 +7704,6 @@ int far _loadds remove_inventory_item(p12_R far *r,p12_L far *l) {
 
 /*
  * Remove location item.
- * Original address: 02:E271.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7975,7 +7716,6 @@ int far _loadds remove_location_item(p12_L far *l,p12_Item far *p) {
 
 /*
  * Remove location monster.
- * Original address: 02:E2B8.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -7989,7 +7729,6 @@ int far _loadds remove_location_monster(p12_L far *l,int id,int value) {
 
 /*
  * Select target player.
- * Original address: 02:E310.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -8006,7 +7745,6 @@ void far * far _loadds select_target_player(char far *s) {
 
 /*
  * Find visible player.
- * Original address: 02:E398.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -8021,7 +7759,6 @@ p12_R far * far _loadds find_visible_player(char far *s) {
 
 /*
  * Find location monster.
- * Original address: 02:E41E.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -8037,7 +7774,6 @@ p12_Skill far * far _loadds find_location_monster(p12_L far *l,char far *s) {
 
 /*
  * Find online player.
- * Original address: 02:E4A4.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -8051,7 +7787,6 @@ p12_R far * far _loadds find_online_player(char far *s) {
 
 /*
  * Strip command articles.
- * Original address: 02:E505.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -8069,7 +7804,6 @@ void far _loadds strip_command_articles(void) {
 
 /*
  * Strip command prepositions.
- * Original address: 02:E60D.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -8087,7 +7821,6 @@ void far _loadds strip_command_prepositions(void) {
 
 /*
  * Capitalize command text.
- * Original address: 02:E7AE.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -8104,7 +7837,6 @@ char far * far _loadds capitalize_command_text(char far *s) {
 
 /*
  * Send catalog message.
- * Original address: 02:E807.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -8116,7 +7848,6 @@ void far _loadds send_catalog_message(int n) { btuxmt(usrnum,getmsg(n)); }
 
 /*
  * Lookup command.
- * Original address: 02:E830.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -8137,7 +7868,6 @@ p12_Command far * far _loadds lookup_command(char far *s,p12_Command far *table,
 
 /*
  * Dispatch player command.
- * Original address: 02:E911.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
@@ -8174,7 +7904,6 @@ void far _loadds dispatch_player_command(void) {
 
 /*
  * Advance command random state.
- * Original address: 02:EB03.
  */
 #pragma option -Od -O -Z- -k
 #pragma pack()
