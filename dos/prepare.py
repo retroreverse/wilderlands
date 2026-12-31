@@ -13,7 +13,7 @@ from hashlib import sha256
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path(os.environ.get('RETRO_WORKSPACE', '.'))
+ROOT = HERE.parent
 sys.path.insert(0, str(HERE / 'gen'))
 import wholedll, implib
 
