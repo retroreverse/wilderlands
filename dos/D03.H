@@ -848,7 +848,7 @@ extern char wld_possessive_item_na_03_0083[30];  /* Data segment 3 at +0x0083 */
 extern char text_empty_00a1[1];  /* String fragment at +0x00A1 in segment 3 */
 extern char wld_command_scratch_buffer[39];  /* Working copy of the player's command */
 extern struct wld_command_record wld_command_dispatch_table[337];  /* Verb, handler and permission for each command */
-extern unsigned wld_command_dispatch_count;
+extern unsigned int wld_command_dispatch_count;
 extern struct wld_monster_catalog_03_0df5_t far wld_monster_catalog_header;  /* Leading bytes of the monster table */
 extern struct wld_monster_catalog_record far wld_monster_catalog;  /* Monster definitions indexed by type */
 extern int far wld_monster_catalog_end;  /* End marker for the monster table */

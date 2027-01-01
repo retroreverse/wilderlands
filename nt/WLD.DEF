@@ -1,0 +1,3 @@
+LIBRARY WLD
+EXPORTS
+    _init__wilder @1

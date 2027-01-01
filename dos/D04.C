@@ -2,6 +2,10 @@
  * Data segment 4 of the original (57561 bytes, 1602 pointers), as C initialisers.
  * Names follow names.json; pointers name their targets.  Text is written as
  * string literals and declared objects with their declared types (gen/typed_data.py). */
+#ifdef GCWINNT
+#pragma option -a1
+#define int short
+#endif
 extern void far visit_in_the_library();
 extern void far visit_inside_the_boars_02_28d9();
 extern void far visit_in_the_pub();

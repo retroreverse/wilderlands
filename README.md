@@ -1,6 +1,6 @@
 # WilderLands I (`WLD.DLL`)
 
-Unified MajorBBS / Worldgroup source repository (DOS + NT + support utilities).
+Unified MajorBBS / Worldgroup source repository (DOS + Worldgroup 3.x NT).
 
 ## Status Summary
 
@@ -8,25 +8,26 @@ Unified MajorBBS / Worldgroup source repository (DOS + NT + support utilities).
 |---|---|
 | **Module / Game** | WilderLands I |
 | **DLL / Binary ID(s)** | `WLD.DLL` |
-| **Version(s)** | MBBS 6.x |
+| **Version(s)** | MBBS 6.x (DOS) + Worldgroup 3.x NT Port |
 | **DOS Platform** | Yes (BC++ 3.1 NE16) |
-| **NT Platform** | No |
-| **DOS Byte-Exact** | Whole-DLL Exact (`cmp -s` exit 0) |
-| **NT Byte-Exact** | N/A |
+| **NT Platform** | Yes (BC++ 5.0 PE32, Worldgroup 3.x NT port) |
+| **DOS Byte-Exact** | Tier 1 — Whole-DLL Exact (`cmp -s` exit 0, SHA-256 `08649262144cfc9a5dde555e56cea5e6a04ebfd7eadc73eb9461f4611c56dbbb`) |
+| **NT Byte-Exact** | N/A (new Worldgroup 3.x NT port; exports `_init__wilder`) |
 | **Humanization** | Full (Paladine-polished) |
-| **Source Unification** | DOS whole-DLL Paladine-humanized byte-exact (`dos/`, `WLD.DLL`) |
+| **Source Unification** | Unified single-source (`dos/` + `nt/` compatibility bridge via `#ifdef GCWINNT`) |
 | **Support Utilities** | None |
 
 ## Build & Verification
 
 ```bash
-python3 build.py                 # build & verify all targets (DOS, NT, utils)
-python3 build.py --target dos    # DOS only (or BUILD_TARGET=dos)
-python3 build.py --target nt     # NT only  (or BUILD_TARGET=nt)
-python3 build.py --target utils  # support utilities only
+python3 build.py                 # build & verify all targets (DOS + NT)
+python3 build.py --target dos    # DOS byte-exact build & verify only (or BUILD_TARGET=dos)
+python3 build.py --target nt     # Worldgroup 3.x NT DLL build only (or BUILD_TARGET=nt)
 ```
 
-Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
+For native Windows builds of the NT DLL, run `nt\BUILD.BAT` with `BC5` and `WGDEV` set to your Borland C++ 5.0 and Worldgroup 3.x SDK directories. For cross-platform Linux builds via Wine, set `RETRO_WORKSPACE` (or `BC5`, `WG3_INC`, `WG3_LIB`).
+
+See `RELEASE_NOTES.md` for Worldgroup 3.x NT port details and drop-in installation notes. Original per-target handoff and recovery notes are preserved in `dos/`.
 
 ## Preservation & Rights Disclaimer
 
